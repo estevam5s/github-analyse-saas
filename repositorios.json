@@ -1,0 +1,762 @@
+{
+  "repositorio": [
+    {
+      "descricao": "Sem descrição disponível",
+      "link_site": "https://estevamsouza.com.br",
+      "nome_ia_gerado": "Estevam Souza Portfolio",
+      "nome_original": "luke-portfolio.estevamsouza.com.br",
+      "tecnologias": [
+        "JavaScript",
+        "PLpgSQL",
+        "CSS"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/luke-portfolio.estevamsouza.com.br"
+    },
+    {
+      "descricao": "Sistema avançado de gerenciamento de banco de dados astronômicos utilizando tecnologias NestJS e GraphQL. Esta solução abrangente implementa operações CRUD para dados planetários do sistema solar, apresentando implantação de banco de dados PostgreSQL containerizado através do Docker Compose.",
+      "link_site": "",
+      "nome_ia_gerado": "AstroData GraphQL",
+      "nome_original": "nasa",
+      "tecnologias": [
+        "TypeScript",
+        "Shell",
+        "JavaScript",
+        "Dockerfile",
+        "apollo-server",
+        "apollo-server-express",
+        "apollographql",
+        "dbeaver",
+        "graphql",
+        "insomnia"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/nasa"
+    },
+    {
+      "descricao": "Este é um projeto de análise de dados para um bar e restaurante localizado no sul da ilha de Florianópolis. O objetivo do projeto é utilizar as informações disponíveis para realizar análises e obter insights que possam ser utilizados para tomar decisões estratégicas.",
+      "link_site": "https://bigdataestacio.streamlit.app",
+      "nome_ia_gerado": "Sul Insights",
+      "nome_original": "bigdataestacio.streamlit.app",
+      "tecnologias": [
+        "Python",
+        "C++",
+        "Cython",
+        "C",
+        "JavaScript"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/bigdataestacio.streamlit.app"
+    },
+    {
+      "descricao": "Sem descrição disponível",
+      "link_site": "https://ltdestacio.com.br",
+      "nome_ia_gerado": "React Core UI",
+      "nome_original": "ltd-react",
+      "tecnologias": [
+        "JavaScript",
+        "CSS",
+        "Shell",
+        "HTML"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/ltd-react"
+    },
+    {
+      "descricao": "O CoffeeAI Control é um sistema inteligente de controle de cafeteira que integra IoT, IA conversacional e interface web para proporcionar uma experiência avançada no preparo de café.",
+      "link_site": "https://cafeteiraiaiot.vercel.app",
+      "nome_ia_gerado": "CoffeeWise Control",
+      "nome_original": "cafeteira-ia-iot",
+      "tecnologias": [
+        "Python",
+        "HTML",
+        "C",
+        "JavaScript",
+        "PowerShell"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/cafeteira-ia-iot"
+    },
+    {
+      "descricao": "O DocGen Pro é uma ferramenta que permite aos desenvolvedores criar arquivos README.md para seus projetos de forma visual e estruturada. A interface funciona como um construtor de documentação com várias seções que guiam o usuário no processo de documentar diferentes aspectos de um projeto de software.",
+      "link_site": "https://docgenerator.estevamsouza.com.br",
+      "nome_ia_gerado": "DocGen Pro",
+      "nome_original": "docgenerator.estevamsouza.com.br",
+      "tecnologias": [
+        "Python",
+        "CSS",
+        "JavaScript",
+        "HTML"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/docgenerator.estevamsouza.com.br"
+    },
+    {
+      "descricao": "Um portal pessoal de links interativo desenvolvido com HTML, CSS e JavaScript que centraliza todos os recursos online importantes. Este hub digital apresenta um design cyberpunk com interface moderna e responsiva, sistema de pesquisa em tempo real, categorização intuitiva de links e efeitos visuais elegantes.",
+      "link_site": "https://homepageestevamsouza.streamlit.app",
+      "nome_ia_gerado": "Estevams Cyberlink Hub",
+      "nome_original": "homepage.estevamsouza.com.br",
+      "tecnologias": [
+        "Python"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/homepage.estevamsouza.com.br"
+    },
+    {
+      "descricao": "Sou um desenvolvedor apaixonado por criar soluções inovadoras e eficientes. Minha jornada na área de tecnologia me permitiu trabalhar com diversas linguagens de programação e frameworks, sempre buscando aprimorar minhas habilidades e conhecimentos.",
+      "link_site": "",
+      "nome_ia_gerado": "Portfolio Refinado",
+      "nome_original": "antigo-portfolio-em-desenvolvimento",
+      "tecnologias": [
+        "JavaScript",
+        "CSS"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/antigo-portfolio-em-desenvolvimento"
+    },
+    {
+      "descricao": "Bem-vindo ao depósito do Tesla Clone, uma réplica do site oficial da Tesla, desenvolvida com Next.js 13 e React Three Fiber para uma experiência de configurador 3D exclusiva. Este aplicativo inclui todas as funcionalidades, animações e páginas do site original, e adiciona um toque pessoal à integração de Three.js e React Three Fiber.",
+      "link_site": "https://tesla-blond-seven.vercel.app",
+      "nome_ia_gerado": "Tesla 3D Clone",
+      "nome_original": "tesla",
+      "tecnologias": [
+        "JavaScript",
+        "CSS"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/tesla"
+    },
+    {
+      "descricao": "Skill avançada para Alexa aproveitando capacidades de IA do GPT-4 para interações por voz aprimoradas. Implementa processamento sofisticado de linguagem natural e geração de respostas.",
+      "link_site": "",
+      "nome_ia_gerado": "GPT4 Alexa Skill",
+      "nome_original": "alexa-skill",
+      "tecnologias": [
+        "JavaScript",
+        "Python"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/alexa-skill"
+    },
+    {
+      "descricao": "Este é um projeto simples que demonstra como usar um Arduino para se comunicar através do protocolo MQTT, publicando mensagens em um tópico específico e subscrevendo a esse tópico para receber mensagens.",
+      "link_site": "https://cafeteira-mqtt-website.vercel.app",
+      "nome_ia_gerado": "BrewMqtt Control",
+      "nome_original": "cafeteira-mqtt-website",
+      "tecnologias": [
+        "C++",
+        "JavaScript",
+        "HTML",
+        "Python",
+        "CSS"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/cafeteira-mqtt-website"
+    },
+    {
+      "descricao": "Iniciativa inovadora de desenvolvimento profissional pelo campus Florianópolis da Estácio de Sá, utilizando tecnologias de IA de ponta para facilitar o avanço na carreira. Esta plataforma abrangente integra algoritmos de machine learning e análise de dados para otimizar correspondência de empregos.",
+      "link_site": "https://webappltd.streamlit.app",
+      "nome_ia_gerado": "Estácio Career AI",
+      "nome_original": "webappltd",
+      "tecnologias": [
+        "Python",
+        "CSS",
+        "Shell",
+        "Procfile"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/webappltd"
+    },
+    {
+      "descricao": "Sem descrição disponível",
+      "link_site": "https://chatbot-ltd-estacio.vercel.app",
+      "nome_ia_gerado": "EstacioChat Assist",
+      "nome_original": "chatbot-estacio",
+      "tecnologias": [
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/chatbot-estacio"
+    },
+    {
+      "descricao": "Este é um projeto básico de previsão do tempo usando Node.js no backend. Ele consome uma API de previsão do tempo e exibe as informações em formato JSON. A aplicação permite que o usuário consulte a previsão do tempo para uma cidade específica usando uma rota simples. O projeto inclui a implementação de rotas, consumo de API de previsão do tempo",
+      "link_site": "",
+      "nome_ia_gerado": "WeatherWise API",
+      "nome_original": "previsao-do-tempo",
+      "tecnologias": [
+        "JavaScript"
+      ],
+      "url_repositorio": "https://github.com/estevam5s/previsao-do-tempo"
+    },
+    {
+      "descricao": "Sistema robusto de gerenciamento desenvolvido para o 'Bar e Restaurante Pedacinho do Céu'. Esta solução empresarial otimiza operações através de módulos integrados para gestão de inventário, processamento de pedidos, agendamento de pessoal e relatórios financeiros.",
+      "link_site": "",
+      "nome_ia_gerado": "Céu Gestão Bar",
+      "nome_original": "java-estacio",
+      "tecnologias": [
+        "Java",
+        "Shell",
+        "Dockerfile"
+      ],
+      "url_repositorio": "https://github.com/Sistemas-de-Informacao-Estacio/java-estacio"
+    },
+    {
+      "descricao": " Este projeto seria um sistema para gerenciamento de restaurante foi desenvolvido utilizando as tecnologias Python, Streamlit e Pandas. A aplicação permite ao usuário cadastrar, atualizar, visualizar e deletar itens do menu, além de gerar relatórios de vendas por categoria.",
+      "link_site": "https://my-new-bigadata.herokuapp.com/",
+      "nome_ia_gerado": "RestoManager",
+      "nome_original": "data",
+      "tecnologias": [
+        "Python",
+        "C++",
+        "Cython",
+        "C",
+        "JavaScript",
+        "api-rest",
+        "api",
+        "streamlit",
+        "bootstrap",
+        "docker"
+      ],
+      "url_repositorio": "https://github.com/big-data-estacio/data"
+    },
+    {
+      "descricao": "Bem-vindo à documentação do projeto 'Aplicação de Cloud IoT para Indústria 4.0 em Python'. Esta documentação fornece informações detalhadas sobre a estrutura do repositório, projetos possíveis, tecnologias utilizadas, tópicos, descrições e metodologias aplicadas.",
+      "link_site": "",
+      "nome_ia_gerado": "Cloud IoT Core",
+      "nome_original": "projeto-final-iot-cloud",
+      "tecnologias": [
+        "TeX",
+        "Python",
+        "C++",
+        "JavaScript",
+        "HTML"
+      ],
+      "url_repositorio": "https://github.com/Aplic-de-cloud-iot-industria-4-0-python/projeto-final-iot-cloud"
+    },
+    {
+      "descricao": "Este é um projeto simples que demonstra como usar um Arduino para se comunicar através do protocolo MQTT, publicando mensagens em um tópico específico e subscrevendo a esse tópico para receber mensagens.",
+      "link_site": "",
+      "nome_ia_gerado": "MQTT Coffee Control",
+      "nome_original": "cafeiteira-mqtt",
+      "tecnologias": [
+        "C++",
+        "JavaScript",
+        "HTML",
+        "Python",
+        "CSS",
+        "cpp20",
+        "sinricpro",
+        "mqtt-client",
+        "mqtt-broker",
+        "mqtt-one"
+      ],
+      "url_repositorio": "https://github.com/Aplic-de-cloud-iot-industria-4-0-python/cafeiteira-mqtt"
+    },
+    {
+      "descricao": "Código embarcado da cafeteira",
+      "link_site": "",
+      "nome_ia_gerado": "BrewCore Embedded",
+      "nome_original": "cafeiteira-embarcado",
+      "tecnologias": [
+        "C++"
+      ],
+      "url_repositorio": "https://github.com/Aplic-de-cloud-iot-industria-4-0-python/cafeiteira-embarcado"
+    },
+    {
+      "descricao": "interface web para ligar e desligar cafeteira",
+      "link_site": "",
+      "nome_ia_gerado": "CoffeeControl Web",
+      "nome_original": "interface-cafeteira",
+      "tecnologias": [
+        "PHP",
+        "CSS",
+        "JavaScript",
+        "HTML"
+      ],
+      "url_repositorio": "https://github.com/Aplic-de-cloud-iot-industria-4-0-python/interface-cafeteira"
+    },
+    {
+      "descricao": "🎓 Este projeto foi desenvolvido em resposta à necessidade de ajudar os mais vulneráveis com conteúdo inserido no repositório da organização de segurança cibernética LTD de forma simples. O repositório original, DevSite, contém vários artigos sobre como se defender contra ataques cibernéticos para idosos. 🛍️ 🚀",
+      "link_site": "https://protejaseuidoso.online",
+      "nome_ia_gerado": "CyberSafe Seniors",
+      "nome_original": "DevSite",
+      "tecnologias": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "bootstrap",
+        "template",
+        "cyber-security-team",
+        "front-end-development",
+        "frontend-javascript-framework",
+        "university-project",
+        "all-programming-language"
+      ],
+      "url_repositorio": "https://github.com/LTD-cyber-security/DevSite"
+    },
+    {
+      "descricao": "É uma aplicação web inteligente desenvolvida em React e TypeScript que utiliza a API do Google Gemini e TensorFlow.js para análise preliminar de saúde de pets através de imagens e sintomas. Com interface moderna e responsiva, o sistema oferece avaliação de riscos, diagnósticos prováveis e recomendações personalizadas",
+      "link_site": "https://ml.petcareai.com.br",
+      "nome_ia_gerado": "PetHealth AI",
+      "nome_original": "ml",
+      "tecnologias": [
+        "TypeScript",
+        "Shell",
+        "JavaScript",
+        "Makefile",
+        "HTML",
+        "axios",
+        "framer-motion",
+        "google-gemini",
+        "machine-learning",
+        "react"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/ml"
+    },
+    {
+      "descricao": "PetCare AI é um aplicativo React Native revolucionário que transforma o cuidado com pets através da inteligência artificial. O app oferece cardápios personalizados, dicas de cuidados inteligentes, análise comportamental por imagem, acompanhamento completo de saúde e humor, controle de gastos, localização de serviços próximos e conteúdo educativo.",
+      "link_site": "",
+      "nome_ia_gerado": "AI PetCare",
+      "nome_original": "petcareai",
+      "tecnologias": [
+        "JavaScript",
+        "Shell",
+        "PLpgSQL",
+        "Makefile",
+        "react-native",
+        "expo",
+        "expo-53",
+        "app",
+        "petcareai",
+        "pets"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/petcareai"
+    },
+    {
+      "descricao": "PetCare AI Website é uma landing page moderna e responsiva desenvolvida para promover o aplicativo PetCare AI - uma solução revolucionária que utiliza inteligência artificial para personalizar o cuidado com animais de estimação. O site apresenta de forma atrativa e interativa todas as funcionalidades do app, incluindo alimentação inteligente.",
+      "link_site": "https://petcareai.com.br",
+      "nome_ia_gerado": "PetCare AI Web",
+      "nome_original": "website",
+      "tecnologias": [
+        "TypeScript",
+        "Shell",
+        "JavaScript",
+        "Makefile",
+        "HTML",
+        "create-react-app",
+        "framer-motion",
+        "google-fonts",
+        "react",
+        "react-helmet"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/website"
+    },
+    {
+      "descricao": " Aplicativo móvel React Native desenvolvido com Expo para autenticação e navegação de usuários. Inclui sistema completo de login/logout, tela de carregamento, gerenciamento de estado e navegação segura. Solução moderna e responsiva para aplicações móveis cross-platform.",
+      "link_site": "",
+      "nome_ia_gerado": "Cross Platform Tasks",
+      "nome_original": "tasks-app",
+      "tecnologias": [
+        "JavaScript",
+        "Shell",
+        "Makefile",
+        "android",
+        "async-storage",
+        "authentication",
+        "component-based",
+        "cross-platform",
+        "expo",
+        "expo-splash-screen"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/tasks-app"
+    },
+    {
+      "descricao": "Sistema profissional de gerenciamento de tarefas para desenvolvimento do PetCare AI com Next.js 14, React, Prisma e PostgreSQL. Inclui autenticação, dashboard inteligente, metodologias ágeis Scrum/Kanban, sistema de permissões e interface responsiva. Solução completa para equipes de desenvolvimento.",
+      "link_site": "https://tasks.petcareai.com.br",
+      "nome_ia_gerado": "PetCare Agile Tasks",
+      "nome_original": "tasks",
+      "tecnologias": [
+        "JavaScript",
+        "Shell",
+        "Makefile",
+        "CSS",
+        "PLpgSQL",
+        "agile-development",
+        "bcryptjs",
+        "eslint",
+        "framer-motion",
+        "git"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/tasks"
+    },
+    {
+      "descricao": "PetCareScript é uma linguagem de programação revolucionária projetada para tornar a codificação mais expressiva, legível e acessível para desenvolvedores de todos os níveis de habilidade. Esta extensão do VS Code fornece suporte abrangente para a linguagem PetCareScript.",
+      "link_site": "https://marketplace.visualstudio.com/items?itemName=petcarescript.petcarescript",
+      "nome_ia_gerado": "PetCareScript IDE",
+      "nome_original": "petcarescript-extension",
+      "tecnologias": [
+        "Shell",
+        "JavaScript",
+        "Makefile",
+        "Batchfile",
+        "backend",
+        "documentation",
+        "extension",
+        "git",
+        "github",
+        "javascript"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/petcarescript-extension"
+    },
+    {
+      "descricao": "PetCareScript é uma linguagem de programação revolucionária que combina simplicidade, poder e elegância. Desenvolvida pela PetCareAI, ela oferece uma sintaxe naturalmente legível que torna a programação mais humana e acessível.",
+      "link_site": "https://www.npmjs.com/package/petcarescript",
+      "nome_ia_gerado": "PetCare AI Script",
+      "nome_original": "petcarescript",
+      "tecnologias": [
+        "JavaScript",
+        "Shell",
+        "PowerShell",
+        "Makefile",
+        "analytics",
+        "backend",
+        "cybersecurity",
+        "ia",
+        "javascript",
+        "linux"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/petcarescript"
+    },
+    {
+      "descricao": "O Frontend do PetCare AI é uma aplicação moderna desenvolvida com Next.js 14 e React 18, proporcionando uma experiência de usuário excepcional para o gerenciamento e cuidado de pets. A interface combina design elegante, performance otimizada e funcionalidades avançadas para criar a melhor plataforma de cuidados pet disponível.",
+      "link_site": "https://petcare-ai.vercel.app",
+      "nome_ia_gerado": "PetCare AI Front",
+      "nome_original": "petcare-frontend",
+      "tecnologias": [
+        "TypeScript",
+        "Shell",
+        "JavaScript",
+        "PLpgSQL",
+        "Makefile",
+        "authentication",
+        "javascript",
+        "monorepo",
+        "startup",
+        "supabase"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/petcare-frontend"
+    },
+    {
+      "descricao": "O PetCare AI é uma API RESTful empresarial desenvolvida em NestJS que oferece um ecossistema completo para gestão inteligente de pets, integrando funcionalidades avançadas como controle de atividades, histórico médico, acompanhamento de humor, gestão financeira e serviços de Inteligência Artificial para geração de cardápios personalizados",
+      "link_site": "https://petcareai-api-restful.vercel.app",
+      "nome_ia_gerado": "PetCare AI Server",
+      "nome_original": "petcare-backend",
+      "tecnologias": [
+        "Shell",
+        "TypeScript",
+        "JavaScript",
+        "SQL",
+        "Makefile",
+        "bcrypt",
+        "class-transformer",
+        "class-validator",
+        "docker",
+        "google-gemini"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/petcare-backend"
+    },
+    {
+      "descricao": "O LLM AI Assistant é uma aplicação mobile desenvolvida em React Native que funciona como um assistente virtual inteligente para empresas. O sistema permite que funcionários e clientes façam perguntas sobre a empresa e recebam respostas precisas baseadas em uma base de conhecimento personalizada.",
+      "link_site": "",
+      "nome_ia_gerado": "AI Assistente Corporativo",
+      "nome_original": "llm-app",
+      "tecnologias": [
+        "JavaScript",
+        "Shell",
+        "Makefile",
+        "expo",
+        "javascript",
+        "react-native",
+        "backend",
+        "git",
+        "mobile-development",
+        "postgresql"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/llm-app"
+    },
+    {
+      "descricao": "Uma aplicação web moderna de conversação com inteligência artificial utilizando Google Gemini 2.0 Flash, oferecendo uma interface elegante e responsiva para interação natural com IA. O projeto inclui suporte completo a markdown, destacamento de sintaxe para código, animações fluidas e uma experiência de usuário profissional",
+      "link_site": "https://llm.petcareai.com.br",
+      "nome_ia_gerado": "Gemini Chat Web",
+      "nome_original": "llm",
+      "tecnologias": [
+        "TypeScript",
+        "Shell",
+        "JavaScript",
+        "Makefile",
+        "HTML",
+        "axios",
+        "framer-motion",
+        "google-gemini",
+        "react-helmet",
+        "react-icons"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/llm"
+    },
+    {
+      "descricao": "PetCareScript é uma linguagem de programação revolucionária e moderna projetada pensando nos humanos. Este repositório contém o site oficial e o ecossistema abrangente para PetCareScript, apresentando um playground interativo, documentação extensa, portal de download e assistência alimentada por IA.",
+      "link_site": "https://language.petcareai.com.br",
+      "nome_ia_gerado": "PetCareScript Hub",
+      "nome_original": "language-website",
+      "tecnologias": [
+        "JavaScript",
+        "Shell",
+        "HTML",
+        "Makefile",
+        "CSS",
+        "backend",
+        "deployment",
+        "es6",
+        "frontend",
+        "javascript"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/language-website"
+    },
+    {
+      "descricao": "Extensão completa para VS Code que oferece assistente IA integrado com Google Gemini 2.0, snippets avançados para desenvolvimento, temas personalizados, pets animados, dashboard interativo, clone rápido de repositórios, ferramentas de desenvolvimento e ambiente otimizado para o ecossistema PetCareAI",
+      "link_site": "",
+      "nome_ia_gerado": "PetCare AI DevTools",
+      "nome_original": "extension-for-devs",
+      "tecnologias": [
+        "JavaScript",
+        "Shell",
+        "Makefile",
+        "nodejs",
+        "vs-code-api",
+        "aws",
+        "axios",
+        "css3",
+        "docker",
+        "git"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/extension-for-devs"
+    },
+    {
+      "descricao": "ErpEmpresarial é uma aplicação web moderna desenvolvida em Angular 20, projetada para gerenciamento empresarial integrado. O projeto utiliza as melhores práticas de desenvolvimento com Angular CLI, oferecendo uma arquitetura robusta e escalável para soluções corporativas, incluindo testes automatizados e ferramentas de desenvolvimento avançadas.",
+      "link_site": "https://erp.petcareai.com.br",
+      "nome_ia_gerado": "Angular Business Suite",
+      "nome_original": "erp",
+      "tecnologias": [
+        "TypeScript",
+        "Shell",
+        "JavaScript",
+        "HTML",
+        "Makefile",
+        "angular",
+        "css",
+        "html",
+        "javascript",
+        "karma"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/erp"
+    },
+    {
+      "descricao": "Documentação técnica para desenvolvedores do ecossistema PetCare AI. Guias completos de desenvolvimento para React Native (mobile), Electron (desktop), Astro (web) e React (site). Inclui arquitetura, APIs, integração Gemini AI e setup do ambiente de desenvolvimento.",
+      "link_site": "https://documentation.petcareai.com.br",
+      "nome_ia_gerado": "PetCare AI Docs",
+      "nome_original": "documentation",
+      "tecnologias": [
+        "TypeScript",
+        "Shell",
+        "JavaScript",
+        "Makefile",
+        "HTML",
+        "astro",
+        "electron",
+        "react-native",
+        "react18",
+        "typescript"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/documentation"
+    },
+    {
+      "descricao": "PetCare DBA Admin é um sistema web avançado desenvolvido especificamente para a administração e gerenciamento de bancos de dados da plataforma PetCare. Esta ferramenta foi criada para simplificar e otimizar o trabalho de administradores de banco de dados (DBAs) em clínicas veterinárias, hospitais veterinários e sistemas de gestão pet.",
+      "link_site": "https://petcareai-dba-app.streamlit.app",
+      "nome_ia_gerado": "PetCare DBA Manager",
+      "nome_original": "dba",
+      "tecnologias": [
+        "Python",
+        "Shell",
+        "JavaScript",
+        "Makefile",
+        "api",
+        "dba",
+        "front-end-development",
+        "petcareai",
+        "postgresql",
+        "python"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/dba"
+    },
+    {
+      "descricao": "sistema completo de avaliação de cybersegurança empresarial desenvolvido em angular e typescript. oferece checklist detalhado com mais de 150 controles de segurança, conformidade lgpd e iso 27001, dashboard executivo, relatórios profissionais e planos de ação priorizados. ideal para empresas que buscam melhorar sua postura de segurança digital.",
+      "link_site": "https://cyber.petcareai.com.br",
+      "nome_ia_gerado": "SecureCheck",
+      "nome_original": "cyber",
+      "tecnologias": [
+        "TypeScript",
+        "Shell",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "angular",
+        "angular-cli",
+        "angular-material",
+        "css-grid",
+        "css3"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/cyber"
+    },
+    {
+      "descricao": "Sistema completo de gestão para clínicas veterinárias oferecendo autenticação segura, dashboard avançado com estatísticas em tempo real, gestão de clientes e pets, sistema de agendamentos, interface responsiva e design moderno. Desenvolvido com React 18 e Supabase",
+      "link_site": "https://crm.petcareai.com.br",
+      "nome_ia_gerado": "VetCare Manager",
+      "nome_original": "crm",
+      "tecnologias": [
+        "JavaScript",
+        "Shell",
+        "PLpgSQL",
+        "Makefile",
+        "CSS",
+        "crm",
+        "css3",
+        "date-fns",
+        "deployment",
+        "eslint"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/crm"
+    },
+    {
+      "descricao": "Sistema completo para gestão de clínicas veterinárias e petshops desenvolvido com React Native e Expo. Inclui autenticação, dashboard com estatísticas, gestão de clientes e pets, histórico de consultas, interface responsiva e armazenamento local. Solução moderna para profissionais veterinários.",
+      "link_site": "",
+      "nome_ia_gerado": "VetCare Manager",
+      "nome_original": "consultorio-app",
+      "tecnologias": [
+        "JavaScript",
+        "Shell",
+        "Makefile",
+        "android",
+        "asyncstorage",
+        "cross-platform",
+        "expo-go",
+        "expo-sdk-53",
+        "expo-vector-icons",
+        "ios"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/consultorio-app"
+    },
+    {
+      "descricao": "Sistema de consultório desenvolvido em Angular 19 com TypeScript e Angular CLI. Aplicação web moderna para gerenciamento de consultório médico, incluindo ferramentas de scaffolding, testes unitários e end-to-end. Solução completa e escalável para profissionais da saúde e clínicas médicas.",
+      "link_site": "https://consultorio.petcareai.com.br",
+      "nome_ia_gerado": "ClinicWise",
+      "nome_original": "consultorio",
+      "tecnologias": [
+        "TypeScript",
+        "Shell",
+        "JavaScript",
+        "HTML",
+        "Makefile",
+        "angular-19",
+        "angular-cli",
+        "component-based",
+        "css3",
+        "dependency-injection"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/consultorio"
+    },
+    {
+      "descricao": "PetCare AI é uma apresentação moderna e interativa de um aplicativo inovador para cuidados com animais de estimação. O projeto oferece navegação intuitiva com suporte completo a teclado, tela cheia e experiência profissional. Desenvolvido por Estevam Souza, combina tecnologia e amor pelos pets em uma solução completa e acessível para todos.",
+      "link_site": "https://colaboradores.petcareai.com.br",
+      "nome_ia_gerado": "PetCare AI Apresentação",
+      "nome_original": "apresentacao",
+      "tecnologias": [
+        "JavaScript",
+        "Shell",
+        "Makefile",
+        "CSS",
+        "HTML",
+        "css",
+        "html",
+        "babel",
+        "bootstrap",
+        "eslint"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/apresentacao"
+    },
+    {
+      "descricao": "Sistema web completo para gerenciamento de cuidados com pets desenvolvido em Vue.js 3 com TypeScript. Oferece autenticação de usuários, gerenciamento de pets, cardápios personalizados com IA, interface responsiva otimizada para desktop e mobile. Solução moderna e intuitiva para pets e seus tutores.",
+      "link_site": "https://app.petcareai.com.br",
+      "nome_ia_gerado": "PetCare Vue",
+      "nome_original": "app-vue",
+      "tecnologias": [
+        "Shell",
+        "Vue",
+        "TypeScript",
+        "JavaScript",
+        "PLpgSQL",
+        "component-based",
+        "css3",
+        "day-js",
+        "frontend",
+        "html5"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/app-vue"
+    },
+    {
+      "descricao": "O PetCare AI é uma aplicação desktop revolucionária desenvolvida com Electron que combina inteligência artificial com ferramentas práticas de gerenciamento para otimizar o cuidado de animais de estimação.",
+      "link_site": "",
+      "nome_ia_gerado": "PetCare AI Desktop",
+      "nome_original": "app-desktop",
+      "tecnologias": [
+        "JavaScript",
+        "CSS",
+        "Shell",
+        "PLpgSQL",
+        "Makefile",
+        "autoprefixer",
+        "axios",
+        "chartjs",
+        "electron",
+        "electron-builder"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/app-desktop"
+    },
+    {
+      "descricao": "PetCare Analytics é uma plataforma avançada para análise inteligente de dados sobre pets, oferecendo dashboard interativo com mapas geoespaciais, análises estatísticas, modelos preditivos de machine learning para otimização de adoções e integração com IA para insights automatizados.",
+      "link_site": "https://analyticspetcareai.streamlit.app",
+      "nome_ia_gerado": "PetWise Insights",
+      "nome_original": "analytics",
+      "tecnologias": [
+        "Python",
+        "Shell",
+        "JavaScript",
+        "Makefile",
+        "altair",
+        "google-generative-ai",
+        "machine-learning",
+        "matplotlib",
+        "nltk",
+        "numpy"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/analytics"
+    },
+    {
+      "descricao": " DocSystem Pro é uma solução completa e moderna para gerenciamento de documentação técnica, desenvolvida especificamente para equipes de desenvolvimento e empresas que precisam organizar, criar e compartilhar conhecimento de forma eficiente.",
+      "link_site": "https://documentationsfordevs.petcareai.com.br",
+      "nome_ia_gerado": "DocSystem Pro",
+      "nome_original": "documentations-for-devs",
+      "tecnologias": [
+        "Vue",
+        "Shell",
+        "JavaScript",
+        "TypeScript",
+        "PLpgSQL",
+        "vuejs",
+        "vue3",
+        "vue-router",
+        "typescript",
+        "supabase"
+      ],
+      "url_repositorio": "https://github.com/PetCareAi/documentations-for-devs"
+    }
+  ]
+}

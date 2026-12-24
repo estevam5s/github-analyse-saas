@@ -1,0 +1,308 @@
+{% extends "base.html" %}
+
+{% block title %}Resultados da Busca - GitHub Repository Analyzer{% endblock %}
+
+{% block content %}
+<div class="container">
+    <!-- Header -->
+    <div class="results-header py-4">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <h2 class="mb-1">
+                    <i class="fas fa-search text-primary"></i>
+                    Resultados da Busca
+                </h2>
+                <p class="text-muted mb-0">
+                    {% if search_type == 'user' %}
+                        Repositórios do usuário: <strong>{{ query }}</strong>
+                    {% else %}
+                        Busca por: <strong>{{ query }}</strong>
+                    {% endif %}
+                    • {{ repositories|length }} repositórios encontrados
+                </p>
+            </div>
+            <div class="col-md-4 text-end">
+                <a href="{{ url_for('index') }}" class="btn btn-outline-primary">
+                    <i class="fas fa-arrow-left"></i>
+                    Nova Busca
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Repositories Grid -->
+    <div class="repositories-grid">
+        <div class="row g-4">
+            {% for repo in repositories %}
+            <div class="col-lg-6">
+                <div class="repo-card card h-100 shadow-sm border-0">
+                    <div class="card-header bg-transparent border-0 pb-0">
+                        <div class="d-flex align-items-start justify-content-between">
+                            <div class="repo-info flex-grow-1">
+                                <h5 class="repo-title mb-1">
+                                    <i class="fab fa-github text-dark me-2"></i>
+                                    {{ repo.name }}
+                                </h5>
+                                <p class="repo-owner text-muted mb-0">
+                                    <i class="fas fa-user me-1"></i>
+                                    {{ repo.owner }}
+                                </p>
+                            </div>
+                            <div class="repo-stats">
+                                <span class="badge bg-warning text-dark">
+                                    <i class="fas fa-star"></i>
+                                    {{ "{:,}".format(repo.stars) }}
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-body">
+                        <p class="repo-description text-muted mb-3">
+                            {{ repo.description }}
+                        </p>
+
+                        <div class="repo-meta mb-3">
+                            <div class="row g-2">
+                                <div class="col-auto">
+                                    {% if repo.language %}
+                                    <span class="badge bg-primary">
+                                        <i class="fas fa-code"></i>
+                                        {{ repo.language }}
+                                    </span>
+                                    {% endif %}
+                                </div>
+                                <div class="col-auto">
+                                    <small class="text-muted">
+                                        <i class="fas fa-clock"></i>
+                                        Atualizado: {{ repo.updated_at[:10] if repo.updated_at else 'N/A' }}
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="repo-actions d-flex gap-2">
+                            <button class="btn btn-success btn-analyze flex-grow-1" 
+                                    onclick="analyzeRepository('{{ repo.full_name }}', this)"
+                                    data-repo="{{ repo.full_name }}">
+                                <i class="fas fa-robot me-2"></i>
+                                Analisar com IA
+                            </button>
+                            
+                            <a href="{{ repo.html_url }}" 
+                               target="_blank" 
+                               class="btn btn-outline-primary">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    {% if repositories|length == 0 %}
+    <div class="no-results text-center py-5">
+        <div class="no-results-icon mb-3">
+            <i class="fas fa-search fa-3x text-muted"></i>
+        </div>
+        <h3 class="text-muted">Nenhum repositório encontrado</h3>
+        <p class="text-muted">Tente uma busca diferente ou verifique a ortografia.</p>
+        <a href="{{ url_for('index') }}" class="btn btn-primary">
+            <i class="fas fa-arrow-left"></i>
+            Voltar à Busca
+        </a>
+    </div>
+    {% endif %}
+</div>
+
+<!-- Analysis Results Modal -->
+<div class="modal fade" id="analysisModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-robot text-success"></i>
+                    Análise do Repositório
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="analysisContent">
+                <!-- Content will be loaded here -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function analyzeRepository(repoFullName, buttonElement) {
+    // Mostrar loading no botão
+    const originalContent = buttonElement.innerHTML;
+    buttonElement.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Analisando...';
+    buttonElement.disabled = true;
+    
+    // Mostrar spinner global
+    document.getElementById('loadingSpinner').style.display = 'flex';
+    
+    // Fazer requisição para análise
+    fetch('/analyze', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/x-www-form-urlencoded',
+        },
+        body: 'repo_full_name=' + encodeURIComponent(repoFullName)
+    })
+    .then(response => response.json())
+    .then(data => {
+        // Esconder spinner
+        document.getElementById('loadingSpinner').style.display = 'none';
+        
+        // Restaurar botão
+        buttonElement.innerHTML = originalContent;
+        buttonElement.disabled = false;
+        
+        if (data.success) {
+            showAnalysisResults(data.data);
+        } else {
+            showError(data.error || 'Erro desconhecido na análise');
+        }
+    })
+    .catch(error => {
+        console.error('Error:', error);
+        
+        // Esconder spinner e restaurar botão
+        document.getElementById('loadingSpinner').style.display = 'none';
+        buttonElement.innerHTML = originalContent;
+        buttonElement.disabled = false;
+        
+        showError('Erro de conexão. Tente novamente.');
+    });
+}
+
+function showAnalysisResults(data) {
+    const content = `
+        <div class="analysis-results">
+            <div class="row g-4">
+                <div class="col-12">
+                    <div class="analysis-item">
+                        <label class="fw-bold text-primary mb-2">
+                            <i class="fas fa-tag me-2"></i>Nome Original
+                        </label>
+                        <p class="analysis-value">${data.nome_original}</p>
+                    </div>
+                </div>
+                
+                <div class="col-12">
+                    <div class="analysis-item highlight">
+                        <label class="fw-bold text-success mb-2">
+                            <i class="fas fa-robot me-2"></i>Nome Gerado por IA
+                        </label>
+                        <p class="analysis-value fs-5 text-success">${data.nome_ia_gerado}</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="analysis-item">
+                        <label class="fw-bold text-info mb-2">
+                            <i class="fas fa-link me-2"></i>Site do Projeto
+                        </label>
+                        <p class="analysis-value">
+                            ${data.link_site ? 
+                                `<a href="${data.link_site}" target="_blank" class="text-decoration-none">
+                                    ${data.link_site} <i class="fas fa-external-link-alt ms-1"></i>
+                                </a>` : 
+                                'Não disponível'
+                            }
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="analysis-item">
+                        <label class="fw-bold text-warning mb-2">
+                            <i class="fab fa-github me-2"></i>URL do Repositório
+                        </label>
+                        <p class="analysis-value">
+                            <a href="${data.url_repositorio}" target="_blank" class="text-decoration-none">
+                                Ver no GitHub <i class="fas fa-external-link-alt ms-1"></i>
+                            </a>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-12">
+                    <div class="analysis-item">
+                        <label class="fw-bold text-secondary mb-2">
+                            <i class="fas fa-align-left me-2"></i>Descrição
+                        </label>
+                        <p class="analysis-value">${data.descricao}</p>
+                    </div>
+                </div>
+                
+                <div class="col-12">
+                    <div class="analysis-item">
+                        <label class="fw-bold text-purple mb-2">
+                            <i class="fas fa-code me-2"></i>Tecnologias Utilizadas
+                        </label>
+                        <div class="technologies-list">
+                            ${data.tecnologias.length > 0 ? 
+                                data.tecnologias.map(tech => 
+                                    `<span class="badge bg-light text-dark border me-2 mb-2">${tech}</span>`
+                                ).join('') : 
+                                '<span class="text-muted">Nenhuma tecnologia identificada</span>'
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <button type="button" class="btn btn-success" onclick="copyToClipboard(${JSON.stringify(data).replace(/"/g, '&quot;')})">
+                    <i class="fas fa-copy me-2"></i>Copiar Dados JSON
+                </button>
+            </div>
+        </div>
+    `;
+    
+    document.getElementById('analysisContent').innerHTML = content;
+    new bootstrap.Modal(document.getElementById('analysisModal')).show();
+}
+
+function showError(message) {
+    const content = `
+        <div class="alert alert-danger">
+            <i class="fas fa-exclamation-triangle me-2"></i>
+            <strong>Erro:</strong> ${message}
+        </div>
+    `;
+    
+    document.getElementById('analysisContent').innerHTML = content;
+    new bootstrap.Modal(document.getElementById('analysisModal')).show();
+}
+
+function copyToClipboard(data) {
+    navigator.clipboard.writeText(JSON.stringify(data, null, 2)).then(() => {
+        // Mostrar toast de sucesso
+        const toast = document.createElement('div');
+        toast.className = 'toast align-items-center text-white bg-success border-0 position-fixed';
+        toast.style.cssText = 'top: 20px; right: 20px; z-index: 9999;';
+        toast.innerHTML = `
+            <div class="d-flex">
+                <div class="toast-body">
+                    <i class="fas fa-check me-2"></i>Dados copiados para o clipboard!
+                </div>
+            </div>
+        `;
+        
+        document.body.appendChild(toast);
+        const bsToast = new bootstrap.Toast(toast);
+        bsToast.show();
+        
+        setTimeout(() => {
+            toast.remove();
+        }, 3000);
+    });
+}
+</script>
+{% endblock %}

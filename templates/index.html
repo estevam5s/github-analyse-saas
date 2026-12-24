@@ -1,0 +1,398 @@
+{% extends "base.html" %}
+
+{% block title %}Início - GitHub Repository Analyzer{% endblock %}
+
+{% block content %}
+<div class="container-fluid px-0">
+    <!-- Hero Section -->
+    <div class="hero-section-fullscreen text-center">
+        <div class="container-fluid">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-xl-8">
+                <div class="hero-content">
+                    <div class="hero-icon mb-4">
+                        <i class="fas fa-search fa-4x text-primary"></i>
+                    </div>
+                    <h1 class="display-4 fw-bold text-gradient mb-3">
+                        GitHub Repository Analyzer
+                    </h1>
+                    <p class="lead text-muted mb-4">
+                        Descubra e analise repositórios GitHub com o poder da <strong>Inteligência Artificial</strong>.
+                        Gere nomes criativos, extraia tecnologias e obtenha insights completos.
+                    </p>
+                    
+                    <div class="features-grid row g-3 mb-5">
+                        <div class="col-md-4">
+                            <div class="feature-card">
+                                <i class="fas fa-robot text-success mb-2"></i>
+                                <small class="d-block text-muted">Análise com IA</small>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="feature-card">
+                                <i class="fas fa-code text-info mb-2"></i>
+                                <small class="d-block text-muted">Extração de Tecnologias</small>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="feature-card">
+                                <i class="fas fa-lightbulb text-warning mb-2"></i>
+                                <small class="d-block text-muted">Nomes Inteligentes</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Estevam5s Profile Section -->
+    {% if profile %}
+    <div class="target-user-section-fullscreen">
+        <div class="container-fluid">
+            <div class="card shadow-lg border-0 user-profile-card-fullscreen">
+            <div class="card-header bg-primary text-white">
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <h3 class="mb-0">
+                            <i class="fab fa-github me-2"></i>
+                            {{ target_user }} - Análise Automática
+                        </h3>
+                        <small class="opacity-75">Repositórios e organizações carregados automaticamente</small>
+                    </div>
+                    <div class="col-md-4 text-end">
+                        <a href="{{ url_for('user_profile', username=target_user) }}" class="btn btn-light">
+                            <i class="fas fa-eye me-2"></i>Ver Todos
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card-body">
+                <!-- User Info -->
+                <div class="row mb-4">
+                    <div class="col-md-3 text-center">
+                        <img src="{{ profile.user_info.avatar_url }}" 
+                             alt="{{ target_user }}" 
+                             class="rounded-circle user-avatar mb-3"
+                             width="120" height="120">
+                        <h5 class="mb-1">{{ profile.user_info.name or target_user }}</h5>
+                        <p class="text-muted mb-0">{{ profile.user_info.bio or 'Desenvolvedor' }}</p>
+                    </div>
+                    
+                    <div class="col-md-9">
+                        <div class="user-stats row g-3">
+                            <div class="col-sm-3">
+                                <div class="stat-card">
+                                    <div class="stat-number">{{ "{:,}".format((profile.user_info.public_repos or 0) + (profile.user_info.total_private_repos or 0)) }}</div>
+                                    <div class="stat-label">Repositórios</div>
+                                </div>
+                            </div>
+                            <div class="col-sm-3">
+                                <div class="stat-card">
+                                    <div class="stat-number">{{ "{:,}".format(profile.user_info.followers or 0) }}</div>
+                                    <div class="stat-label">Seguidores</div>
+                                </div>
+                            </div>
+                            <div class="col-sm-3">
+                                <div class="stat-card">
+                                    <div class="stat-number">{{ "{:,}".format(profile.user_info.following or 0) }}</div>
+                                    <div class="stat-label">Seguindo</div>
+                                </div>
+                            </div>
+                            <div class="col-sm-3">
+                                <div class="stat-card">
+                                    <div class="stat-number">{{ profile.total_organizations }}</div>
+                                    <div class="stat-label">Organizações</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        {% if profile.user_info.company or profile.user_info.location %}
+                        <div class="user-details mt-3">
+                            {% if profile.user_info.company %}
+                            <span class="badge bg-light text-dark me-2">
+                                <i class="fas fa-building me-1"></i>{{ profile.user_info.company }}
+                            </span>
+                            {% endif %}
+                            {% if profile.user_info.location %}
+                            <span class="badge bg-light text-dark me-2">
+                                <i class="fas fa-map-marker-alt me-1"></i>{{ profile.user_info.location }}
+                            </span>
+                            {% endif %}
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <!-- Organizations Section -->
+                {% if profile.organizations %}
+                <div class="organizations-section mb-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-users text-primary me-2"></i>
+                        Organizações ({{ profile.total_organizations }})
+                    </h5>
+                    <div class="row g-3">
+                        {% for org in profile.organizations[:6] %}
+                        <div class="col-md-4 col-sm-6">
+                            <div class="organization-card" onclick="window.open('{{ url_for('organization_profile', org_name=org.login) }}', '_blank')">
+                                <div class="d-flex align-items-center">
+                                    <img src="{{ org.avatar_url }}" 
+                                         alt="{{ org.login }}" 
+                                         class="rounded org-avatar me-3"
+                                         width="40" height="40">
+                                    <div class="flex-grow-1">
+                                        <h6 class="mb-1">{{ org.login }}</h6>
+                                        <small class="text-muted">{{ org.description[:30] + '...' if org.description and org.description|length > 30 else (org.description or 'Organização') }}</small>
+                                    </div>
+                                    <i class="fas fa-external-link-alt text-muted"></i>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                    
+                    {% if profile.total_organizations > 6 %}
+                    <div class="text-center mt-3">
+                        <a href="{{ url_for('user_profile', username=target_user) }}#organizations" class="btn btn-outline-primary">
+                            <i class="fas fa-plus me-2"></i>Ver mais {{ profile.total_organizations - 6 }} organizações
+                        </a>
+                    </div>
+                    {% endif %}
+                </div>
+                {% endif %}
+
+                <!-- Recent Repositories Preview -->
+                {% if repositories %}
+                <div class="repositories-preview">
+                    <h5 class="mb-3">
+                        <i class="fas fa-code text-success me-2"></i>
+                        Repositórios Recentes
+                    </h5>
+                    <div class="row g-3">
+                        {% for repo in repositories %}
+                        <div class="col-md-6">
+                            <div class="repo-preview-card">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h6 class="repo-name mb-1">
+                                        <i class="fab fa-github text-dark me-1"></i>
+                                        {{ repo.name }}
+                                    </h6>
+                                    <span class="badge bg-warning text-dark">
+                                        <i class="fas fa-star"></i>
+                                        {{ "{:,}".format(repo.stars) }}
+                                    </span>
+                                </div>
+                                <p class="repo-desc text-muted small mb-2">{{ repo.description }}</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    {% if repo.language %}
+                                    <span class="badge bg-primary">{{ repo.language }}</span>
+                                    {% endif %}
+                                    <button class="btn btn-sm btn-success" onclick="analyzeRepository('{{ repo.full_name }}', this)">
+                                        <i class="fas fa-robot"></i> Analisar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                    
+                    <div class="text-center mt-4">
+                        <div class="d-flex justify-content-center gap-3 flex-wrap">
+                            <a href="{{ url_for('user_profile', username=target_user) }}" class="btn btn-primary btn-lg">
+                                <i class="fas fa-eye me-2"></i>Ver Todos os Repositórios (Públicos + Privados)
+                            </a>
+                            <a href="{{ url_for('estevam_repositories') }}" class="btn btn-success btn-lg">
+                                <i class="fas fa-filter me-2"></i>Repositórios com Filtros
+                            </a>
+                        </div>
+                        <p class="text-muted mt-2">
+                            <small>
+                                <i class="fas fa-info-circle me-1"></i>
+                                A nova página permite filtrar por repositórios públicos e privados
+                            </small>
+                        </p>
+                    </div>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    <!-- Search Section -->
+    <div class="search-section-fullscreen">
+        <div class="container-fluid">
+            <div class="row justify-content-center">
+                <div class="col-12">
+                    <div class="card shadow-lg border-0 search-card-fullscreen">
+                    <div class="card-body p-4">
+                        <h3 class="text-center mb-4">
+                            <i class="fas fa-search text-primary me-2"></i>
+                            Buscar Outros Repositórios
+                        </h3>
+                        
+                        <form method="POST" action="{{ url_for('search_repositories') }}" class="search-form">
+                            <!-- Search Type Selector -->
+                            <div class="row mb-4">
+                                <div class="col-12">
+                                    <div class="search-type-selector">
+                                        <div class="btn-group w-100" role="group">
+                                            <input type="radio" class="btn-check" name="search_type" id="general" value="general" checked>
+                                            <label class="btn btn-outline-primary search-type-btn" for="general">
+                                                <i class="fas fa-search me-2"></i>
+                                                Busca Geral
+                                            </label>
+
+                                            <input type="radio" class="btn-check" name="search_type" id="user" value="user">
+                                            <label class="btn btn-outline-primary search-type-btn" for="user">
+                                                <i class="fas fa-user me-2"></i>
+                                                Usuário Específico
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Search Input -->
+                            <div class="row">
+                                <div class="col-12">
+                                    <div class="input-group input-group-lg">
+                                        <span class="input-group-text bg-primary text-white">
+                                            <i class="fab fa-github"></i>
+                                        </span>
+                                        <input type="text" 
+                                               class="form-control search-input" 
+                                               name="query" 
+                                               id="searchQuery"
+                                               placeholder="Digite o termo de busca ou nome do usuário..." 
+                                               required>
+                                        <button class="btn btn-primary btn-search" type="submit">
+                                            <i class="fas fa-search me-2"></i>
+                                            Buscar Repositórios
+                                        </button>
+                                    </div>
+                                    
+                                    <!-- Search Hints -->
+                                    <div class="search-hints mt-3">
+                                        <small class="text-muted">
+                                            <i class="fas fa-lightbulb text-warning me-1"></i>
+                                            <strong>Dicas:</strong>
+                                            <span id="searchHint">
+                                                Busque por "python web framework", "react components", "machine learning" ou qualquer tecnologia
+                                            </span>
+                                        </small>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Examples Section -->
+    <div class="examples-section-fullscreen">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12">
+                    <h3 class="text-center mb-4">
+                        <i class="fas fa-star text-warning"></i>
+                        Exemplos Populares
+                    </h3>
+                </div>
+            </div>
+            
+            <div class="row g-4 justify-content-center">
+                <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6">
+                    <div class="example-card" onclick="searchExample('facebook', 'user')">
+                        <div class="example-icon">
+                            <i class="fab fa-facebook"></i>
+                        </div>
+                        <h6>Facebook</h6>
+                        <small class="text-muted">Repositórios do Facebook</small>
+                    </div>
+                </div>
+                
+                <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6">
+                    <div class="example-card" onclick="searchExample('react components', 'general')">
+                        <div class="example-icon">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <h6>React Components</h6>
+                        <small class="text-muted">Componentes React</small>
+                    </div>
+                </div>
+                
+                <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6">
+                    <div class="example-card" onclick="searchExample('python machine learning', 'general')">
+                        <div class="example-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h6>Python ML</h6>
+                        <small class="text-muted">Machine Learning</small>
+                    </div>
+                </div>
+                
+                <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6">
+                    <div class="example-card" onclick="searchExample('javascript games', 'general')">
+                        <div class="example-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <h6>JS Games</h6>
+                        <small class="text-muted">Jogos JavaScript</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Analysis Results Modal -->
+<div class="modal fade" id="analysisModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-robot text-success"></i>
+                    Análise do Repositório
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="analysisContent">
+                <!-- Content will be loaded here -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+// Função para buscar exemplos
+function searchExample(query, type) {
+    document.getElementById('searchQuery').value = query;
+    document.getElementById(type).checked = true;
+    updateSearchHint();
+}
+
+// Atualizar dicas de busca
+function updateSearchHint() {
+    const searchType = document.querySelector('input[name="search_type"]:checked').value;
+    const hintElement = document.getElementById('searchHint');
+    
+    if (searchType === 'user') {
+        hintElement.textContent = 'Digite o nome do usuário GitHub (ex: "facebook", "google", "microsoft")';
+    } else {
+        hintElement.textContent = 'Busque por "python web framework", "react components", "machine learning" ou qualquer tecnologia';
+    }
+}
+
+// Event listeners
+document.querySelectorAll('input[name="search_type"]').forEach(radio => {
+    radio.addEventListener('change', updateSearchHint);
+});
+
+// Inicializar
+updateSearchHint();
+</script>
+{% endblock %}

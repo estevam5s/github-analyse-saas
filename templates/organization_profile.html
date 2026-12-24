@@ -1,0 +1,372 @@
+{% extends "base.html" %}
+
+{% block title %}{{ org_name }} - Organização - GitHub Repository Analyzer{% endblock %}
+
+{% block content %}
+<div class="container">
+    <!-- Organization Profile Header -->
+    <div class="profile-header py-4">
+        <div class="card shadow-lg border-0">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-3 text-center">
+                        <img src="{{ organization.avatar_url }}" 
+                             alt="{{ org_name }}" 
+                             class="rounded organization-avatar-large mb-3"
+                             width="150" height="150">
+                        
+                        <h2 class="mb-1">{{ organization.name or org_name }}</h2>
+                        <p class="text-muted mb-2">@{{ org_name }}</p>
+                        
+                        {% if organization.description %}
+                        <p class="bio-text">{{ organization.description }}</p>
+                        {% endif %}
+                        
+                        <a href="{{ organization.html_url }}" target="_blank" class="btn btn-outline-primary btn-sm">
+                            <i class="fab fa-github me-1"></i>Ver no GitHub
+                        </a>
+                    </div>
+                    
+                    <div class="col-md-9">
+                        <div class="organization-stats-large">
+                            <div class="row g-4">
+                                <div class="col-sm-3">
+                                    <div class="stat-card-large">
+                                        <div class="stat-icon">
+                                            <i class="fas fa-code text-primary"></i>
+                                        </div>
+                                        <div class="stat-content">
+                                            <div class="stat-number">{{ "{:,}".format(organization.public_repos or 0) }}</div>
+                                            <div class="stat-label">Repositórios</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-3">
+                                    <div class="stat-card-large">
+                                        <div class="stat-icon">
+                                            <i class="fas fa-users text-success"></i>
+                                        </div>
+                                        <div class="stat-content">
+                                            <div class="stat-number">{{ "{:,}".format(organization.followers or 0) }}</div>
+                                            <div class="stat-label">Seguidores</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-3">
+                                    <div class="stat-card-large">
+                                        <div class="stat-icon">
+                                            <i class="fas fa-user-friends text-info"></i>
+                                        </div>
+                                        <div class="stat-content">
+                                            <div class="stat-number">{{ "{:,}".format(organization.following or 0) }}</div>
+                                            <div class="stat-label">Seguindo</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-3">
+                                    <div class="stat-card-large">
+                                        <div class="stat-icon">
+                                            <i class="fas fa-building text-warning"></i>
+                                        </div>
+                                        <div class="stat-content">
+                                            <div class="stat-number">{{ repositories|length }}</div>
+                                            <div class="stat-label">Encontrados</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="organization-details-large mt-4">
+                            <div class="row">
+                                {% if organization.location %}
+                                <div class="col-md-6 mb-2">
+                                    <i class="fas fa-map-marker-alt text-muted me-2"></i>
+                                    <strong>Localização:</strong> {{ organization.location }}
+                                </div>
+                                {% endif %}
+                                {% if organization.blog %}
+                                <div class="col-md-6 mb-2">
+                                    <i class="fas fa-globe text-muted me-2"></i>
+                                    <strong>Website:</strong> 
+                                    <a href="{{ organization.blog }}" target="_blank" class="text-decoration-none">
+                                        {{ organization.blog }}
+                                    </a>
+                                </div>
+                                {% endif %}
+                                {% if organization.email %}
+                                <div class="col-md-6 mb-2">
+                                    <i class="fas fa-envelope text-muted me-2"></i>
+                                    <strong>Email:</strong> {{ organization.email }}
+                                </div>
+                                {% endif %}
+                                <div class="col-md-6 mb-2">
+                                    <i class="fas fa-calendar text-muted me-2"></i>
+                                    <strong>Criada em:</strong> {{ organization.created_at[:10] if organization.created_at else 'N/A' }}
+                                </div>
+                            </div>
+                        </div>
+                        
+                        {% if organization.type %}
+                        <div class="organization-type mt-3">
+                            <span class="badge bg-primary">
+                                <i class="fas fa-tag me-1"></i>
+                                {{ organization.type }}
+                            </span>
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Repositories Section -->
+    <div class="repositories-section">
+        <div class="card shadow border-0">
+            <div class="card-header bg-success text-white">
+                <div class="row align-items-center">
+                    <div class="col">
+                        <h4 class="mb-0">
+                            <i class="fas fa-code me-2"></i>
+                            Repositórios da Organização ({{ repositories|length }})
+                        </h4>
+                    </div>
+                    <div class="col-auto">
+                        <div class="btn-group" role="group">
+                            <button type="button" class="btn btn-light btn-sm" onclick="filterRepositories('all')" id="filter-all">
+                                <i class="fas fa-list"></i> Todos
+                            </button>
+                            <button type="button" class="btn btn-outline-light btn-sm" onclick="filterRepositories('original')" id="filter-original">
+                                <i class="fas fa-star"></i> Originais
+                            </button>
+                            <button type="button" class="btn btn-outline-light btn-sm" onclick="filterRepositories('forks')" id="filter-forks">
+                                <i class="fas fa-code-branch"></i> Forks
+                            </button>
+                            <button type="button" class="btn btn-outline-light btn-sm" onclick="filterRepositories('popular')" id="filter-popular">
+                                <i class="fas fa-fire"></i> Populares
+                            </button>
+                            <button type="button" class="btn btn-outline-light btn-sm" onclick="filterRepositories('private')" id="filter-private">
+                                <i class="fas fa-lock"></i> Privados
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card-body">
+                {% if repositories %}
+                <!-- Summary Stats -->
+                <div class="repo-summary mb-4">
+                    <div class="row g-3">
+                        <div class="col-sm-3">
+                            <div class="summary-card">
+                                <div class="summary-number">{{ repositories|selectattr('is_fork', 'equalto', False)|list|length }}</div>
+                                <div class="summary-label">Originais</div>
+                            </div>
+                        </div>
+                        <div class="col-sm-3">
+                            <div class="summary-card">
+                                <div class="summary-number">{{ repositories|selectattr('is_fork', 'equalto', True)|list|length }}</div>
+                                <div class="summary-label">Forks</div>
+                            </div>
+                        </div>
+                        <div class="col-sm-3">
+                            <div class="summary-card">
+                                <div class="summary-number">{{ repositories|sum(attribute='stars') }}</div>
+                                <div class="summary-label">Total Stars</div>
+                            </div>
+                        </div>
+                        <div class="col-sm-3">
+                            <div class="summary-card">
+                                <div class="summary-number">{{ repositories|sum(attribute='forks') }}</div>
+                                <div class="summary-label">Total Forks</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="repositories-grid">
+                    <div class="row g-4" id="repositoriesContainer">
+                        {% for repo in repositories %}
+                        <div class="col-lg-6 repository-item" 
+                             data-type="{{ 'fork' if repo.is_fork else 'original' }}"
+                             data-stars="{{ repo.stars }}"
+                             data-archived="{{ 'true' if repo.is_archived else 'false' }}"
+                             data-private="{{ 'true' if repo.private else 'false' }}">
+                            <div class="repo-card-large card h-100 shadow-sm border-0 {{ 'archived' if repo.is_archived else '' }}">
+                                <div class="card-header bg-transparent border-0 pb-0">
+                                    <div class="d-flex align-items-start justify-content-between">
+                                        <div class="repo-info flex-grow-1">
+                                            <h5 class="repo-title mb-1">
+                                                <i class="fab fa-github text-dark me-2"></i>
+                                                {{ repo.name }}
+                                                {% if repo.private %}
+                                                <span class="badge bg-danger ms-2">Privado</span>
+                                                {% endif %}
+                                                {% if repo.is_fork %}
+                                                <span class="badge bg-secondary ms-2">Fork</span>
+                                                {% endif %}
+                                                {% if repo.is_archived %}
+                                                <span class="badge bg-warning text-dark ms-2">Arquivado</span>
+                                                {% endif %}
+                                            </h5>
+                                        </div>
+                                        <div class="repo-stats">
+                                            <span class="badge bg-warning text-dark me-1">
+                                                <i class="fas fa-star"></i>
+                                                {{ "{:,}".format(repo.stars) }}
+                                            </span>
+                                            {% if repo.forks > 0 %}
+                                            <span class="badge bg-info">
+                                                <i class="fas fa-code-branch"></i>
+                                                {{ "{:,}".format(repo.forks) }}
+                                            </span>
+                                            {% endif %}
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card-body">
+                                    <p class="repo-description text-muted mb-3">
+                                        {{ repo.description if repo.description != 'Sem descrição' else 'Sem descrição disponível' }}
+                                    </p>
+
+                                    <div class="repo-meta mb-3">
+                                        <div class="row g-2">
+                                            <div class="col-auto">
+                                                {% if repo.language and repo.language != 'Não especificado' %}
+                                                <span class="badge bg-primary">
+                                                    <i class="fas fa-code"></i>
+                                                    {{ repo.language }}
+                                                </span>
+                                                {% endif %}
+                                            </div>
+                                            <div class="col">
+                                                <small class="text-muted">
+                                                    <i class="fas fa-clock"></i>
+                                                    Atualizado: {{ repo.updated_at[:10] if repo.updated_at else 'N/A' }}
+                                                </small>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="repo-actions d-flex gap-2">
+                                        <button class="btn btn-success btn-analyze flex-grow-1" 
+                                                onclick="analyzeRepository('{{ repo.full_name }}', this)"
+                                                data-repo="{{ repo.full_name }}"
+                                                {% if repo.is_archived %}disabled title="Repositório arquivado"{% endif %}>
+                                            <i class="fas fa-robot me-2"></i>
+                                            Analisar com IA
+                                        </button>
+                                        
+                                        <a href="{{ repo.html_url }}" 
+                                           target="_blank" 
+                                           class="btn btn-outline-primary">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% else %}
+                <div class="no-repositories text-center py-5">
+                    <i class="fas fa-building fa-3x text-muted mb-3"></i>
+                    <h4 class="text-muted">Nenhum repositório encontrado</h4>
+                    <p class="text-muted">Esta organização ainda não possui repositórios públicos.</p>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Analysis Results Modal -->
+<div class="modal fade" id="analysisModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-robot text-success"></i>
+                    Análise do Repositório
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="analysisContent">
+                <!-- Content will be loaded here -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+// Filtros de repositório
+function filterRepositories(type) {
+    const repositories = document.querySelectorAll('.repository-item');
+    const buttons = document.querySelectorAll('[id^="filter-"]');
+    
+    // Resetar botões
+    buttons.forEach(btn => {
+        btn.className = btn.className.replace('btn-light', 'btn-outline-light');
+    });
+    
+    // Ativar botão selecionado
+    document.getElementById(`filter-${type}`).className = 
+        document.getElementById(`filter-${type}`).className.replace('btn-outline-light', 'btn-light');
+    
+    // Mostrar/ocultar repositórios
+    repositories.forEach(repo => {
+        const repoType = repo.dataset.type;
+        const isArchived = repo.dataset.archived === 'true';
+        const isPrivate = repo.dataset.private === 'true';
+        const stars = parseInt(repo.dataset.stars) || 0;
+        
+        let shouldShow = false;
+        
+        switch(type) {
+            case 'all':
+                shouldShow = true;
+                break;
+            case 'original':
+                shouldShow = repoType === 'original' && !isArchived;
+                break;
+            case 'forks':
+                shouldShow = repoType === 'fork';
+                break;
+            case 'popular':
+                shouldShow = stars > 0 && !isArchived;
+                break;
+            case 'private':
+                shouldShow = isPrivate;
+                break;
+        }
+        
+        if (shouldShow) {
+            repo.style.display = 'block';
+            repo.classList.add('fade-in');
+        } else {
+            repo.style.display = 'none';
+            repo.classList.remove('fade-in');
+        }
+    });
+    
+    // Atualizar contador
+    const visibleCount = document.querySelectorAll('.repository-item[style="display: block"]').length;
+    updateRepositoryCounter(visibleCount);
+}
+
+function updateRepositoryCounter(count) {
+    const header = document.querySelector('.card-header h4');
+    const originalText = header.textContent.split('(')[0].trim();
+    header.innerHTML = `<i class="fas fa-code me-2"></i>${originalText} (${count})`;
+}
+
+// Inicializar filtros
+document.addEventListener('DOMContentLoaded', function() {
+    filterRepositories('all');
+});
+</script>
+{% endblock %}

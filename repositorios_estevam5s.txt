@@ -1,0 +1,3637 @@
+estevam5s
+
+
+
+
+
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/gestao-empresarial
+Site: https://gestao-c6n7lycfo-estevam5s-projects.vercel.app/
+Descrição: O GestãoZe System é uma plataforma empresarial completa de gestão de estoque desenvolvida especificamente para o Restaurante Pedacinho do Céu e otimizada para estabelecimentos gastronômicos. Combina tecnologias de ponta com inteligência artificial para oferecer insights estratégicos e automação inteligente de processos.
+Stack: Vue
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/automacao-email
+Site: https://automacao-email-pedacinho-do-ceu.streamlit.app/
+Descrição: Este sistema foi desenvolvido para automatizar o processo de cálculo e envio de relatórios de salários de garçons. O garçom recebe 10% das vendas do dia como comissão, e o sistema facilita o registro diário, cálculo automático e envio de relatório por e-mail.
+Stack: Python
+Logo: 
+
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/vivid-fox-web
+Site: None
+Descrição: Created from HugoBlox template: hugo-theme-documentation
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/nasa
+Site: 
+Descrição: Sistema avançado de gerenciamento de banco de dados astronômicos utilizando tecnologias NestJS e GraphQL. Esta solução abrangente implementa operações CRUD para dados planetários do sistema solar, apresentando implantação de banco de dados PostgreSQL containerizado através do Docker Compose.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/big-data-estacio/data-analytics
+Site: 
+Descrição: Este é um projeto de análise de dados para um bar e restaurante localizado no sul da ilha de Florianópolis. O objetivo do projeto é utilizar as informações disponíveis para realizar análises e obter insights que possam ser utilizados para tomar decisões estratégicas.
+Stack: Python
+Logo: 
+
+
+
+
+
+
+
+
+--------------------------------------------------
+Github: https://github.com/big-data-estacio/data
+Site: https://my-new-bigadata.herokuapp.com/
+Descrição:  Este projeto seria um sistema para gerenciamento de restaurante foi desenvolvido utilizando as tecnologias Python, Streamlit e Pandas. A aplicação permite ao usuário cadastrar, atualizar, visualizar e deletar itens do menu, além de gerar relatórios de vendas por categoria.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-extensions-for-vscode/extension-algoritmos-and-complexidade
+Site: 
+Descrição: O Algorithm Complexity Analyzer é uma ferramenta revolucionária que transforma a forma como você analisa e compreende algoritmos. Com tecnologia de ponta e interface intuitiva, oferece análise em tempo real, visualizações interativas e sugestões de otimização automatizadas.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/cafeteira-mqtt-website
+Site: https://cafeteira-mqtt-website.vercel.app
+Descrição: Este é um projeto simples que demonstra como usar um Arduino para se comunicar através do protocolo MQTT, publicando mensagens em um tópico específico e subscrevendo a esse tópico para receber mensagens.
+Stack: C++
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/laboratorio-cybersec
+Site: 
+Descrição: É uma plataforma educacional interativa para aprendizado prático de cyber segurança, oferecendo laboratórios práticos, um roadmap de carreira estruturado e uma extensa biblioteca de scripts para red team, blue team e penetration testing.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/laboratorio-wireshark
+Site: https://laboratoriowireshark.streamlit.app
+Descrição: CyberLab Wireshark é uma plataforma educacional web desenvolvida com Python e Streamlit, criada para facilitar o aprendizado e a prática de análise de tráfego de rede e cibersegurança. Este laboratório virtual oferece um ambiente completo onde estudantes e profissionais podem aprender os fundamentos do Wireshark, uma das ferramentas mais poderosas 
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/guia-linux
+Site: https://guialinux.vercel.app
+Descrição: Sistema web educativo e interativo que fornece um guia completo sobre particionamento, formatação e gerenciamento de discos no ambiente Linux. Esta aplicação web combina informações detalhadas e comandos práticos com uma interface moderna e responsiva, servindo como uma referência abrangente para iniciantes e administradores de sistemas.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/laboratorio-software
+Site: 
+Descrição: DevLab Pro é uma plataforma educacional web completa para desenvolvedores de software, abrangendo múltiplas tecnologias, frameworks e áreas de atuação. A plataforma oferece um ambiente interativo para aprendizado estruturado, com exercícios práticos, projetos reais, roadmaps de carreira e ferramentas de avaliação profissional.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/cyberseguranca-guia
+Site: https://cybersegurancaguia.vercel.app
+Descrição: Este projeto contém uma documentação interativa completa sobre comandos Linux e ferramentas de cybersegurança, com foco especial em ferramentas do Kali Linux.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/exodia-home-ISO
+Site: 
+Descrição: Exodia Home Editions  src ISO
+Stack: Shell
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/dev-path
+Site: https://devspath.vercel.app
+Descrição: DevPath é um roadmap abrangente e interativo para o desenvolvimento web moderno, projetado para ajudar desenvolvedores de todos os níveis a navegar no ecossistema complexo do desenvolvimento web. Este guia aborda desde conceitos fundamentais de HTML/CSS até arquiteturas avançadas de aplicativos, DevOps e práticas de CI/CD.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/tesla
+Site: https://tesla-blond-seven.vercel.app
+Descrição: Bem-vindo ao depósito do Tesla Clone, uma réplica do site oficial da Tesla, desenvolvida com Next.js 13 e React Three Fiber para uma experiência de configurador 3D exclusiva. Este aplicativo inclui todas as funcionalidades, animações e páginas do site original, e adiciona um toque pessoal à integração de Three.js e React Three Fiber.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/stripe-dev
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/roadmap-cyber-sec
+Site: None
+Descrição: Roadmap para a Área de CyberSecurity
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/previsao-do-tempo
+Site: 
+Descrição: Este é um projeto básico de previsão do tempo usando Node.js no backend. Ele consome uma API de previsão do tempo e exibe as informações em formato JSON. A aplicação permite que o usuário consulte a previsão do tempo para uma cidade específica usando uma rota simples. O projeto inclui a implementação de rotas, consumo de API de previsão do tempo
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/ciberseguranca
+Site: 
+Descrição: Um sistema completo e integrado de ferramentas de segurança da informação desenvolvido para auxiliar organizações públicas e privadas no gerenciamento da segurança de dados, conformidade com normas internacionais (ISO 27002, ISO 27701) e adequação à LGPD.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/algoritmos
+Site: https://algoritmos-e-complexidade.vercel.app
+Descrição: Esta é uma apresentação interativa e educacional que explora a análise de complexidade de algoritmos usando a Notação Big O. O projeto compara implementações em Python e C, demonstrando como diferentes estruturas de dados e algoritmos se comportam em termos de eficiência computacional.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/blog
+Site: https://soumyajitblogs.vercel.app/
+Descrição: Personal Blog site build with Next.js and Tailwind CSS.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-ia/system-prompts-and-models-of-ai-tools
+Site: 
+Descrição: FULL v0, Cursor, Manus, Augment Code, Same.dev, Lovable, Devin, Replit Agent, Windsurf Agent, VSCode Agent, Dia Browser, Xcode, Trae AI, Cluely & Orchids.app (And other Open Sourced) System Prompts, Tools & AI Models.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/cafeteira-ia-iot
+Site: https://cafeteiraiaiot.vercel.app
+Descrição: O CoffeeAI Control é um sistema inteligente de controle de cafeteira que integra IoT, IA conversacional e interface web para proporcionar uma experiência avançada no preparo de café.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/antigo-portfolio-em-desenvolvimento
+Site: 
+Descrição: Sou um desenvolvedor apaixonado por criar soluções inovadoras e eficientes. Minha jornada na área de tecnologia me permitiu trabalhar com diversas linguagens de programação e frameworks, sempre buscando aprimorar minhas habilidades e conhecimentos.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/homepage.estevamsouza.com.br
+Site: https://homepageestevamsouza.streamlit.app
+Descrição: Um portal pessoal de links interativo desenvolvido com HTML, CSS e JavaScript que centraliza todos os recursos online importantes. Este hub digital apresenta um design cyberpunk com interface moderna e responsiva, sistema de pesquisa em tempo real, categorização intuitiva de links e efeitos visuais elegantes.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/estevam5s.github.io
+Site: https://estevam5s.github.io/
+Descrição: Created from HugoBlox template: theme-link-in-bio
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/saas-notas
+Site: https://memo-plus.vercel.app
+Descrição: Aplicação tipo Saas para aplicar os principais recursos utilizados hoje em serviços web. *
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/ltd-react
+Site: https://ltdestacio.com.br
+Descrição: O LTD (Laboratório de Transformação Digital) é uma plataforma digital inovadora desenvolvida para modernizar e otimizar processos no setor público através de tecnologias emergentes. Nossa missão é democratizar o acesso a ferramentas de alta qualidade em Cibersegurança, Inteligência Artificial e Análise de Dados.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/bigdataestacio.streamlit.app
+Site: https://bigdataestacio.streamlit.app
+Descrição: Este é um projeto de análise de dados para um bar e restaurante localizado no sul da ilha de Florianópolis. O objetivo do projeto é utilizar as informações disponíveis para realizar análises e obter insights que possam ser utilizados para tomar decisões estratégicas.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/naf-contabilidade-estacio
+Site: https://naf.ltdestacio.com.br
+Descrição: Sistema completo de gestão de atendimentos fiscais para Núcleos de Apoio Contábil e Fiscal (NAF), desenvolvido para facilitar a interação entre clientes, estudantes e coordenadores.
+Stack: TypeScript
+Logo: 
+
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/agenda-saas
+Site: 
+Descrição: PyMediAgenda é um sistema de gestão de agendamento e cadastro de consultas médicas desenvolvido em Python.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-extensions-for-vscode/doc-extension-algoritmos-complexidade
+Site: https://doc-extension.vercel.app
+Descrição: Este diretório contém um site simples em Vue 3 + Vite com instruções e guias de uso da extensão.
+Stack: Vue
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/naf-contabil-antigo
+Site: https://naf.ltdestacio.com.br
+Descrição: O NAF é um sistema que facilita o cadastro, agendamento e gestão de serviços de orientação fiscal e contábil gratuitos oferecidos para pessoas físicas hipossuficientes, pequenos proprietários rurais, Microempreendedores Individuais e organizações da sociedade civil.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/automacao-ltd
+Site: 
+Descrição: Ferramenta profissional desenvolvida em Python para automação completa de formulários Microsoft Forms. Sistema robusto com interface gráfica intuitiva que permite upload de arquivos CSV/TXT e execução de automação inteligente com detecção automática de tipos de campo.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/webappltd
+Site: https://webappltd.streamlit.app
+Descrição: Iniciativa inovadora de desenvolvimento profissional pelo campus Florianópolis da Estácio de Sá, utilizando tecnologias de IA de ponta para facilitar o avanço na carreira. Esta plataforma abrangente integra algoritmos de machine learning e análise de dados para otimizar correspondência de empregos.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/chatbot-estacio
+Site: https://chatbot-ltd-estacio.vercel.app
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/blogger-estacio
+Site: https://blogger-estacio-d6focurqc-estevamsl.vercel.app/
+Descrição: Plataforma de blog meticulosamente desenvolvida como parte do currículo Frontend da Estácio. Apresenta princípios de design responsivo, entrega otimizada de conteúdo e componentes de interface intuitivos para aumentar o engajamento do leitor e a acessibilidade do conteúdo.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/todo-list
+Site: 
+Descrição: Este é um projeto de exemplo que demonstra um sistema de TODO List usando tecnologias como Prisma, Node.js, HTML, CSS e JavaScript. Ele fornece uma estrutura básica para criar e gerenciar tarefas a fazer em um banco de dados SQLite usando o Prisma como ORM.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-in-React-Native/CurriculoBot
+Site: 
+Descrição: O CurriculoBot é uma aplicação mobile revolucionária desenvolvida em React Native que utiliza inteligência artificial para auxiliar profissionais na criação, otimização e gestão de currículos. Com uma interface intuitiva e recursos avançados, o app transforma o processo tradicionalmente complexo de criação de currículos em uma experiência simples.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/apresentacao-ltd
+Site: https://apresentaccao.ltdestacio.com.br
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/websiteltd-html
+Site: https://websiteltdhtml.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/algoritimos_e_complexidade
+Site: https://algoritimos-e-complexidade.vercel.app
+Descrição: Algoritmos e Complexidade
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/AULA-IMPLANTACAO-DE-GOVERNANCA-COM-COBIT
+Site: https://aula-cobit-estacio.vercel.app
+Descrição: Este sistema foi desenvolvido para apoiar o ensino da disciplina de Governança de TI utilizando o framework ITIL, ministrada pela Dra. Eng. Maiara Heil na Estácio.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/gestao-estoque
+Site: 
+Descrição: GestaoZe é um sistema moderno e completo de gestão de estoque desenvolvido com React Native e Expo. Projetado para empresas que buscam eficiência operacional, o sistema oferece análises inteligentes baseadas em IA, interface intuitiva e relatórios abrangentes.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/java-estacio
+Site: 
+Descrição: Sistema robusto de gerenciamento desenvolvido para o 'Bar e Restaurante Pedacinho do Céu'. Esta solução empresarial otimiza operações através de módulos integrados para gestão de inventário, processamento de pedidos, agendamento de pessoal e relatórios financeiros.
+Stack: Java
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/sistemas-lineares
+Site: https://sistemaslineares.streamlit.app
+Descrição: O Sistema Linear Solver Pro é uma ferramenta educacional completa projetada para estudantes universitários que estão aprendendo sobre sistemas de equações lineares. A aplicação combina teoria, prática e visualização interativa para proporcionar uma experiência de aprendizado abrangente.
+Stack: Python
+Logo: 
+
+--------------------------------------------------
+Github: https://github.com/desenvolvimento-sistemas-para-empresas/mala-direta
+Site: 
+Descrição: Este projeto é uma solução automatizada para enviar e-mails em massa a partir de uma lista de destinatários. Ele permite que os usuários enviem e-mails personalizados para uma lista de clientes, lendo os endereços de e-mail de um arquivo Excel e o conteúdo do e-mail de um arquivo de texto.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/keylogger
+Site: None
+Descrição: None
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Aplic-de-cloud-iot-industria-4-0-python/projeto-final-iot-cloud
+Site: None
+Descrição: None
+Stack: TeX
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/nyja
+Site: 
+Descrição: Nyja is a modular toolkit designed to help researchers study the Tor network.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-ia/skill-alexa-chatgpt4
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-ia/zap-gpt-ai
+Site: None
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-ia/open-interpreter
+Site: http://openinterpreter.com/
+Descrição: A natural language interface for computers
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-ia/crewAI-examples
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/big-data-estacio/big-data
+Site: None
+Descrição: None
+Stack: Python
+Logo: 
+
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/git-extras
+Site: 
+Descrição: GIT utilities -- repo summary, repl, changelog population, author commit percentages and more
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/javascript-algorithms
+Site: 
+Descrição: 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/conteudo-gratuito
+Site: 
+Descrição: 📌 Conteúdos gratuitos compartilhados pela comunidade.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/javascript-coding-challenges
+Site: 
+Descrição: JavaScript Coding Challenges for Beginners
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/sql-coding-challenges
+Site: 
+Descrição: SQL Coding Challenges for Beginners
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/devops-exercises
+Site: 
+Descrição: Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desenvolvimento-sistemas-para-empresas/nova-linguagem-programacao
+Site: https://www.freecodecamp.org/portuguese/news/escrevi-uma-linguagem-de-programacao-e-voce-tambem-pode
+Descrição: An unmaintained programming language 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/devops-roadmap
+Site: 
+Descrição: DevOps notes and Roadmap with learning resources
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/vmware-workstation-license-key
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/python-cheatsheet
+Site: https://gto76.github.io/python-cheatsheet/
+Descrição: Comprehensive Python Cheatsheet
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/1990-script
+Site: 
+Descrição: Make your GitHub history back to 1990
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/golpista-trolado
+Site: None
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/WormGPT
+Site: None
+Descrição: VERY SOON 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/badges-readme-profile
+Site: 
+Descrição: 👩‍💻👨‍💻 Improve your README.md profile with these amazing badges.
+Stack: Markdown
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/ransomware
+Site: https://medium.com/@tarcisioma/ransomware-encryption-techniques-696531d07bb9
+Descrição: A Linux Ransomware
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/readme-md-generator
+Site: https://www.npmjs.com/package/readme-md-generator
+Descrição: 📄 CLI that generates beautiful README.md files
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/github-repositorios
+Site: https://thiagosalome.github.io/github-repositorios/dist
+Descrição: Aplicação criada utilizando a API do Git na intenção de trabalhar conceitos de ES6 e Webpack.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/snake
+Site: https://platane.github.io/snk
+Descrição: 🟩⬜ Generates a snake game from a github user contributions graph and output a screen capture as gif
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/first-contributions
+Site: https://firstcontributions.github.io
+Descrição: 🚀✨ Help beginners to contribute to open source projects
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/padroes-de-commits
+Site: 
+Descrição: 📄 Padrão de commits para repositórios.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/creative-profile-readme
+Site: https://coderjojo.github.io/creative-profile-readme/
+Descrição: A Collection of GitHub Profiles with awesome readme
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/github-stats-transparent
+Site: 
+Descrição: Automatically generate summary GitHub statistics images for your profile using Actions, no server required
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/big-data-estacio/jupyter-data
+Site: https://estevam5s-studious-guide-qxrvg97x4w63r7j.github.dev/
+Descrição: None
+Stack: Jupyter Notebook
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/saas-simulado-provas
+Site: http://tiago.bio.br/testei/
+Descrição: Uma interface web simples para treineiros, concurseiros e vestibulandos. 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/cliste-saas
+Site: https://cliste-saas.vercel.app
+Descrição: Cliste é uma plataforma SaaS (Software as a Service) de automação empresarial baseada em Inteligência Artificial, projetada para revolucionar o atendimento ao cliente e a gestão de negócios em diversos nichos de mercado. A plataforma oferece soluções personalizadas para restaurantes, barbearias, salões de beleza, academias, spas, clínicas, hotéis.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/editor-codigo-saas
+Site: https://landing-template.nuxt.dev
+Descrição: Nuxt Landing Template made with Nuxt UI and Nuxt Content.
+Stack: Vue
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/pdv
+Site: 
+Descrição: PDV SaaS Platform é um sistema completo de Ponto de Venda no modelo SaaS (Software as a Service) multi-tenant, desenvolvido especificamente para o mercado brasileiro com emissão real de NFC-e (Nota Fiscal ao Consumidor Eletrônica) integrada à SEFAZ.
+Stack: Java
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/polar
+Site: https://polar.sh
+Descrição: Turn your software into a business.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/energy-dashboard-saas
+Site: https://v0-energy-dashboard-sable-eta.vercel.app
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/crm-landing-page-saas
+Site: None
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/v0-react-ui-builder
+Site: https://v0-react-ui-builder-delta-eosin.vercel.app/
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/qr-code-generator-saas
+Site: https://v0-qr-code-generator-six-coral.vercel.app
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/v0-markdown-editor
+Site: https://v0-markdown-editor-six-xi.vercel.app
+Descrição: MarkdownPro é uma solução SaaS moderna e profissional para edição de Markdown, desenvolvida com as tecnologias mais recentes do ecossistema React e Next.js. O sistema oferece uma experiência de escrita fluida com preview em tempo real, syntax highlighting avançado e uma interface intuitiva baseada em componentes reutilizáveis.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/modern-ai-chatbot-interface-saas
+Site: None
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/financial-dashboard-saas
+Site: None
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/pdv-saas
+Site: https://pdv-saas-seven.vercel.app
+Descrição: None
+Stack: Java
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/consultor-cyber
+Site: https://consultor-cyber.vercel.app
+Descrição: GRC Cyber Platform é uma solução SaaS (Software as a Service) empresarial de última geração para Governança, Risco e Conformidade (GRC), projetada especificamente para consultores de segurança cibernética e organizações que buscam conformidade com as normas ISO 27001, ISO 27002 e ISO 27005.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/saasboard
+Site: https://saasboard.meku.app
+Descrição: Free and open-source SaaS dashboard template for startups, businesses, and AI Tools. | Built with Meku, React, Tailwind CSS, and Vite for tracking KPIs, metrics, and analytics.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/website-app-saas
+Site: https://mobileapplandingpage.learn.uno
+Descrição: 📱 Free to use static generated website template for your mobile app
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/vitrine-saas
+Site: https://ui-ux-pro-max-skill.nextlevelbuilder.io
+Descrição: An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/saas-vpn
+Site: https://next-landing-vpn.vercel.app/
+Descrição: An Open Source Landingpage For VPN or Apps. Build using NextJS 12 and Tailwind v3.0
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/marketplace-saas
+Site: https://opensaas.sh
+Descrição: A free, open-source SaaS app starter for React & Node.js with superpowers. Full-featured. Community-driven.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/FeastQR-restaurants
+Site: https://www.feastqr.com
+Descrição: FeastQR: Open Source SaaS Online Menu System 🌐
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/dashboard-admin
+Site: https://shadcn-admin.netlify.app/
+Descrição: Admin Dashboard UI built with Shadcn and Vite.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/erpsaas
+Site: 
+Descrição: A Laravel and Filament-powered accounting platform featuring full double-entry accrual accounting, delivering modern automation for professional financial management.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/construtor-saas-pessoais
+Site: https://shadcn-landing-page.vercel.app
+Descrição: Free Landing page template using Shadcn, React, Typescript and Tailwind
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/analisador-arquivos
+Site: saas-landing-page-seven.vercel.app
+Descrição: Saas Landing Page is design inspire from https://uikit.to/saas-landing-pages/
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/ferramentas-ti
+Site: https://product-saas-website.vercel.app
+Descrição: Landing page design for a saas product built with React.js and Tailwind CSS
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/baixar-musicas-spotify
+Site: https://next-js-boilerplate-landing-page.vercel.app/
+Descrição: Next.js 15 boilerplate Landing Page Saas Template
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/ai-seo-b2b
+Site: https://ai-seo-tool.netlify.app/
+Descrição: AI-powered SEO SaaS landing page designed to showcase cutting-edge features for optimizing search engine performance. Built with modern web technologies, offering a responsive and visually appealing design.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/construtor-saas-b2b
+Site: https://react-saas.com/
+Descrição: 🚀🎉📚 SaaS Boilerplate built with Next.js + Tailwind CSS + Shadcn UI + TypeScript. ⚡️ Full-stack React application with Auth, Multi-tenancy, Roles & Permissions, i18n, Landing Page, DB, Logging, Testing
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/financas-pessoais
+Site: https://demo.mohicantask.com/
+Descrição: open-source landing page - tailwindcss, shadcn-ui, react, typescript
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/dashboard-b2b-finance
+Site: https://crypto-finance.vercel.app
+Descrição: SaaS landing page template
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/chatbot-b2b
+Site: https://nextjs14-saas-landing-page.vercel.app
+Descrição: 🌈 Modern SaaS landing page with sleek parallax effects and bento box layouts.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/dashboard-b2b
+Site: https://botsensei.vercel.app
+Descrição: A free Next.js landing page template designed to showcase open source projects, SaaS products, online services, and more. 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/sistema-chat-b2b
+Site: https://prantomollick.github.io/saas-landing-page-template/
+Descrição: A modern, fully responsive, and elegant landing page template for a SaaS business. Built with pure HTML, CSS, and JavaScript, featuring beautiful animations and a clean, developer-friendly codebase. #SaaS #LandingPage #WebDesign #FrontEnd #JavaScript
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/sistema-agents-ia-saas
+Site: https://saa-s-landing-page-dun.vercel.app/
+Descrição: This website is a modern, responsive landing page template designed specifically for AI SaaS products and startups. Built with React, Vite, Tailwind CSS, and Zustand, it provides a clean and professional platform to showcase your product’s features, pricing, and value proposition. The template includes interactive components, dark/ligh
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/sistema-kanban
+Site: https://saas-landing-page-beta.vercel.app/
+Descrição: A modern and responsive SaaS landing page, developed using React and Tailwind CSS. The page features an elegant and functional interface, suitable for promoting SaaS services, with reusable components and modular design for easy customization and expansion.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/saas-landing-page
+Site: https://saas-template-11jij.netlify.app/
+Descrição: Featuring a sleek design, responsive layout, and built-in SEO optimization, this template is perfect for showcasing your SaaS product or service. Get started quickly with customizable features and boost your search engine rankings effortlessly. Download now and elevate your online presence today!
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/newsletter-saas
+Site: https://saasstellar.nader.run
+Descrição: Multi theme landing page for your SaaS website
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/documentation-saas-organization
+Site: None
+Descrição: https://map.sistilli.dev/public/coding/SaaS+Boilerplate
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/landing-page-tasks
+Site: https://landing-page-rho-hazel.vercel.app/
+Descrição: modern SaaS landing page
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/vitrine-sistemas-saas
+Site: https://awesome-landingpages.vercel.app/
+Descrição: Free to use landing pages for SaaS founders, freelancers, agencies and businesses
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/security-testing-tool
+Site: https://wifi-bruteforce.vercel.app
+Descrição: Sistema web completo e profissional para análise e teste de segurança em redes WiFi, desenvolvido com React no frontend e Node.js/Express no backend. Inclui autenticação, dashboard administrativo e landing page elegante.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/painel-adm-sistemas-saas
+Site: https://saas-sistem.vercel.app
+Descrição: O SaaS Management Platform é uma solução enterprise-grade desenvolvida para empresas que gerenciam múltiplos produtos SaaS. Esta plataforma oferece um ecossistema completo e escalável que centraliza o gerenciamento de sistemas, clientes, assinaturas, pagamentos recorrentes e suporte técnico em uma única interface administrativa moderna.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/arduino-iot-dashboard
+Site: https://arduino-iot-dashboard.vercel.app
+Descrição: O Arduino IoT Dashboard é uma plataforma web completa desenvolvida para makers, engenheiros e entusiastas de IoT que desejam gerenciar, monitorar e controlar seus dispositivos Arduino, Raspberry Pi, sensores e atuadores de forma centralizada e profissional.
+Stack: Vue
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/next-saas-lp
+Site: https://next-saas-lp.vercel.app/
+Descrição: Free saas landing page built using Next.js, Tailwind and Framer-motion
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/awesome-landing-pages
+Site: https://awesome-landingpages.vercel.app/
+Descrição: Free to use landing pages for SaaS founders, freelancers, agencies and businesses
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/synthax-analyzer
+Site: https://plataforma-universidade.vercel.app
+Descrição: AlgoMaster é uma plataforma educacional multiplataforma de última geração, projetada para revolucionar o ensino de algoritmos, estruturas de dados e análise de complexidade computacional. Com uma abordagem prática, visual e interativa, a plataforma oferece uma experiência de aprendizado completa através de três interfaces distintas.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/pomodoro-saas
+Site: https://focustimer-saas.vercel.app
+Descrição: FocusTimer é uma plataforma SaaS (Software as a Service) de gerenciamento de tempo e produtividade baseada na renomada Técnica Pomodoro. Desenvolvido com as mais modernas tecnologias do ecossistema React, o FocusTimer oferece uma experiência única e profissional para profissionais, estudantes e equipes que buscam maximizar sua produtividade.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/web-scraping-saas
+Site: https://web-scraping-saas.vercel.app
+Descrição: WebClone Pro é uma solução SaaS enterprise completa e profissional para clonagem inteligente de websites. Desenvolvida com as mais modernas tecnologias do mercado, a plataforma oferece uma experiência de usuário excepcional, combinando poder, velocidade e facilidade de uso.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/barber-saas
+Site: https://barbervipsaas.vercel.app
+Descrição: barbervipsaas.vercel.appBarberSaaS é uma plataforma SaaS (Software as a Service) enterprise desenvolvida com as tecnologias mais modernas do ecossistema JavaScript/TypeScript. A solução foi projetada para atender barbearias que desejam digitalizar completamente suas operações.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/.github
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/taskflows-saas
+Site: https://taskflows-saas.vercel.app
+Descrição: TaskFlow é uma plataforma SaaS (Software as a Service) moderna e completa para gerenciamento de projetos, tarefas e equipes. Desenvolvida com as mais recentes tecnologias do ecossistema React, oferece uma experiência de usuário excepcional com interface intuitiva, design responsivo e performance otimizada.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/stripe-supabase-quest
+Site: https://stripe-saas-doc.vercel.app
+Descrição: Stripe + Supabase Quest é uma plataforma SaaS completa pronta para produção que combina Stripe e Supabase.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/vscode-web-saas
+Site: https://vscode-web-saas.vercel.app/
+Descrição: VSCode Web SaaS é uma plataforma completa de desenvolvimento em nuvem que oferece uma experiência de edição de código profissional diretamente no navegador. Desenvolvida com as tecnologias mais modernas do ecossistema React/Next.js, a plataforma combina a potência do Monaco Editor (mesmo motor do VSCode) com recursos avançados de IA.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/biblioteca-saas
+Site: https://biblioteca-saas.vercel.app
+Descrição: Biblioteca SaaS é uma solução completa de gerenciamento de bibliotecas desenvolvida com as mais modernas tecnologias do mercado. O sistema oferece uma experiência premium para instituições educacionais, bibliotecas públicas e corporativas que buscam digitalizar e otimizar seus processos de gestão de acervo, empréstimos e membros.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/sql-studio-pro-saas
+Site: https://sql-studio-pro.vercel.app
+Descrição: SQL Studio Pro SaaS é uma plataforma profissional de desenvolvimento SQL baseada na nuvem que oferece um ambiente completo para desenvolvedores, DBAs e analistas de dados trabalharem com bancos de dados de forma eficiente e segura.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/barber-book-saas
+Site: https://barber-book-alpha.vercel.app
+Descrição: BarberBook Pro é um sistema SaaS (Software as a Service) completo e profissional desenvolvido especificamente para barbearias que buscam excelência operacional e crescimento sustentável. Com uma interface premium, funcionalidades robustas e arquitetura escalável, o sistema centraliza todos os aspectos da gestão de uma barbearia moderna.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/vet-clinic-plus-saas
+Site: https://vet-clinic-plus.vercel.app
+Descrição: VetClinic Plus é um sistema SaaS (Software as a Service) completo e profissional desenvolvido especificamente para petshops e clínicas veterinárias que buscam excelência na gestão.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/gerador-prompt-saas
+Site: https://gerador-prompt-saas.vercel.app
+Descrição: Prompt Generator é um sistema SaaS completo e profissional que revoluciona a forma como desenvolvedores criam prompts para IA. Ao invés de escrever manualmente prompts longos e complexos, nossa plataforma oferece uma interface intuitiva onde você preenche formulários e recebe um prompt completo, estruturado e pronto para usar com Claude.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/sistema-atendimentos-medicos
+Site: https://doctor-schedule-oz7u.vercel.app
+Descrição: SaaS de agendamentos para Clínicas
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/saas-markdown-ai
+Site: https://markdown-mancer-ai.lovable.app
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/saas-pet-shop
+Site: https://pet-shop-zen.lovable.app
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/saas-cash-management
+Site: https://v0-saa-s-cash-management.vercel.app
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/erp-interprize
+Site: https://ample-aura.lovable.app/
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/plataforma-provas-universidade
+Site: https://exames-estacio.vercel.app
+Descrição: Uma plataforma profissional que unifica ITIL (20 questões), COBIT (19 questões) e Algoritmos (40 questões - futuro) em um único sistema moderno.Plataforma web completa e profissional desenvolvida com Vue.js 3 para preparação de provas COBIT 5.
+Stack: Vue
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/calculadora-servico
+Site: https://calculadora-servico-dev.vercel.app
+Descrição: Sistema completo em Angular para cálculo e gerenciamento de serviços profissionais para desenvolvedores.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/crm
+Site: https://crm.petcareai.com.br
+Descrição: Sistema completo de gestão para clínicas veterinárias oferecendo autenticação segura, dashboard avançado com estatísticas em tempo real, gestão de clientes e pets, sistema de agendamentos, interface responsiva e design moderno. Desenvolvido com React 18 e Supabase
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/gerenciador-senhas
+Site: https://gerenciador-senhas-rho.vercel.app
+Descrição: O Gerenciador de Senhas é uma aplicação web moderna e segura desenvolvida para armazenar, gerenciar e gerar senhas de forma criptografada. Construído com as mais recentes tecnologias web, o projeto oferece uma interface intuitiva e responsiva, garantindo a segurança das credenciais dos usuários através de criptografia de ponta a ponta.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/pagamentos-stripe-tutorial
+Site: None
+Descrição: None
+Stack: Shell
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-SaaS/crm-pro
+Site: https://crm-pro-two.vercel.app
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/github-readme-stats
+Site: https://github-readme-stats.vercel.app
+Descrição: :zap: Dynamically generated stats for your github readmes
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/oyepriyansh
+Site: https://github.com/oyepriyansh
+Descrição: Config files for my GitHub profile.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/github-profile-npm-card
+Site: 
+Descrição: My NPM Card 😉
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/vinitshahdeo
+Site: https://www.linkedin.com/in/vinitshahdeo/
+Descrição: Hello, Glad to see you here! Check out this repository to view my work and learn more about me.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/relatorioestagio
+Site: 
+Descrição: Versão em tex do meu relatório de estágio.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/awesome-vscode
+Site: https://viatsko.github.io/awesome-vscode/
+Descrição: 🎨 A curated list of delightful VS Code packages and resources.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/markdown-emojis
+Site: https://markdown-templates.github.io/markdown-emojis/
+Descrição: :fire: All the emojis :tada:
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/metrics
+Site: https://metrics.lecoq.io
+Descrição: 📊 An infographics generator with 30+ plugins and 200+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON!
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/skill-icons
+Site: https://skillicons.dev
+Descrição: Showcase your skills on your Github readme or resumé with ease ✨
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/snk
+Site: https://platane.github.io/snk
+Descrição: 🟩⬜ Generates a snake game from a github user contributions graph and output a screen capture as animated svg or gif
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/ease-prof
+Site: https://easeprof.netlify.app/
+Descrição: This is a website by which you can able to make your github profile attractive and more beautiful with some clicks. With zero line of code only with copy and past that's it.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/fs-helper/awesome-github-profile-readme
+Site: https://bit.ly/awesome-gh
+Descrição: 😎 A curated list of awesome GitHub Profile READMEs 📝
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/big-data-estacio/best-of-streamlit
+Site: 
+Descrição: 🏆 A ranked gallery of awesome streamlit apps built by the community
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/big-data-estacio/Streamlit-Authenticator
+Site: 
+Descrição: A secure authentication module to validate user credentials in a Streamlit application.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/big-data-estacio/apache-spark
+Site: None
+Descrição: None
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/big-data-estacio/.github
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/tor-link-list-2023
+Site: 
+Descrição: Tor Link List 2023 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Tor-guide-onion-links
+Site: https://darknet-book.github.io/tor-guide/
+Descrição: Tor Link List 2023
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/python-trojan
+Site: 
+Descrição: A Python Trojan that uses Discord as a C2 server, can extract Discord Tokens, Passwords (chrome, edge, opera, etc) and control the computer.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/kenyatta-ransomware
+Site: 
+Descrição: This will encrypt 🤐 your files using AES-256-CTR, then RSA-4096😵‍💫to secure the exchange with the server, or can use the Tor SOCKS5 Proxy😎 -- Functionality is based on Cryptolocker😈 ransomware. Be cool😉
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/TryHackMe
+Site: None
+Descrição: TryHackMe challenges
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/roadmap-cyber-sec
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/real-world-onion-sites
+Site: 
+Descrição: This is a list of substantial, commercial-or-social-good mainstream websites which provide onion services.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/windows10-activation-key
+Site: None
+Descrição: 💻Active your windows 10 with KMS key for 6 month
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/dino
+Site: None
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Wrm-Gpt
+Site: 
+Descrição: This tool named "W0rm-GPT" is mainly use to research all activities which ChatGPT cant't give , All working apis are present in the script , If you do any illegal activites through this script we are not responsible 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Worm-GPT
+Site: None
+Descrição: WormGPT is a malicious AI tool promoted on the dark web as the adversary of ChatGPT. It automates the creation of convincing personalized fake emails, aiding in criminal activities like phishing and malware installation.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Fsociety
+Site: None
+Descrição: fsociety Hacking Tools Pack – A Penetration Testing Framework
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Deep-web
+Site: None
+Descrição: Deep Web
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/HackerGPT
+Site: https://www.hackergpt.co/
+Descrição: The official HackerGPT repository
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Password-Analyzer-and-Cracker
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Get-Linux
+Site: 
+Descrição: A simple Linux distributor installation for termux
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Holehe
+Site: 
+Descrição: holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Metasploit_in_termux
+Site: 
+Descrição: Install Metasploit Framework 6 in Termux . Copy and paste the link in terminal for Auto installation. 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Cross-site-Scripting
+Site: https://tryhackme.com/room/xss
+Descrição: 🐞 Understand how cross-site scripting occurs, how to detect and exploit XSS vulnerabilities, giving you control of other visitor's browsers.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/PMAT-labs
+Site: 
+Descrição: Labs for Practical Malware Analysis & Triage
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/OverwatchINT
+Site: 
+Descrição: OverWatchINT is an Open Source Intelligence and All-in-One Hacking Tool. It's purpose is to reduce the time and efforts of security researchers and cyber experts. 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Exploit-DB
+Site: None
+Descrição: The official Exploit Database repository
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Nmap
+Site: https://tryhackme.com/room/furthernmap/
+Descrição: 🔎 An in depth look at scanning with Nmap, a powerful network scanning tool.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Payloads
+Site: 
+Descrição: Exploits for different vulnerabilities
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Violent-Python
+Site: None
+Descrição: Code that I adapted from the "Violent Python" book
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Kage
+Site: 
+Descrição: Kage is Graphical User Interface for Metasploit Meterpreter and Session Handler
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/OnionBrowser
+Site: https://onionbrowser.com
+Descrição: An open-source, privacy-enhancing web browser for iOS, utilizing the Tor anonymity network
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/simple-keylogger
+Site: None
+Descrição: None
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/the-fat-rat
+Site: 
+Descrição: Thefatrat a massive exploiting tool
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/termux-cyber-army
+Site: 
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/brutegram
+Site: 
+Descrição: Instagram multi-bruteforce Platfrom
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/camera-hack
+Site: https://www.onlinehacking.in/hack-front-camera-target-phone-using-termux-linux
+Descrição: Hack Front Camera from Target Phone Using Termux & Linux
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/black-tool
+Site: https://github.com/mrprogrammer2938/Black-Tool
+Descrição: Install the tools and start  Attacking , black-tool v5.0 ! ⬛
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/hack-tools
+Site: 
+Descrição: The all-in-one browser extension for offensive security professionals 🛠
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/gpt-vuln-analyzer
+Site: 
+Descrição: Uses ChatGPT API, Bard API, and Llama2, Python-Nmap, DNS Recon, PCAP and JWT recon modules and uses the GPT3 model to create vulnerability reports based on Nmap scan data, and DNS scan information. It can also perform subdomain enumeration to a great extent
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/tor-bot
+Site: 
+Descrição: Dark Web OSINT Tool
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/w0rm-gpt
+Site: 
+Descrição: This tool named "W0rm-GPT" is mainly use to research all activities which ChatGPT cant't give , All working apis are present in the script , If you do any illegal activites through this script we are not responsible 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/ssh-snake
+Site: https://megamansec.github.io/SSH-Snake/
+Descrição: SSH-Snake is a self-propagating, self-replicating, file-less script that automates the post-exploitation task of SSH private key and host discovery.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/karkinos
+Site: 
+Descrição: Penetration Testing and Hacking CTF's Swiss Army Knife with: Reverse Shell Handling - Encoding/Decoding - Encryption/Decryption - Cracking Hashes / Hashing
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/insomnia-gpt-prompt
+Site: 
+Descrição: WormGPT!.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/nettacker
+Site: https://owasp.org/www-project-nettacker/
+Descrição: Automated Penetration Testing Framework - Open-Source Vulnerability Scanner - Vulnerability Management
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/ps-map-exec
+Site: https://viperone.gitbook.io/pentest-everything/psmapexec
+Descrição: A PowerShell tool that takes strong inspiration from CrackMapExec. 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/kit-hack
+Site: https://adrmxr.github.io/KitHack/
+Descrição: Hacking tools pack & backdoors generator.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/keylogger-repo
+Site: 
+Descrição: Get Keyboard,Mouse,ScreenShot,Microphone Inputs from Target Computer and Send to your Mail.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/keylogger-print
+Site: 
+Descrição: Get Keyboard,Mouse,ScreenShot,Microphone Inputs from Target Computer and Send to your Mail.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/darkarmy
+Site: https://darkforums.me
+Descrição: DARKARMY Hacking Tools Pack - A Penetration Testing Framework .
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/free-fire-phishing
+Site: https://termux.xyz/hack-install-free-fire-phishing-tool-with-termux/
+Descrição: Free Fire Max Account Hack Phishing tool with Termux & Linux
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/sara
+Site: 
+Descrição: SARA - Simple Android Ransomware Attack
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/ethical-hacking-tools
+Site: 
+Descrição: Complete Listing and Usage of Tools used for Ethical Hacking
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/netflix-phishing
+Site: https://gist.github.com/imvickykumar999/3e28780ae2a326c9673b77417ea6d991
+Descrição: Phishing Website disabled by pythonanywhere.com as it was against Terms of Service, so I hosted it on Dark Web. https://netflixlogin.pythonanywhere.com/
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/web-hackers-weapons
+Site: 
+Descrição: ⚔️ Web Hacker's Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-hunting
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/paste-jacker
+Site: 
+Descrição: Hacking systems with the automation of PasteJacking attacks.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/dumpster-fire
+Site: 
+Descrição: "Security Incidents In A Box!"  
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/cloakify
+Site: 
+Descrição: CloakifyFactory - Data Exfiltration & Infiltration In Plain Sight; Convert any filetype into list of everyday strings, using Text-Based Steganography; Evade DLP/MLS Devices, Defeat Data Whitelisting Controls, Social Engineering of Analysts, Evade AV Detection
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/active-directory-exploitation-cheat-sheet
+Site: 
+Descrição: A cheat sheet that contains common enumeration and attack methods for Windows Active Directory.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/rapid-payload
+Site: 
+Descrição: Framework RapidPayload - Metasploit Payload Generator | Crypter FUD AntiVirus Evasion
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/pyck
+Site: 
+Descrição: A collection of useful Python hacking scripts for beginners
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/email-all
+Site: 
+Descrição: EmailAll is a powerful Email Collect tool — 一款强大的邮箱收集工具
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/auto-pwn-suite
+Site: https://auto.pwnspot.com
+Descrição: AutoPWN Suite is a project for scanning vulnerabilities and exploiting systems automatically.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/dinosaur-game
+Site: https://linktr.ee/ossamamehmood
+Descrição: 🔮 Dinosaur Game is an endless runner game based on Jumping Dino. This project is automation to the Dino game helps you to end this game too.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/crypter-repo
+Site: 
+Descrição: Crypter - Python3 based builder and ransomware compiled to Windows executable using PyInstaller
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/windows-uninstall
+Site: 
+Descrição: Batch Program Uninstalls Windows within Seconds 🚀
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/practical-ethical-hacking-resources
+Site: 
+Descrição: Compilation of Resources from TCM's Practical Ethical Hacking Udemy Course 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/dark-spider
+Site: https://proxzima.dev/DarkSpider/
+Descrição: Anatomy and Visualization of the Network structure of the Dark web using multi-threaded crawler
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/ransom
+Site: 
+Descrição: Ransom0 is a open source ransomware made with Python, designed to find and encrypt user data.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/dark-web-site-kurma
+Site: 
+Descrição: Dark web'de site açma
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/tusdino-chrome-dino-mod-menu
+Site: https://fault-utilities.glitch.me/downloads/tusdino
+Descrição: 👾 TusDino is the best and most advanced mod menu utility cheat exploit for Chrome Dino with over 60+ free cheats & hacks! (Fly, Visuals, Airjump, Speed Hack +more)
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/prjd5pmbug2cnfs67s3y65ods27vamswdaw2lnwf45ys3pjl55h2gwqd.onion
+Site: https://imvickykumar999.github.io/prjd5pmbug2cnfs67s3y65ods27vamswdaw2lnwf45ys3pjl55h2gwqd.onion/
+Descrição: Dark Web Hackers (Spoof Website) : http://b7dpebvzx77jhhrn3uczisiau6morcvxr7o3mhfkr67kofrix3qnmhyd.onion
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/artigo-deep-web
+Site: 
+Descrição: Artigo com o objetivo de desmisticar e explicar os conceitos de Deep Web, Dark Web e Surface Web, feito para a Revista HackoonSpace 2022
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/msfpc
+Site: https://blog.g0tmi1k.com/
+Descrição: MSFvenom Payload Creator (MSFPC)
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/medicat_installer
+Site: https://medicatusb.com
+Descrição: Medicat Installer Repo
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/xransom
+Site: 
+Descrição: Create ransomware with termux no root 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/h4rpy
+Site: 
+Descrição: Automated WPA/WPA2 PSK attack tool.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/wifiAttack
+Site: 
+Descrição: Herramienta ideal para automatizar ataques WiFi (WEP & WPA/WPA2 - PSK) destinados a la obtención de la contraseña.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/28P-Chat
+Site: 
+Descrição: Peer to peer chat on Tor Service  👽
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/deep-web-siteler-2023
+Site: 
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/dark-web-scraper
+Site: https://pypi.org/project/dark-web-scraper/
+Descrição: A dark web link and image scraper
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/hackingtool
+Site: https://forms.gle/ntuAX8BGRR5yAb9ZA
+Descrição: ALL IN ONE Hacking Tool For Hackers
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/cybersecurity-dark-web
+Site: 
+Descrição:  A collection of awesome software, libraries, learning tutorials, documents, books & technical resources and cool stuff about dark web.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/dark_web.py
+Site: https://www.youtube.com/channel/UCWlAUmBOM07RXwwfZyfj_uw
+Descrição: Dark Web  Informationgathering Footprinting Scanner and Recon Tool Release. Dark Web is an Information Gathering Tool I made in python 3. To run Dark Web, it only needs a domain or ip. Dark Web can work with any Linux distros if they support Python 3. Author: AKASHBLACKHAT(help for ethical hackers)
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/dark-web-rust
+Site: 
+Descrição: A hands-on book for abusing systems using Rust (WIP) - Open Research
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/tor-nginx-proxy
+Site: https://hub.docker.com/repository/docker/harshitbudhraja/tor-nginx-proxy/
+Descrição: Host your website on the Tor 🧅 network in less than 2 minutes ⌛️ with this tiny 🤏🏻 (less than ~15MB) docker image 🎊 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/onion-links
+Site: https://gist.github.com/BigggChungus/5e126cb44399878d6ed0db08df484a21
+Descrição: 2024 Dark Web Links & .Onion Links
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/adbwebkit
+Site: 
+Descrição: ADB For Hackers (:
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/pyhtools1
+Site: http://dmdhrumilmistry.github.io/pyhtools/
+Descrição: A Python Hacking Library consisting of network scanner, arp spoofer and detector, dns spoofer, code injector, packet sniffer, network jammer, email sender, downloader, wireless password harvester credential harvester, keylogger, download&execute, ransomware, data harvestors, etc.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/git-scanner
+Site: None
+Descrição: A tool for bug hunting or pentesting for targeting websites that have open .git repositories available in public
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/hackerEnv
+Site: https://hackerenv.com
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/exploit-notes
+Site: https://exploit-notes.hdks.org/
+Descrição: Sticky notes for pentesting, bug bounty, CTF.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/sharkjack-payloads
+Site: https://sharkjack.com
+Descrição: The Official Hak5 Shark Jack Payload Repository
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/Xteam
+Site: https://cynone.com
+Descrição: Xteam All in one Instagram,Android,phishing osint and wifi hacking tool available 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/lazybee
+Site: https://www.noob-hackers.com/
+Descrição: Create Best Wordlist From Python Tool In Termux
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/symbiote
+Site: 
+Descrição: Your target's phone's front and back cameras📸 can be accessed by sending a link🔗.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/offensive-docker
+Site: https://hub.docker.com/r/aaaguirrep/offensive-docker
+Descrição: Offensive Docker is an image with the more used offensive tools to create an environment easily and quickly to launch assessment to the targets.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/sipvicious
+Site: https://www.enablesecurity.com/sipvicious/oss/
+Descrição: SIPVicious OSS is a VoIP security testing toolset. It helps security teams, QA and developers test SIP-based VoIP systems and applications. This toolset is useful in simulating VoIP hacking attacks against PBX systems especially through identification, scanning, extension enumeration and password cracking.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/skanuvaty
+Site: 
+Descrição: Dangerously fast DNS/network/port scanner
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/awesome-hacking-lists
+Site: 
+Descrição: 平常看到好的渗透hacking工具和多领域效率工具的集合
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/violent-python3
+Site: 
+Descrição: Source code for the book "Violent Python" by TJ O'Connor. The code has been fully converted to Python 3, reformatted to comply with PEP8 standards and refactored to eliminate dependency issues involving the implementation of deprecated libraries.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/kalimux
+Site: https://www.noob-hackers.com/
+Descrição: Install And Use Kali Linux With Gui In Termux
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/instahack
+Site: https://hackerwasii.com/product
+Descrição: instahack is a bash & python based script which is officially made to test password strength of Instagram account from termux and kali  with bruteforce attack and. it based on tor This tool works on both rooted Android device and Non-rooted Android device. Best Tool For Instagram Bruteforce hacking Tool By Waseem Akram. Made in Bash & python
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/pi-pwnbox-rogueap
+Site: 
+Descrição: Homemade Pwnbox :rocket: / Rogue AP :satellite: based on Raspberry Pi — WiFi Hacking Cheatsheets + MindMap :bulb: 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/100-redteam-projects
+Site: 
+Descrição: Projects for security students
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/hacktronian
+Site: https://hacktronian.in/
+Descrição: Tools for Pentesting
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/maskphish
+Site: https://www.kalilinux.in/2020/07/how-to-hide-phishing-link.html
+Descrição: Introducing "URL Making Technology" to the world for the very FIRST TIME. Give a Mask to Phishing URL like a PRO.. A MUST have tool for Phishing.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/browser-infinito
+Site: https://github.com/saed-gpr
+Descrição: This virus can opennig the browser until target computer going down! Another viruses :point_down:
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/awesome-hacker-search-engines
+Site: https://edoardottt.github.io/awesome-hacker-search-engines/
+Descrição: A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/usbrubberducky-payloads
+Site: https://usbrubberducky.com
+Descrição: The Official USB Rubber Ducky Payload Repository
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/awesome-hacking-resources
+Site: 
+Descrição: A collection of hacking / penetration testing resources to make you better!
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/h4cker
+Site: https://hackerrepo.org
+Descrição: This repository is primarily maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), artificial intelligence security, vulnerability research, exploit development, reverse engineering, and more.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/ransomware-code
+Site: 
+Descrição: a simple implementation for ransomware
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/documentacoes-analista-cyber-security-etico
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/cyber-security-tools
+Site: None
+Descrição: None
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/slowloris.pl
+Site: laeraloris.no-ip.org
+Descrição: A new DOS Perl Programm
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/pin-bruteforce
+Site: 
+Descrição: Crack Interface lockscreen, Metasploit and More Android/IOS Hacking
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/web-check
+Site: https://web-check.xyz
+Descrição: 🕵️‍♂️ All-in-one OSINT tool for analysing any website
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/slowloris
+Site: 
+Descrição: Low bandwidth DoS tool. Slowloris rewrite in Python.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/malware-database-hacker
+Site: https://cryptwareapps.web.app
+Descrição: A large repository of malware samples with 2500+ malware samples & source codes for a variety of platforms by Cryptware Apps.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/crypter
+Site: 
+Descrição: Crypter - Python3 based builder and ransomware compiled to Windows executable using PyInstaller
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/trojan-cockroach
+Site: 
+Descrição: A Stealthy Trojan Spyware
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/guide-cyber-security
+Site: None
+Descrição: Esse guia contém todas as informações necessárias para se introduzir na área de segurança da informação, dessa maneira, você encontrará, cursos, indicações de livros, roadmaps, playlists, certificações e demais outras coisas.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/malware-exhibit
+Site: 
+Descrição: 🚀🚀 This is a 🎇🔥 REAL WORLD🔥 🎇 Malware Collection I have  Compiled & analysed by researchers🔥 to understand more about Malware threats😈, analysis and mitigation🧐.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/majware-repo
+Site: None
+Descrição: A repository full of malware samples.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/malware-database
+Site: 
+Descrição: One of the few malware collection
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/digital-forensics-guide
+Site: 
+Descrição: Digital Forensics Guide. Learn all about Digital Forensics, Computer Forensics, Mobile device Forensics, Network Forensics, and Database Forensics.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/lockdoor-framework
+Site: https://lockdoor.sofiane.cc
+Descrição: 🔐 Lockdoor Framework : A Penetration Testing framework with Cyber Security Resources
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/shennina
+Site: https://mazinahmed.net/blog/shennina-exploitation-framework/
+Descrição: Automating Host Exploitation with AI
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/pyhtools
+Site: http://dmdhrumilmistry.tech/pyhtools/
+Descrição: A Python Hacking Library consisting of network scanner, arp spoofer and detector, dns spoofer, code injector, packet sniffer, network jammer, email sender, downloader, wireless password harvester credential harvester, keylogger, download&execute, ransomware, data harvestors, etc.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Cyber-Seguranca/python-ransomware
+Site: 
+Descrição: Python Ransomware Tutorial - YouTube tutorial explaining code + showcasing the ransomware with victim/target roles
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/estudo-javascript
+Site: None
+Descrição: Estudo dos fundamentos do JavaScript (Javascript30)
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/meus-estudos
+Site: None
+Descrição: Lista de todos os tópicos que eu estudo ou já estudei (e anotei).
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/awesome-javascript
+Site: 
+Descrição: 🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/guiajavascript
+Site: 
+Descrição: Esse repositório contém todas as minhas anotações pessoais sobre o meu estudo da linguagem JavaScript assim também como os exercícios que eu executei durante o aprendizado da mesma.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/guiadevbrasil
+Site: 
+Descrição: Um guia extenso de informações com um vasto conteúdo de várias áreas para ajudar, agregar conhecimento e retirar dúvidas, nesse guia você encontrará tudo que necessário para qualquer carreira relacionada a tecnologia.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/guiadeexcel
+Site: 
+Descrição: Nesse guia você encontrará tudo sobre Excel, dessa maneira, encontrará mapas mentais, cursos, trilhas e outras ferramentas para poder praticar o conhecimento adquirido..
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/guiadeferramentas
+Site: 
+Descrição: Nesse guia você encontrará ferramentas e extensões que são utilizadas para facilitar a vida de um desenvolvedor durante o dia-a-dia para aumentar a sua produtividade porém não só isso, como ajudar em seus projetos da forma que seja, para tornar mais rápido e ágil a realização de suas tarefas.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/guiadecybersecurity
+Site: None
+Descrição: Esse guia contém todas as informações necessárias para se introduzir na área de segurança da informação, dessa maneira, você encontrará, cursos, indicações de livros, roadmaps, playlists, certificações e demais outras coisas.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/guiadobackend
+Site: 
+Descrição: Nesse guia você encontrará tudo para se torna um desenvolvedor back-end, dessa maneira, encontrará mapas mentais, cursos, trilhas e outras ferramentas para poder praticar o conhecimento adquirido.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/guiadofrontend
+Site: 
+Descrição: Nesse guia você encontrará tudo para se torna um desenvolvedor front-end, dessa maneira, encontrará mapas mentais, cursos, trilhas e outras ferramentas para poder praticar o conhecimento adquirido.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/guiadeshellscript
+Site: None
+Descrição: Nesse guia você encontrará tudo sobre Shell Script, dessa maneira, encontrará mapas mentais, cursos, trilhas e outras ferramentas para poder praticar o conhecimento adquirido..
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/guiadepostgresql
+Site: 
+Descrição: Nesse guia você encontrará tudo sobre PostgreSQL, dessa maneira, encontrará mapas mentais, cursos, trilhas e outras ferramentas para poder praticar o conhecimento adquirido..
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/guiapessoal
+Site: 
+Descrição: Guia pessoal de estudos
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/guiadepython
+Site: None
+Descrição: Nesse guia você encontrará tudo sobre a tecnologia Python, dessa maneira, encontrará mapas mentais, cursos, trilhas e outras ferramentas para poder praticar o conhecimento adquirido..
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/nodebestpractices
+Site: https://twitter.com/nodepractices/
+Descrição: :white_check_mark:  The Node.js best practices list (June 2022)
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/advanced-node
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/course-nest
+Site: 
+Descrição: NestJS Fundamentals Course Get up to speed with NestJS fast. Master the building blocks and essentials concepts behind creating your own enterprise-grade applications.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/100-Algorithms-with-JS-and-TS
+Site: 
+Descrição: 100 Algorithm Challenge on JavaScript and Typescript 
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/30-days-of-Typescript
+Site: 
+Descrição: 30 days of Typescript programming challenge is a step-by-step guide to learn Typescript programming language in 30 days. This challenge may take more than 100 days, please just follow your own pace.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/git4noobs
+Site: 
+Descrição: Aulão de Git para iniciantes
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/php4noobs
+Site: 
+Descrição: Manual de uma possível certificação Zend PHP!
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/SOLID4Noobs
+Site: 
+Descrição: Aprenda SOLID com exemplos práticos
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/rust4noobs
+Site: None
+Descrição: Repositório para auxiliar iniciantes na linguagem Rust
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/linux4noobs
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/backend4noobs
+Site: None
+Descrição: Um guia básico para você adentrar ao mundo do desenvolvimento web!
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/SQL4Noobs
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/react
+Site: https://react-typescript-cheatsheet.netlify.app
+Descrição: Cheatsheets for experienced React developers getting started with TypeScript
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/mini-curso-typescript
+Site: 
+Descrição: 📮 Mini curso Typescript William Justen
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/curso-typescript-zero-to-hero
+Site: None
+Descrição: Repositório responsável pelo Curso de TypeScript - Zero to Hero
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/amazing-python-scripts
+Site: https://amazing-python-scripts.avinashranjan.com
+Descrição: 🚀 Curated collection of Amazing Python scripts from Basics to Advance with automation task scripts.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/docker-course
+Site: https://jsmastery.pro
+Descrição: Full Modern Docker Course
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/developer-roadmap
+Site: https://roadmap.sh
+Descrição: Interactive roadmaps, guides and other educational content to help developers grow in their careers.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/ruby-roadmap
+Site: 
+Descrição: Evolution development Ruby
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/node-best-practices
+Site: https://twitter.com/nodepractices/
+Descrição: :white_check_mark:  The Node.js best practices list (February 2024)
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/modern-cpp-features
+Site: 
+Descrição: A cheatsheet of modern C++ language and library features.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/spark-python
+Site: 
+Descrição: 🐍💥Python and Spark for Big Data
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/data-science-ipython-notebooks
+Site: 
+Descrição: Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras), scikit-learn, Kaggle, big data (Spark, Hadoop MapReduce, HDFS), matplotlib, pandas, NumPy, SciPy, Python essentials, AWS, and various command lines.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/typescript-book
+Site: https://gibbok.github.io/typescript-book/
+Descrição: The Concise TypeScript Book: A Concise Guide to Effective Development in TypeScript. Free and Open Source.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/awesome-graphql
+Site: 
+Descrição: Awesome list of GraphQL
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/awesome-python
+Site: https://awesome-python.com/
+Descrição: A curated list of awesome Python frameworks, libraries, software and resources
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/python
+Site: https://the-algorithms.com/
+Descrição: All Algorithms implemented in Python
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/30-days-of-javascript
+Site: 
+Descrição: 30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days. This challenge may take more than 100 days,  please just follow your own pace. These videos may help too: https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/33-js-concepts
+Site: 
+Descrição: 📜 33 JavaScript concepts every developer should know.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/python-projects-and-exercises
+Site: 
+Descrição: Here are my exercises and simple projects of Python.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/curso-especialista-spring-rest
+Site: 
+Descrição: Projeto do curso Especialista Spring REST da AlgaWorks
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/especialista-spring-rest
+Site: None
+Descrição: Estudos avançados sobre o framework Spring em acompanhamento do curso Especialista Spring Rest da instituição Algaworks
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/guia-definitivo-de-markdown
+Site: 
+Descrição: :newspaper: O guia definitivo de Markdown e a importância de um bom README.md em seu repositório, para iniciantes.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/javascript
+Site: https://the-algorithms.com/language/javascript
+Descrição: Algorithms and Data Structures implemented in JavaScript for beginners, following best practices.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/docker-para-desenvolvedores
+Site: None
+Descrição: Código fonte do livro Docker para desenvolvedores
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/devops
+Site: https://devops.pradumnasaraf.dev/
+Descrição: This repo contains all my learning related to DevOps
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/Javascript-basics
+Site: https://tryhackme.com/room/javascriptbasics
+Descrição: 👻 JavaScript basics for beginners and cybersecurity enthusiatsts. Learn the high-level, multi-paradigm language of the web.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/pyspark-tutorial
+Site: http://mapreduce4hackers.com
+Descrição: PySpark-Tutorial provides basic algorithms using PySpark
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/documentacoes-linguagens/data-structures-and-algorithms
+Site: 
+Descrição: 👨🏽‍💻 My Programming and DSA Journey with Important Data Structures and Code Implementation
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafios
+Site: 
+Descrição: Resolução dos desafios de C Sharp, Java, JavaScript, Kotlin e Ruby da Digital Innovation One. 📚 Repositório com soluções de desafios propostos em bootcamps da dio.me (Digital Innovation One). ☕️🇧🇷 Exercícios em Java para iniciantes (pré-Junior)
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/vagas-react
+Site: None
+Descrição: Espaço para divulgação de vagas relacionadas com React
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-python-jr-remoto-2021-06
+Site: None
+Descrição: Teste técnico para a vaga remota de Dev Python Jr da Instruct
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/backend-test
+Site: 
+Descrição: Este teste busca avaliar quesitos técnicos para as pessoas que se candidatem às vagas de desenvolvimento back-end da Via Varejo.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/dev-php-jr
+Site: None
+Descrição: Teste para vaga de Desenvolvedor PHP Jr.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/Teste-Dev
+Site: None
+Descrição: Repositório que eu tinha criado no GitLab, para fazer um desafio para uma vaga de emprego, tendo 2 dias para produzir o sistema. Estou adicionando ele no Github.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/dev-php-junior
+Site: None
+Descrição: Teste para vaga de Desenvolvedor PHP Jr.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafio-cientista-de-dados
+Site: None
+Descrição: Desafio para Cientista de Dados - VAGAS.com
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/laon-labs-recruiting-test
+Site: None
+Descrição: Temos vagas! Teste de recrutamento para todos os tipos de desenvolvedores (e níveis)!
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/frontend-dev-test
+Site: None
+Descrição: Este teste busca avaliar quesitos técnicos para as pessoas que se candidatem às vagas de desenvolvimento front-end da Via Varejo.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/devops-challenge
+Site: None
+Descrição: Teste de Seleção para Vagas DevOps
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/test-dev
+Site: None
+Descrição: Repositório com o teste para desenvolvedores
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-front-end-developer
+Site: http://www.icolabora.com.br/vagas
+Descrição: Teste para contratação de front-end developer na iColabora
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/vaga-backend-teste
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafio-eng-de-dados
+Site: None
+Descrição: Desafio para Engenheiro(a) de Dados - VAGAS.com
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-desenvolvedor-php
+Site: 
+Descrição: Teste para candidatos à vaga de Desenvolvedor PHP
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-para-frontend
+Site: 
+Descrição: Teste para candidatos à vaga de desenvolvedor Front-end na Folha de S.Paulo
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-tecnico
+Site: None
+Descrição: Teste técnico proposto pela empresa Resultate para a vaga de estagiário em desenvolvimento web.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/frontend-test
+Site: http://www.devpartner.com.br
+Descrição: Teste para Frontend na DevPartner
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-desenvolvedor-junior
+Site: 
+Descrição: Repositório com o teste para a vaga de desenvolvedor junior
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-dev-frontend
+Site: None
+Descrição: Teste para Dev Front End - Bernoulli
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafio-front-end
+Site: None
+Descrição: Este teste é apresentado às pessoas que estão se candidatando às vagas de desenvolvimento para avaliar os quesitos técnicos.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafio-qa
+Site: 
+Descrição: A idéia deste desafio é nos permitir avaliar melhor as habilidades de candidatos à vagas de QA
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafio-tecnico
+Site: None
+Descrição: Desafio para Engenheiro(a) de Software - VAGAS.com
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/front-end-teste
+Site: None
+Descrição: Desafio prático para desenvolvedores front-end que querem entrar para nosso time de ninjas :)
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-python-jr-remoto-2021-02
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafio-frontend-developer
+Site: 
+Descrição: Desafio para ser aplicado aos futuros candidatos das vagas de desenvolvedor Frontend
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/perguntas-para-entrevista
+Site: 
+Descrição: Uma lista de perguntas para entrevistas com desenvolvedores front-end.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-desenvolvedor-reactjs
+Site: 
+Descrição: Teste para candidatos à vaga de Desenvolvedor ReactJS (JR)
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-frontend-jr-remoto-2021-04
+Site: None
+Descrição: Teste técnico para a vaga remota de Frontend Developer da Instruct
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/vagas-junior-estagio
+Site: 
+Descrição: Empresas que constantemente oferecem vagas para junior e estagiários sem exigir experiência prévia
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafios-devops
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/inlog-test-frontend
+Site: None
+Descrição: Teste para contratação de Frontend Developers
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafio-desenvolvedor-senior
+Site: https://www.softmakers.com.br
+Descrição: Desafio para vaga de Desenvolvedor Sênior.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafio-desenvolvedor-pleno-3
+Site: https://www.softmakers.com.br
+Descrição: Desafio para vaga de Desenvolvedor Pleno.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafio-junior-1
+Site: https://www.softmakers.com.br
+Descrição: Desafio para vaga de Desenvolvedor Junior.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-backend-remoto-2020-07
+Site: https://instruct.com.br/trabalhe-com-a-gente/
+Descrição: Teste técnico para a vaga remota de Backend Developer da Instruct
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/jst-job-challenges
+Site: https://www.justa.com.vc
+Descrição: Repositório dos desafios para vagas na equipe de Tecnologia da Justa! #TamoJusto
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafio-devops
+Site: None
+Descrição: Teste para candidatos a vaga de DevOps da Viva Decora
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/testeqa
+Site: None
+Descrição: Teste para candidatos a vaga de QA
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafio-frontend
+Site: 
+Descrição: Teste para candidatos a vagas de design
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/kinvo-front-end-test
+Site: 
+Descrição: Teste para candidatos à vaga de Front-End
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-desenvolvedor-pleno
+Site: None
+Descrição: Teste para candidatos à vaga de Desenvolvedor Pleno
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/lista-de-desafios
+Site: http://cabra.io
+Descrição: Repositório com processos seletivos reais já realizados
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-dev-backend
+Site: None
+Descrição: Este teste é apresentado aos candidatos as vagas de desenvolvimento Back-end para avaliar os quesitos técnicos.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/teste-frontend-javascript
+Site: None
+Descrição: Teste para vaga de Frontend Developer
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desafios-para-vaga-de-devs/desafio-mobile
+Site: 
+Descrição: :test_tube: Teste para vaga de desenvolvedores
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/desenvolvimento-sistemas-para-empresas/mapeamento
+Site: 
+Descrição: 🤖Ele consiste em um script que de início era PowerShell para organizar arquivos shapefile em um diretório específico, mas no final, mudou de stack e passou a ser em linguagem Python. O script percorre recursivamente o diretório, identifica arquivos shapefile e os organiza em pastas com nomes específicos
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Aplic-de-cloud-iot-industria-4-0-python/fritzing
+Site: None
+Descrição: None
+Stack: C++
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Aplic-de-cloud-iot-industria-4-0-python/.github
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Aplic-de-cloud-iot-industria-4-0-python/cafeiteira-mqtt
+Site: 
+Descrição: Este é um projeto simples que demonstra como usar um Arduino para se comunicar através do protocolo MQTT, publicando mensagens em um tópico específico e subscrevendo a esse tópico para receber mensagens.
+Stack: C++
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Aplic-de-cloud-iot-industria-4-0-python/cafeiteira-embarcado
+Site: None
+Descrição: Código embarcado da cafeteira
+Stack: C++
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Aplic-de-cloud-iot-industria-4-0-python/interface-cafeteira
+Site: None
+Descrição: interface web para ligar e desligar cafeteira
+Stack: PHP
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/playlist-barbearia-luiz
+Site: 
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/estevamsouza.com.br
+Site: https://estevamsouza.com.br
+Descrição: Portfólio profissional abrangente demonstrando expertise técnica, implementações de projetos e capacidades de desenvolvimento. Apresenta princípios modernos de design, desempenho otimizado e navegação intuitiva para comunicar efetivamente conquistas profissionais.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/PetCareAI-app-Expo
+Site: 
+Descrição: PetCare AI é um aplicativo React Native revolucionário que transforma o cuidado com pets através da inteligência artificial. O app oferece cardápios personalizados, dicas de cuidados inteligentes, análise comportamental por imagem, acompanhamento completo de saúde e humor, controle de gastos, localização de serviços próximos e conteúdo educativo.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/webapp
+Site: None
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/novos-projetos
+Site: None
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/PetCareAI-backup
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/laboratorio-devops
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/consultar-repositorios
+Site: https://imfunniee.github.io/gitfolio/
+Descrição: :octocat: personal website + blog  for every github user
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/react-native-jobs-para-a-materia-de-reactnative-oitavo-semestre
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/artigos-cyber-security
+Site: https://lumen.alxshelepenok.com
+Descrição: A constantly evolving and thoughtful architecture for creating static blogs with Gatsby.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/landing-pages-profissional/landing-page
+Site: https://estevamwebsite.vercel.app/
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/dotfiles-principal
+Site: 
+Descrição: BSPWM environment with 18 themes. With a theme selector to change on the fly.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/OpenDevin
+Site: https://docs.all-hands.dev/
+Descrição: 🐚 OpenDevin: Code Less, Make More
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/obsidian-docs-estevam
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/Docker-OSX
+Site: https://hub.docker.com/r/sickcodes/docker-osx
+Descrição: Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/sddm-astronaut
+Site: 
+Descrição: A dark theme for SDDM, the Simple Desktop Display Manager. 
+Stack: QML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/thefuck-corretor-comandos-terminal
+Site: 
+Descrição: Magnificent app which corrects your previous console command.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/perplexity-cli
+Site: 
+Descrição: :speech_balloon: Chat with Perplexity AI in terminal
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/esp-idf
+Site: 
+Descrição: Espressif IoT Development Framework. Official development framework for Espressif SoCs.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/hyper
+Site: https://hyper.is
+Descrição: A terminal built on web technologies
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/n8n
+Site: https://n8n.io
+Descrição: Free and source-available fair-code licensed workflow automation tool. Easily automate tasks across different services.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/vscode_operator_mono_lig
+Site: 
+Descrição: Operator Mono Font with Ligature Support in VSCode
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/FiraCode
+Site: 
+Descrição: Free monospaced font with programming ligatures
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/NvChad
+Site: https://nvchad.com/
+Descrição: Blazing fast Neovim config providing solid defaults and a beautiful UI, enhancing your neovim experience.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-de-desenvolvimento/Obsidian-Vault-Template
+Site: 
+Descrição: A Template for my Obsidian Vault.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/FIREGOTO-firmware
+Site: http://www.firegoto.com.br
+Descrição: Firmware for dobsonian telescope control based on the LX200 protocol for Arduino Due. Projeto  para controle de telescópio de montagem dobsoniana baseado no protocolo LX200 utilizando Arduino Due
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/Open-AI-based-Voice-Chatbot-in-Raspberry-Pi-or-PC
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/arduino-esp32
+Site: 
+Descrição: Arduino core for the ESP32
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/NodeMCU-and-Arduino-Cloud
+Site: 
+Descrição: An introduction to NodeMCU - ESP8266 and Arduino Cloud
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/NodeMCU-DHT-Data-to-Arduino-IoT-Cloud
+Site: None
+Descrição: A detailed guide on how to send Data from NodeMCU to Arduino IoT Cloud
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/leonardo
+Site: None
+Descrição: Converting the Arduino Leonardo into a  human interface device (HID).
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/esp8266-esp32-sdk-sinric-pro
+Site: https://sinric.pro
+Descrição: Library for https://sinric.pro - simple way to connect your device to Alexa, Google Home, SmartThings and cloud
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/server-IoT
+Site: 
+Descrição: Servidor em Flask para aplicações em IoT
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/esp8266_deauther
+Site: http://deauther.com
+Descrição: Affordable WiFi hacking platform for testing and learning
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/digispark-scripts
+Site: None
+Descrição: Scripts do digispark para quem ta começando no estudo de hardware hacking
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/IoTSecurity101
+Site: https://v33ru.github.io/IoTSecurity101/
+Descrição: A Curated list of IoT Security Resources
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/esp32-wifi-penetration-tool
+Site: https://risinek.github.io/esp32-wifi-penetration-tool/
+Descrição: Exploring possibilities of ESP32 platform to attack on nearby Wi-Fi networks.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/IoT-Developmente/esp8266-and-raspberry-pi-communication-using-mqtt
+Site: https://highvoltages.co/iot-internet-of-things/how-to-mqtt/esp8266-pi-mqtt/
+Descrição: In this blog, we will learn how to subscribe and publish MQTT messages using ESP8266 (NodeMcu). We will use the Raspberry pi as a Local mosquitto MQTT broker.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-ia/deepseek-cli
+Site: 
+Descrição: A powerful command-line interface for interacting with DeepSeek's AI models.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-ia/OpenDevin
+Site: https://docs.all-hands.dev/
+Descrição: 🐚 OpenDevin: Code Less, Make More
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ambiente-ia/perplexity-cli
+Site: 
+Descrição: :speech_balloon: Chat with Perplexity AI in terminal
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/gestao-empresarial
+Site: https://gestao.restpedacinhodoceu.com.br
+Descrição: O GestãoZe System é uma plataforma empresarial completa de gestão de estoque desenvolvida especificamente para o Restaurante Pedacinho do Céu e otimizada para estabelecimentos gastronômicos. Combina tecnologias de ponta com inteligência artificial para oferecer insights estratégicos e automação inteligente de processos.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/cronograma-estudos
+Site: https://cronograma-estudos-liard.vercel.app
+Descrição: A Estudos Tech Platform é uma aplicação inteligente construída em Next.js que utiliza IA para personalizar e otimizar a experiência de aprendizado em tecnologia. A plataforma integra com várias plataformas de ensino e usa o Google Gemini para fornecer recomendações personalizadas.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/prova-sistemas-de-informacao-e-sociedade
+Site: None
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/grade-curricular-estacio
+Site: https://gradecurricular.vercel.app
+Descrição: É uma ferramenta para visualizar melhor seus créditos e disciplinas universitárias. O desenvolvimento deste projeto teve início devido aos cursos curriculares não estruturados em diferentes universidades e à dificuldade de visualização de cada uma das disciplinas.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/CurriculoBot
+Site: 
+Descrição: O CurriculoBot é uma aplicação mobile revolucionária desenvolvida em React Native que utiliza inteligência artificial para auxiliar profissionais na criação, otimização e gestão de currículos. Com uma interface intuitiva e recursos avançados, o app transforma o processo tradicionalmente complexo de criação de currículos em uma experiência simples.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/website-ltd-versao-antiga
+Site: https://websiteltdversaoantiga.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/extension-forms
+Site: None
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/simulados-cobit
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/AULA-GOVERNANCA-DE-TI-COM-ITIL
+Site: https://aula-governanca-de-ti-com-itil.vercel.app
+Descrição: Este sistema foi desenvolvido para apoiar o ensino da disciplina de Governança de TI utilizando o framework ITIL, ministrada pela Dra. Eng. Maiara Heil na Estácio.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/sistemas-de-informacao-e-sociedade
+Site: https://sistemas-de-informacao-e-sociedade.vercel.app
+Descrição: Este sistema foi desenvolvido para apoiar o ensino da disciplina interdisciplinar de Sistemas de Informação e Sociedade da Universidade Estácio de Sá, integrando conhecimentos de tecnologia da informação com questões sociais, culturais e ambientais.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/gestao-estoque
+Site: 
+Descrição: GestaoZe é um sistema moderno e completo de gestão de estoque desenvolvido com React Native e Expo. Projetado para empresas que buscam eficiência operacional, o sistema oferece análises inteligentes baseadas em IA, interface intuitiva e relatórios abrangentes.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/projeto-final-iot-cloud
+Site: 
+Descrição: Bem-vindo à documentação do projeto "Aplicação de Cloud IoT para Indústria 4.0 em Python". Esta documentação fornece informações detalhadas sobre a estrutura do repositório, projetos possíveis, tecnologias utilizadas, tópicos, descrições e metodologias aplicadas.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/resposta-provas-estacio
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/prova-algoritos-e-complexidades
+Site: https://provaalgoritosecomplexidades.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/prova-governanca-de-ti-com-itil
+Site: https://provagovernancadeticomitil.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/prova-implatacao-de-governanca-com-cobit
+Site: https://provaimplatacaodegovernancacomcobit.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/prova-indicadores-de-desempenho-em-ti
+Site: https://provaindicadoresdedesempenhoemti.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/data
+Site: https://my-new-bigadata.herokuapp.com/
+Descrição:  Este projeto seria um sistema para gerenciamento de restaurante foi desenvolvido utilizando as tecnologias Python, Streamlit e Pandas. A aplicação permite ao usuário cadastrar, atualizar, visualizar e deletar itens do menu, além de gerar relatórios de vendas por categoria.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/prova-programacao-para-dispositivos-moveis-em-android
+Site: https://provaprogramacaoparadispositivosmoveisemandroid.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Sistemas-de-Informacao-Estacio/prova-metodologia-agil
+Site: https://provametodologiaagil.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/consultorio-app
+Site: 
+Descrição: Sistema completo para gestão de clínicas veterinárias e petshops desenvolvido com React Native e Expo. Inclui autenticação, dashboard com estatísticas, gestão de clientes e pets, histórico de consultas, interface responsiva e armazenamento local. Solução moderna para profissionais veterinários.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/tasks-app
+Site: 
+Descrição:  Aplicativo móvel React Native desenvolvido com Expo para autenticação e navegação de usuários. Inclui sistema completo de login/logout, tela de carregamento, gerenciamento de estado e navegação segura. Solução moderna e responsiva para aplicações móveis cross-platform.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/petcareai
+Site: 
+Descrição: PetCare AI é um aplicativo React Native revolucionário que transforma o cuidado com pets através da inteligência artificial. O app oferece cardápios personalizados, dicas de cuidados inteligentes, análise comportamental por imagem, acompanhamento completo de saúde e humor, controle de gastos, localização de serviços próximos e conteúdo educativo.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/llm-app
+Site: 
+Descrição: O LLM AI Assistant é uma aplicação mobile desenvolvida em React Native que funciona como um assistente virtual inteligente para empresas. O sistema permite que funcionários e clientes façam perguntas sobre a empresa e recebam respostas precisas baseadas em uma base de conhecimento personalizada.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/aula-android
+Site: None
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/ml
+Site: https://ml.petcareai.com.br
+Descrição: É uma aplicação web inteligente desenvolvida em React e TypeScript que utiliza a API do Google Gemini e TensorFlow.js para análise preliminar de saúde de pets através de imagens e sintomas. Com interface moderna e responsiva, o sistema oferece avaliação de riscos, diagnósticos prováveis e recomendações personalizadas
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/website
+Site: https://petcareai.com.br
+Descrição: PetCare AI Website é uma landing page moderna e responsiva desenvolvida para promover o aplicativo PetCare AI - uma solução revolucionária que utiliza inteligência artificial para personalizar o cuidado com animais de estimação. O site apresenta de forma atrativa e interativa todas as funcionalidades do app, incluindo alimentação inteligente.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/tasks
+Site: https://tasks.petcareai.com.br
+Descrição: Sistema profissional de gerenciamento de tarefas para desenvolvimento do PetCare AI com Next.js 14, React, Prisma e PostgreSQL. Inclui autenticação, dashboard inteligente, metodologias ágeis Scrum/Kanban, sistema de permissões e interface responsiva. Solução completa para equipes de desenvolvimento.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/petcare-frontend
+Site: https://petcare-ai.vercel.app
+Descrição: O Frontend do PetCare AI é uma aplicação moderna desenvolvida com Next.js 14 e React 18, proporcionando uma experiência de usuário excepcional para o gerenciamento e cuidado de pets. A interface combina design elegante, performance otimizada e funcionalidades avançadas para criar a melhor plataforma de cuidados pet disponível.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/petcare-backend
+Site: https://petcareai-api-restful.vercel.app
+Descrição: O PetCare AI é uma API RESTful empresarial desenvolvida em NestJS que oferece um ecossistema completo para gestão inteligente de pets, integrando funcionalidades avançadas como controle de atividades, histórico médico, acompanhamento de humor, gestão financeira e serviços de Inteligência Artificial para geração de cardápios personalizados
+Stack: Shell
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/llm
+Site: https://llm.petcareai.com.br
+Descrição: Uma aplicação web moderna de conversação com inteligência artificial utilizando Google Gemini 2.0 Flash, oferecendo uma interface elegante e responsiva para interação natural com IA. O projeto inclui suporte completo a markdown, destacamento de sintaxe para código, animações fluidas e uma experiência de usuário profissional
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/language-website
+Site: https://language.petcareai.com.br
+Descrição: PetCareScript é uma linguagem de programação revolucionária e moderna projetada pensando nos humanos. Este repositório contém o site oficial e o ecossistema abrangente para PetCareScript, apresentando um playground interativo, documentação extensa, portal de download e assistência alimentada por IA.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/erp
+Site: https://erp.petcareai.com.br
+Descrição: ErpEmpresarial é uma aplicação web moderna desenvolvida em Angular 20, projetada para gerenciamento empresarial integrado. O projeto utiliza as melhores práticas de desenvolvimento com Angular CLI, oferecendo uma arquitetura robusta e escalável para soluções corporativas, incluindo testes automatizados e ferramentas de desenvolvimento avançadas.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/documentation
+Site: https://documentation.petcareai.com.br
+Descrição: Documentação técnica para desenvolvedores do ecossistema PetCare AI. Guias completos de desenvolvimento para React Native (mobile), Electron (desktop), Astro (web) e React (site). Inclui arquitetura, APIs, integração Gemini AI e setup do ambiente de desenvolvimento.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/dba
+Site: https://petcareai-dba-app.streamlit.app
+Descrição: PetCare DBA Admin é um sistema web avançado desenvolvido especificamente para a administração e gerenciamento de bancos de dados da plataforma PetCare. Esta ferramenta foi criada para simplificar e otimizar o trabalho de administradores de banco de dados (DBAs) em clínicas veterinárias, hospitais veterinários e sistemas de gestão pet.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/cyber
+Site: https://cyber.petcareai.com.br
+Descrição: sistema completo de avaliação de cybersegurança empresarial desenvolvido em angular e typescript. oferece checklist detalhado com mais de 150 controles de segurança, conformidade lgpd e iso 27001, dashboard executivo, relatórios profissionais e planos de ação priorizados. ideal para empresas que buscam melhorar sua postura de segurança digital.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/consultorio
+Site: https://consultorio.petcareai.com.br
+Descrição: Sistema de consultório desenvolvido em Angular 19 com TypeScript e Angular CLI. Aplicação web moderna para gerenciamento de consultório médico, incluindo ferramentas de scaffolding, testes unitários e end-to-end. Solução completa e escalável para profissionais da saúde e clínicas médicas.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/apresentacao
+Site: https://colaboradores.petcareai.com.br
+Descrição: PetCare AI é uma apresentação moderna e interativa de um aplicativo inovador para cuidados com animais de estimação. O projeto oferece navegação intuitiva com suporte completo a teclado, tela cheia e experiência profissional. Desenvolvido por Estevam Souza, combina tecnologia e amor pelos pets em uma solução completa e acessível para todos.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/app-vue
+Site: https://app.petcareai.com.br
+Descrição: Sistema web completo para gerenciamento de cuidados com pets desenvolvido em Vue.js 3 com TypeScript. Oferece autenticação de usuários, gerenciamento de pets, cardápios personalizados com IA, interface responsiva otimizada para desktop e mobile. Solução moderna e intuitiva para pets e seus tutores.
+Stack: Shell
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/app-desktop
+Site: 
+Descrição: O PetCare AI é uma aplicação desktop revolucionária desenvolvida com Electron que combina inteligência artificial com ferramentas práticas de gerenciamento para otimizar o cuidado de animais de estimação.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/analytics
+Site: https://analyticspetcareai.streamlit.app
+Descrição: PetCare Analytics é uma plataforma avançada para análise inteligente de dados sobre pets, oferecendo dashboard interativo com mapas geoespaciais, análises estatísticas, modelos preditivos de machine learning para otimização de adoções e integração com IA para insights automatizados.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/.github-private
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/documentations-for-devs
+Site: https://documentationsfordevs.petcareai.com.br
+Descrição:  DocSystem Pro é uma solução completa e moderna para gerenciamento de documentação técnica, desenvolvida especificamente para equipes de desenvolvimento e empresas que precisam organizar, criar e compartilhar conhecimento de forma eficiente.
+Stack: Vue
+Logo: 
+--------------------------------------------------
+Github: https://github.com/PetCareAi/.github
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Future-Bankers/.github
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/QuasarLang/mocha1995
+Site: https://mocha1995.js.org
+Descrição: ☕️ The world's first JavaScript engine written in 1995 by Brendan Eich, now compiled back to JS and WASM!
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/QuasarLang/js-interpreter
+Site: js-interpreter.vercel.app
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/QuasarLang/evaljs
+Site: None
+Descrição: A JavaScript interpreter written in JavaScript
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/QuasarLang/simple-js-interpreter
+Site: 
+Descrição: A Simple Interpreter written in NodeJS
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/ltd-Analise-de-Business-Plans
+Site: https://ltd-analise-de-business-plans.vercel.app
+Descrição: O BizAnalyticsAI é uma plataforma SaaS de análise de negócios que utiliza Inteligência Artificial para gerar planos de negócios dinâmicos e data-driven. A plataforma permite que empreendedores validem suas ideias, calculem viabilidade financeira e recebam uma nota de probabilidade de sucesso baseada em dados reais de mercado.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/chatbot-ltd-estacio
+Site: https://chatbot-ltd-estacio.vercel.app
+Descrição: Solução avançada de IA conversacional construída com React, implementando processamento de linguagem natural para otimizar operações de atendimento ao cliente. Inclui gerenciamento automatizado de respostas, roteamento inteligente e integração perfeita com infraestrutura.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/social-dev
+Site: https://socialdevelopers.vercel.app
+Descrição: SocialDev é uma plataforma social completa projetada especialmente para a comunidade de desenvolvedores. Com funcionalidades modernas e uma interface intuitiva, oferece tudo que você precisa para conectar, compartilhar e crescer profissionalmente.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/extension-algoritmos-and-complexidade
+Site: 
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/naf-app
+Site: https://naf.ltdestacio.com.br/apk/naf.apk
+Descrição: Sistema Completo de Gestão para Núcleo de Apoio Contábil e Fiscal NAF Digital é uma aplicação móvel multiplataforma que moderniza e otimiza a gestão de atendimentos em Núcleos de Apoio Contábil e Fiscal (NAF), facilitando o trabalho de estudantes e coordenadores.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/naf-contabil
+Site: https://naf.ltdestacio.com.br
+Descrição: NAF Contábil é um sistema web completo para gerenciar o Núcleo de Apoio Contábil e Fiscal (NAF). O sistema foi projetado para registrar e organizar atendimentos, gerenciar usuários (alunos, professores, coordenadores), oferecer agendamento de serviços fiscais e gerar relatórios e estatísticas para coordenação.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/social-dev-app
+Site: https://socialdevelopers.vercel.app
+Descrição: O SocialDev Mobile App é a versão nativa da plataforma SocialDev, desenvolvida com React Native e Expo. Oferece uma experiência móvel completa e otimizada para desenvolvedores, designers e estudantes se conectarem, compartilharem conhecimento, criarem currículos profissionais com IA e se prepararem para entrevistas técnicas.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/seguranca-cibernetica
+Site: None
+Descrição: Plataforma profissional de consultoria em cibersegurança com conformidade LGPD/ISO 27001
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/complexidades-algoritimos
+Site: https://algoritimosavancados.vercel.app
+Descrição: Uma aplicação web interativa e educativa que demonstra algoritmos de ordenação passo a passo, perfeita para aprender e visualizar como diferentes algoritmos funcionam. Desenvolvida com foco na experiência educativa e gamificação.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/proteja-seu-idoso
+Site: https://protejaseuidoso.netlify.app
+Descrição: Este projeto foi desenvolvido em resposta à necessidade de ajudar os mais vulneráveis com conteúdo inserido no repositório da organização de segurança cibernética LTD de forma simples. O repositório original, DevSite, contém vários artigos sobre como se defender contra ataques cibernéticos para idosos.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/sistema-medicamentos
+Site: 
+Descrição: Sistema público gratuito desenvolvido para orientar cidadãos brasileiros sobre acesso a medicamentos, focado em Desenvolvimento Harmônico Sustentável (DHS) através de atuações resolutivas de planejamento, negociação, mediação e conciliação.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/informatica-basica
+Site: 
+Descrição: Democratizar o acesso ao conhecimento em informática básica e oferecer ferramentas específicas para programas de ressocialização, promovendo inclusão digital e desenvolvimento pessoal.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/quimica
+Site: 
+Descrição: Química para Todos é uma plataforma educativa revolucionária que torna o aprendizado de química acessível, seguro e envolvente para estudantes de todas as idades. Com tecnologia de ponta e abordagem pedagógica inovadora, oferecemos uma experiência completa de aprendizado.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/analise-de-dados
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/inteligencia-artificial
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/apresentacao-ltd
+Site: https://apresentacaoltd.vercel.app
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/ciber-seguranca
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/desenvolvimento
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/ltd-react-app
+Site: https://www.ltdestacio.com.br
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/.github
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/site-analise-de-dados-completa
+Site: None
+Descrição:  Plataforma Completa de Análise de Dados - Substitui SPSS/SAS/Stata com IA e APIs Governamentais de SC. Dashboard científico com 50+ métodos estatísticos, upload multi-arquivos, recomendações automáticas e interface sem código para todos os usuários.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd-estacio/matematica
+Site: None
+Descrição:  MathLearn - Plataforma completa de ensino de matemática com gamificação, storytelling e aplicações práticas
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/sistema-empresarial-saas
+Site: https://sistema-empresarial-beta.vercel.app
+Descrição: O Sistema de Gestão Empresarial SaaS é uma plataforma web de alta performance desenvolvida para transformar dados empresariais em insights acionáveis. Combina processamento automatizado de planilhas, visualização interativa de dados, gestão de leads e projetos, além de um site institucional completo com sistema de autenticação seguro.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/painel-restaurante-angular
+Site: https://painel-restaurante-ten.vercel.app/dashboard
+Descrição: RestaurantFlow é uma plataforma SaaS inovadora que transforma a gestão de restaurantes através de tecnologia de ponta. Combinando inteligência artificial, análise de dados em tempo real e uma interface premium, o sistema oferece tudo que um restaurante moderno precisa para otimizar suas operações.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/painel-pedacinho-do-ceu-saas
+Site: https://painel-pedacinho-do-ceu.vercel.app
+Descrição: Beach Byte Balance é um sistema SaaS (Software as a Service) desenvolvido especialmente para restaurantes que buscam otimizar sua gestão interna. O sistema oferece controle completo de consumo de funcionários, gestão de produtos, processamento de pagamentos, geração de relatórios e dashboards analíticos em tempo real.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/gerenciamento-tasks-pedacinho-do-ceu
+Site: https://tasks-pedacinho-do-ceu.vercel.app
+Descrição: lataforma centralizada de gerenciamento no estilo Scrum/Kanban desenvolvida para o restaurante Pedacinho do Céu, localizado na praia. O sistema abrange controle de projetos, tasks, sprints, financeiro, funcionários, notificações, BI e manutenção de aplicações — tudo em uma interface moderna com tema de praia.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/pedacinho-do-ceu-app-web-financeiro
+Site: https://finance-app-web-seven.vercel.app
+Descrição: Plataforma web completa para análise, visualização e previsão de dados de vendas do restaurante Pedacinho do Céu, desenvolvida com React e integrada ao banco de dados Supabase em tempo real.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/sistema-de-controle-de-consumo
+Site: https://sistema-de-controle-de-consumo.vercel.app
+Descrição: Restaurantes frequentemente precisam controlar o consumo de funcionários e outras pessoas, seja para desconto em folha de pagamento ou para controle interno. Este sistema automatiza todo o processo, desde o registro até a geração de relatórios profissionais.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/BI-restaurante-pedacinho-do-ceu
+Site: None
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/relatorio-vendas-pedacinho-do-ceu
+Site: https://relatorio-vendas-pedacinho-do-ceu.vercel.app
+Descrição: O Sistema de Análise de Vendas é uma solução web completa e intuitiva desenvolvida para auxiliar gestores de restaurantes, bares e estabelecimentos comerciais na análise de seus dados de vendas. Com interface moderna e responsiva, o sistema transforma relatórios complexos em visualizações claras e acionáveis.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/galeria-imagens-restaurante
+Site: https://restaurante-pedacinho-do-ceu.vercel.app
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/apk-relatorio-vendas
+Site: None
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/salario-funcionarios
+Site: https://salario-funcionarios.vercel.app
+Descrição: Sistema completo de gestão de pagamentos de 10% (gorjetas) para funcionários de restaurante, desenvolvido em ReactJS com Supabase, análises avançadas e Machine Learning.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/relatorio-impressora-fiscal
+Site: https://relatorio-impressora-fiscal.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/app-mobile-financeiro-pedacinho-do-ceu
+Site: None
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/blog-pedacinho-do-ceu
+Site: https://blog-pedacinho-do-ceu.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/salario-funcionario-web
+Site: https://salario-funcionario-web.vercel.app
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/relatorio-garcon
+Site: https://relatorio-garcon.vercel.app
+Descrição: Este sistema foi desenvolvido para automatizar a extração de dados de relatórios de vendas em PDF e gerar planilhas Excel com os valores de "Valor total dos acréscimos" (salários dos funcionários) separados por dia.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/restpedacinhodoceu.com.br
+Site: https://restpedacinhodoceu.com.br
+Descrição: Pedacinho do Céu é um site de restaurante totalmente responsivo, Responsivo para todos os dispositivos, construído usando HTML, CSS e JavaScript.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/dados-pedacinhodoceu
+Site: https://dados-restpedacinhodoceu.vercel.app
+Descrição: Sistema de visualização e análise financeira desenvolvido exclusivamente para o restaurante Pedacinho do Céu. Esta ferramenta oferece uma interface intuitiva para monitoramento de receitas, análise de tendências e planejamento financeiro.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/garcons
+Site: https://garcons.vercel.app
+Descrição: Este sistema web foi desenvolvido para auxiliar restaurantes na gestão e distribuição de gorjetas (os 10% do valor da conta) entre os garçons. O sistema permite o cadastro de funcionários, definição de turnos, registro de valores e cálculo automático da distribuição das gorjetas conforme diferentes critérios.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/api-restaurant
+Site: 
+Descrição: Online Restaurant API system using flask, flask-restful, sqlalchemy, marshmallow  The project has been developed using Flask- A python Micro-web framework and other additional packages describe below in Tech Stack Section.
+Stack: Python
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/pedacinho-website
+Site: https://pedacinhowebsite.vercel.app
+Descrição: O Dashboard Pedacinho do Céu é uma aplicação web profissional de análise financeira desenvolvida especificamente para o gerenciamento de receitas do restaurante. Combinando tecnologias modernas de frontend (React 18, Webpack 5) com inteligência artificial (Google Gemini 2.0 Flash), o sistema oferece insights automáticos.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/controle-gastos
+Site: https://outtake-guide.lovable.app/
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/apresentacao-relatorio
+Site: https://apresentacao-relatorio.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistemas-saas-restaurante/.github
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-extensions-for-vscode/extension-linkedin-navegador
+Site: 
+Descrição: Seu propósito principal é identificar vagas relevantes, comparar (fazer matching) essas vagas com o perfil do usuário e executar ações controladas (navegação, cliques, possíveis “Easy Apply”), tudo com mecanismos de segurança que tentam reduzir padrões óbvios de automação.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-extensions-for-vscode/sqlite-pro
+Site: None
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-extensions-for-vscode/hadoop-data-studio
+Site: None
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-extensions-for-vscode/extension-for-devs
+Site: 
+Descrição: Extensão completa para VS Code que oferece assistente IA integrado com Google Gemini 2.0, snippets avançados para desenvolvimento, temas personalizados, pets animados, dashboard interativo, clone rápido de repositórios, ferramentas de desenvolvimento e ambiente otimizado para o ecossistema PetCareAI
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-extensions-for-vscode/petcarescript-extension
+Site: https://marketplace.visualstudio.com/items?itemName=petcarescript.petcarescript
+Descrição: PetCareScript é uma linguagem de programação revolucionária projetada para tornar a codificação mais expressiva, legível e acessível para desenvolvedores de todos os níveis de habilidade. Esta extensão do VS Code fornece suporte abrangente para a linguagem PetCareScript.
+Stack: Shell
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-extensions-for-vscode/extensions
+Site: None
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-in-React-Native/social-dev
+Site: 
+Descrição: O SocialDev Mobile App é a versão nativa da plataforma SocialDev, desenvolvida com React Native e Expo. Oferece uma experiência móvel completa e otimizada para desenvolvedores, designers e estudantes se conectarem, compartilharem conhecimento, criarem currículos profissionais com IA e se prepararem para entrevistas técnicas.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-in-React-Native/algoritmos-complexidade
+Site: 
+Descrição: Aplicativo móvel completo para aprendizado de algoritmos e programação, desenvolvido com React Native e Expo.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-in-React-Native/.github
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-in-React-Native/naf
+Site: https://naf.ltdestacio.com.br/apk/naf.apk
+Descrição: Sistema Completo de Gestão para Núcleo de Apoio Contábil e Fiscal NAF Digital é uma aplicação móvel multiplataforma que moderniza e otimiza a gestão de atendimentos em Núcleos de Apoio Contábil e Fiscal (NAF), facilitando o trabalho de estudantes e coordenadores.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-in-React-Native/llm
+Site: 
+Descrição: O LLM AI Assistant é uma aplicação mobile desenvolvida em React Native que funciona como um assistente virtual inteligente para empresas. O sistema permite que funcionários e clientes façam perguntas sobre a empresa e recebam respostas precisas baseadas em uma base de conhecimento personalizada.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-in-React-Native/tasks
+Site: 
+Descrição:  Aplicativo móvel React Native desenvolvido com Expo para autenticação e navegação de usuários. Inclui sistema completo de login/logout, tela de carregamento, gerenciamento de estado e navegação segura. Solução moderna e responsiva para aplicações móveis cross-platform.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-in-React-Native/ArduinoStudy
+Site: 
+Descrição: O Arduino Study App é uma aplicação educacional revolucionária que combina inteligência artificial com um design moderno para proporcionar uma experiência de aprendizado personalizada em microcontroladores e IoT.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-in-React-Native/consultorio
+Site: 
+Descrição: Sistema completo para gestão de clínicas veterinárias e petshops desenvolvido com React Native e Expo. Inclui autenticação, dashboard com estatísticas, gestão de clientes e pets, histórico de consultas, interface responsiva e armazenamento local. Solução moderna para profissionais veterinários.
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-in-React-Native/iot-plant
+Site: None
+Descrição: Created by Rork
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-in-React-Native/iot-telescope-control
+Site: None
+Descrição: Created by Rork
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/developing-in-React-Native/app-disciplina-estacio
+Site: https://appdisciplinaestacio.vercel.app
+Descrição: VagasTI é um aplicativo mobile desenvolvido em React Native que conecta profissionais de tecnologia a oportunidades de emprego. O aplicativo oferece uma experiência completa de busca de vagas, rede de contatos profissionais, gerenciamento de perfil e integração com outras plataformas.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistema-saas-academia/equilibrio
+Site: None
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistema-saas-academia/site
+Site: https://site-five-ruby-21.vercel.app
+Descrição: None
+Stack: Vue
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistema-saas-academia/delete-conta-equilibrio
+Site: None
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistema-saas-academia/equilibrio-politicas-privacidade
+Site: https://equilibrio-politicas-privacidade.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistema-saas-academia/.github
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/sistema-saas-academia/supabase
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Smart-Agenda-Pro/SmartAgenda
+Site: None
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Smart-Agenda-Pro/expo-crash-resolver
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Smart-Agenda-Pro/.github
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/blog-estevam
+Site: https://blog-estevamsouza.vercel.app
+Descrição: Get Geeked out by Geeky, a personal Hugo blog theme that is fully responsive and super-fast.
+Stack: SCSS
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/novo-portfolio
+Site: 
+Descrição: Este é o meu portfólio digital pessoal, um espaço dedicado a demonstrar projetos, experimentos e artefatos de código aberto. O site funciona como um "laboratório digital" onde compartilho minhas experiências, descobertas técnicas e projetos em andamento.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/liquid-glass-link-in-bio
+Site: https://liquid-glass-link-in-bio.vercel.app
+Descrição: Uma página moderna de link bio com efeito de vidro líquido (liquid glass), desenvolvida com Next.js, React e Tailwind CSS. Ideal para profissionais que desejam apresentar seus links de forma elegante e profissional.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/personal-portfolio-website
+Site: https://estevamsouza.vercel.app
+Descrição: A Plataforma SaaS de Portfolio Profissional é uma aplicação web moderna de nível empresarial projetada para revolucionar o branding pessoal e a apresentação profissional. Construída com tecnologias de ponta, esta plataforma fornece uma solução abrangente para profissionais, desenvolvedores e empreendedores estabelecerem sua presença digital.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/curriculocv
+Site: 
+Descrição: Um modelo de portfólio minimalista, responsivo e personalizável criado com Astro e Tailwind CSS
+Stack: Astro
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/chatcurriculum.estevamsouza.com.br
+Site: https://chatcurriculum.estevamsouza.com.br
+Descrição: Plataforma automatizada de geração de currículos projetada para otimizar o processo de criação de CV. Implementa formatação inteligente de conteúdo, seleção profissional de modelos e otimização para diversos contextos profissionais.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/landingpage.estevamsouza.com.br
+Site: https://landingpage.estevamsouza.com.br
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/newsletter.estevamsouza.com.br
+Site: https://newsletter.estevamsouza.com.br
+Descrição: None
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/curriculo.estevamsouza.com.br
+Site: https://curriculo.estevamsouza.com.br
+Descrição: Repositório do meu portfólio pessoal e profissional desenvolvido com tecnologia Astro. Este projeto contém meu currículo completo, habilidades técnicas, experiências profissionais e formação acadêmica.
+Stack: CSS
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/bio.estevamsouza.com.br
+Site: https://bio.estevamsouza.com.br
+Descrição: Página de links de código aberto, personalizável via JSON. Feito com Astro 4.
+Stack: Astro
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/luke-portfolio.estevamsouza.com.br
+Site: https://estevamsouza.com.br
+Descrição: Este portfolio foi desenvolvido para apresentar de forma profissional e interativa os serviços, projetos e experiências de Estevam Souza, desenvolvedor Full Stack especializado em tecnologias modernas e soluções de inteligência artificial.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/blog.estevamsouza.com.br
+Site: https://blog.estevamsouza.com.br
+Descrição: Plataforma de blog profissional sofisticada utilizando recursos avançados do Next.js 13 para desempenho ideal e otimização SEO. Implementa Contentlayer para gerenciamento eficiente de conteúdo e Tailwind CSS para design responsivo
+Stack: MDX
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/vscode.estevamsouza.com.br
+Site: https://vscode.estevamsouza.com.br
+Descrição: Documentação detalhada de configurações do Visual Studio Code otimizadas para desenvolvimento profissional de software. Inclui guias abrangentes de configuração, recomendações de extensões e personalizações para aumentar a produtividade.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/landing-page-dados
+Site: https://landing-page-jet-six-40.vercel.app
+Descrição: Uma landing page estática que demonstra a apresentação visual e textual de um produto/serviço voltado para coleta e visualização de dados. Este repositório contém um protótipo simples baseado em HTML/CSS (arquivo principal: index.html) pensado para servir como ponto de partida, material de apresentação (pitch).
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/setup.estevamsouza.com.br
+Site: https://setup.estevamsouza.com.br
+Descrição: Exposição detalhada de configurações de ambiente de desenvolvimento e pesquisa profissional. Esta plataforma abrangente documenta configurações ideais de ferramentas, otimizações de fluxo de trabalho e aprimoramentos de produtividade para práticas modernas.
+Stack: Astro
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/artigos.estevamsouza.com.br
+Site: https://artigos.estevamsouza.com.br
+Descrição: Plataforma sofisticada de gerenciamento de conteúdo apresentando publicações profissionais e artigos técnicos. Apresenta categorização avançada, funcionalidade de busca e design responsivo.
+Stack: Astro
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Portfolio-Profissional/portfolio.estevamsouza.com.br
+Site: https://portfolio.estevamsouza.com.br
+Descrição: Portfólio profissional demonstrando ampla expertise em tecnologias modernas de desenvolvimento web. Apresenta domínio em desenvolvimento full-stack com JavaScript, TypeScript, React e Next.js, complementado por sólidos conhecimentos em gerenciamento de bancos de dados MongoDB e PostgreSQL.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Carreira-de-Analista-de-Dados/data-career-dashboard
+Site: https://v0-data-career-dashboard.vercel.app
+Descrição: This repository will stay in sync with your deployed chats on v0.app. Any changes you make to your deployed app will be automatically pushed to this repository from v0.app.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Carreira-de-Analista-de-Dados/analista-dados
+Site: https://analistadados.vercel.app
+Descrição: Portfólio profissional de tecnologia com foco em Dados, IA e Analytics, integrado com múltiplas funcionalidades de IA para análise de currículo, geração de exercícios, chat consultivo e rotinas de estudo personalizadas.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Freelancer-Profissional/playlist-barbearia-luiz
+Site: https://playlistbarbearialuiz.vercel.app
+Descrição: Um player de música web moderno e elegante desenvolvido especialmente para a Barbearia Luiz. Este projeto oferece uma experiência musical envolvente com interface intuitiva, suporte a múltiplas funcionalidades e design responsivo.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Freelancer-Profissional/barbearia-luiz
+Site: https://hogarbarbershop.com.br
+Descrição: Hogar Barbershop é uma aplicação web full-stack moderna desenvolvida com Next.js 15, React 19 e TypeScript, criada para revolucionar a experiência digital de uma barbearia tradicional em Biguaçu/SC. O projeto combina design contemporâneo, inteligência artificial e gestão administrativa avançada.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Freelancer-Profissional/portfolio-leo
+Site: https://leonardodaniel.vercel.app
+Descrição: Este projeto é um portfólio profissional full-stack desenvolvido com as tecnologias mais modernas do mercado. Combina uma interface pública elegante e responsiva com um poderoso painel administrativo que permite gerenciar todo o conteúdo do site de forma dinâmica, sem necessidade de alterações no código.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Freelancer-Profissional/gastonvera.com
+Site: https://gastonvera.com
+Descrição: Site profissional do fisioterapeuta Gaston Vera, apresentando serviços especializados em reabilitação física e fisioterapia esportiva. Desenvolvido com HTML, CSS e JavaScript, inclui chatbot IA para atendimento 24/7. Interface moderna e responsiva com Tailwind CSS e integração EmailJS para contato.
+Stack: CSS
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/github-analyse
+Site: 
+Descrição: Explore repositórios GitHub de forma inovadora com análise automática, geração de nomes criativos e extração inteligente de tecnologias usando o poder do Google Gemini AI.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/prompt-create-language
+Site: None
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/modern-crypto-interface
+Site: https://criptos-tau.vercel.app
+Descrição: Uma dashboard moderna e interativa para visualização de carteiras de criptomoedas com design futurista.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/google-dorks-academy
+Site: https://googledorksacademy.vercel.app
+Descrição: Uma plataforma educacional interativa para aprender técnicas avançadas de pesquisa no Google (Google Dorks). Este projeto abrange desde conceitos básicos até aplicações avançadas, com exemplos práticos e ferramentas interativas para criar e testar consultas personalizadas.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/invest-educa
+Site: https://investeduca.vercel.app
+Descrição: O InvestEduca é um site abrangente de educação financeira e investimentos desenvolvido em português brasileiro. Ele apresenta diversos recursos educacionais e ferramentas interativas para investidores iniciantes e experientes, abordando tópicos que vão desde conceitos básicos de investimento até estratégias avançadas em criptomoedas e DeFi.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/festa-formatura
+Site: https://festaformatura.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/cardapio-formatura
+Site: https://cardapioformatura.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/commit-genius
+Site: 
+Descrição: commit-genius é uma ferramenta profissional para gerar mensagens de commit convencionais para projetos de desenvolvimento de software. Ela ajuda equipes a manter histórico de commit consistente e significativo em diferentes tipos de projetos.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/my-playlist
+Site: https://playlistestevam.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/cyber-term
+Site: https://cyberterm.vercel.app
+Descrição: Um simulador interativo de terminal Linux baseado em web, projetado especificamente para treinamento e educação em cybersegurança. Pratique comandos Linux e ferramentas de segurança em um ambiente controlado, diretamente no navegador.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/plano-estudos
+Site: https://plano-estudos.vercel.app
+Descrição: DevBackend Dashboard é uma aplicação web completa projetada para organizar sua jornada de aprendizado e desenvolvimento profissional no ecossistema backend JavaScript/TypeScript. Esta ferramenta não apenas oferece um plano de estudos estruturado, mas também fornece funcionalidades para acompanhar seu progresso, gerenciar projetos pessoais.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/material.aprendanaweb.com.br
+Site: https://material-aprendanaweb-com-br.vercel.app
+Descrição: None
+Stack: HTML
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/automacaon8n.vercel.app
+Site: https://automacaon8n.vercel.app
+Descrição: None
+Stack: Roff
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/whatsapp-dify-bot
+Site: https://whatsapp-dify-bot.onrender.com
+Descrição: Este bot integra o WhatsApp com o Dify AI para respostas automatizadas.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/gerador-de-documentacao-README-github
+Site: 
+Descrição: CLI que gera belos arquivos README.md. irá sugerir respostas padrão lendo o seu e configuração.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/landing-page-fase-beta
+Site: None
+Descrição: None
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/1990
+Site: 
+Descrição: Faça sua história no GitHub de volta a 1990.
+Stack: Shell
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/tesla-homepage-clone-develop
+Site: https://tesla-homepage-clone-develop.vercel.app
+Descrição: UI Clone with React
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/burger-api
+Site: 
+Descrição: Projeto 5 - Burger Queen API do bootcamp de Front-End da SAP006 Laboratória 💛API REST criada para a hamburgueria Divino Burger, desenvolvida com Node JS, PostgreSQL e Sequelize.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/Organizar-Repositorios/starbucks-cli
+Site: 
+Descrição: ☕ Starbucks store finder CLI
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/ltd2026-1/doc
+Site: None
+Descrição: None
+Stack: None
+Logo: 
+--------------------------------------------------

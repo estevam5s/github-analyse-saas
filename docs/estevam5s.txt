@@ -1,0 +1,549 @@
+Github: https://github.com/estevam5s/website [PRIVADO]
+Site: https://estevamsouza.com.br
+Descrição: Landing page pessoal de Estevam Souza — Engenheiro de Dados. Design system monochromático, com animações GSAP, scroll suave via Lenis e suporte bilíngue PT/EN.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/estevam5s/ltd-envio-email [PRIVADO]
+Site: https://ltd-envio-email.vercel.app
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/J.A.R.V.I.S [PRIVADO]
+Site: https://j-a-r-v-i-s-dusky.vercel.app
+Descrição: O J.A.R.V.I.S é um assistente de IA avançado construído como uma aplicação web full-stack. Inspirado no icônico sistema do Tony Stark no universo Marvel, este projeto traz para a realidade a experiência de ter um assistente inteligente que ouve, entende, fala e aprende — tudo diretamente pelo navegador.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/ltd-Analise-de-Business-Plans [PRIVADO]
+Site: https://ltd-analise-de-business-plans.vercel.app
+Descrição: O BizAnalyticsAI é uma plataforma SaaS de análise de negócios que utiliza Inteligência Artificial para gerar planos de negócios dinâmicos e data-driven. A plataforma permite que empreendedores validem suas ideias, calculem viabilidade financeira e recebam uma nota de probabilidade de sucesso baseada em dados reais de mercado.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/rebecaluizeferreira [PRIVADO]
+Site: https://rebecaluizeferreira.vercel.app
+Descrição: Sem descrição disponível
+Stack: HTML
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/shannon
+Site: https://keygraph.io/
+Descrição: Shannon Lite is an autonomous, white-box AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+Stack: N/A
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/antigravity-awesome-skills
+Site: https://sickn33.github.io/antigravity-awesome-skills/
+Descrição: Installable GitHub library of 1,304+ agentic skills for Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, and more. Includes installer CLI, bundles, workflows, and official/community skill collections.
+Stack: N/A
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/v0-landing-page-restaurante [PRIVADO]
+Site: https://v0-landing-page-restaurante-xi.vercel.app
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/estevam5s
+Site: https://estevam-portfolio.vercel.app
+Descrição: Profissional movido por tecnologia, inovação e excelência técnica, com sólida formação em desenvolvimento de software, banco de dados e infraestrutura de sistemas. Atua na área de Engenharia de Dados, aplicando conhecimentos em Python, SQL, ETL e Business Intelligence para transformar grandes volumes de informações em insights estratégicos.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/ltd-platform
+Site: https://www.ltdestacio.com.br
+Descrição: O LTD (Laboratório de Transformação Digital) é um projeto de extensão universitária vinculado à Estácio — Campus Florianópolis/SC. O laboratório atua em parceria com as Prefeituras de São José e Florianópolis, desenvolvendo soluções tecnológicas para a modernização da administração pública.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/ltd-seo-lib
+Site: https://www.npmjs.com/package/ltd-seo-lib
+Descrição: Professional SEO, Security and Performance Analyzer for Node.js
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/cli-commit
+Site: https://www.npmjs.com/package/ltd-cli-commit
+Descrição: Professional CLI tool for creating conventional commits with Husky integration
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/blog-pedacinho-do-ceu [PRIVADO]
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/personal-links [PRIVADO]
+Site: https://v0-next-js-application-nine-woad.vercel.app
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/tutor-dashboard-ltd [PRIVADO]
+Site: https://v0-tutor-dashboard-delta-ten.vercel.app
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/saas-infographic-generator [PRIVADO]
+Site: https://v0-ai-infographic-generator-phi.vercel.app
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/saas-ai-infographic-generator [PRIVADO]
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: N/A
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/linkedin-analyzer [PRIVADO]
+Site: https://v0-pulse-engineering-metrics-and-i-omega.vercel.app/
+Descrição: O LinkedIn Profile Analyzer é uma aplicação web completa que transforma os dados brutos do seu perfil LinkedIn em insights visuais e analíticos acionáveis. Ao importar a exportação oficial de dados do LinkedIn (arquivo .zip), o sistema processa e exibe análises sobre experiências, habilidades, certificações, recomendações, publicações e conquistas.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/commitforge
+Site: https://commitforge.vercel.app
+Descrição: CommitForge é uma ferramenta completa para criar commits retroativos no Git com datas personalizadas. Permite registrar o histórico real de desenvolvimento de projetos antigos, preencher períodos no gráfico de contribuições do GitHub ou organizar o histórico de um repositório com datas precisas.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/teste
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: CSS
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/site-lua
+Site: N/A
+Descrição: Página interativa sobre a Lua — o satélite natural da Terra
+Stack: CSS
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/web-auditoria-defensiva [PRIVADO]
+Site: https://auditoria-supabase-defensiva-v2.vercel.app
+Descrição: Supabase Guard é uma ferramenta de auditoria defensiva de código aberto projetada para identificar e reportar vulnerabilidades em projetos Supabase e aplicações web modernas.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/relatorio-vendas-pedacinho-do-ceu [PRIVADO]
+Site: https://relatorio-vendas-pedacinho-do-ceu.vercel.app
+Descrição: O Sistema de Análise de Vendas é uma solução web completa e intuitiva desenvolvida para auxiliar gestores de restaurantes, bares e estabelecimentos comerciais na análise de seus dados de vendas. Com interface moderna e responsiva, o sistema transforma relatórios complexos em visualizações claras e acionáveis.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/v0-community-events-dashboard-from [PRIVADO]
+Site: https://v0-community-events-dashboard-from-xi.vercel.app
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/v0-snippet-manager [PRIVADO]
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/v0-spotify-music-streaming-app [PRIVADO]
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/v0-coffee-shop-inventory [PRIVADO]
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/v0-digisolver-clone [PRIVADO]
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/v0-optimus-the-ai-platform-to-bu [PRIVADO]
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/v0-fork-of-fur-sure-landing-page [PRIVADO]
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/v0-premium-saa-s-landing-page [PRIVADO]
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/v0-devflow-saa-s-website [PRIVADO]
+Site: https://v0-devflow-saa-s-website-tau-one.vercel.app/
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/v0-isometric-data-platform-landing [PRIVADO]
+Site: https://v0-isometric-data-platform-landing-delta.vercel.app/
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/NetGuard [PRIVADO]
+Site: https://v0-network-traffic-analyzer-w-moc-xi.vercel.app
+Descrição: NetGuard é um sistema profissional de monitoramento e análise de tráfego de rede em tempo real, desenvolvido com tecnologia de ponta e design futurista. O sistema permite capturar, analisar e monitorar pacotes de rede, detectar ameaças, testar velocidade de conexão e muito mais.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/cluster [PRIVADO]
+Site: https://cluster-local.vercel.app
+Descrição: Ferramentas para analisar, fazer backup e migrar configurações entre Macs de forma automatizada.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/mission-control [PRIVADO]
+Site: https://mission-control-agents.vercel.app
+Descrição: AI Agent Orchestration Dashboard
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/cluster-supabase [PRIVADO]
+Site: https://cluster-supabase.vercel.app
+Descrição: Supabase Cluster é uma plataforma completa de gerenciamento de projetos Supabase, desenvolvida para facilitar a administração de múltiplas contas, organizações e projetos em um único lugar.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/dash-estudos [PRIVADO]
+Site: https://dash-estudos.vercel.app
+Descrição: Um dashboard interativo para gerenciamento e acompanhamento de rotina de estudos em Engenharia de Dados. O projeto permite organizar blocos de estudo, fazer check-ins diários, acompanhar performance, gerenciar níveis de aprendizado e catalogar tecnologias.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/financial-analytics-saas [PRIVADO]
+Site: https://v0-financial-analytics-dashboard-alpha.vercel.app/
+Descrição: O Financial Analytics Dashboard é uma aplicação web profissional de análise financeira pessoal, construída com Next.js 16 e integrada em tempo real com a API Pierre Finance para extração automática de dados bancários, transações, cartões de crédito, parcelas e faturas.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/galeria-fotos-faculdade [PRIVADO]
+Site: https://galeria-fotos-faculdade.vercel.app
+Descrição: Este é um álbum digital de formatura interativo criado para celebrar e preservar as memórias da jornada acadêmica de Estevam no curso de Sistemas de Informação.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/datalab-cli [PRIVADO]
+Site: N/A
+Descrição: DataLab CLI é uma ferramenta de linha de comando profissional para criar e gerenciar ambientes de Ciência de Dados em Kubernetes (Kind), com suporte a múltiplos ambientes simultâneos.
+Stack: Go
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/portfolio [PRIVADO]
+Site: https://estevam-souza-eng-dados.vercel.app
+Descrição: Portfólio profissional full-stack com painel administrativo completo conectado ao Supabase (PostgreSQL + Auth + Storage). O site público é uma SPA React (bundled via Vite) com conteúdo dinâmico carregado do banco de dados em tempo real. Toda a gestão de conteúdo é feita através de um admin panel construído com Vanilla JS/HTML/CSS.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/fitui
+Site: N/A
+Descrição: Terminal based expense tracker built in rust
+Stack: N/A
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/Astralang [PRIVADO]
+Site: N/A
+Descrição: AstraLang é uma linguagem de programação compilada, de alta performance, projetada para competir com as linguagens mais modernas do mercado como Rust, Go e C++. Desenvolvida com foco em segurança, produtividade e performance, AstraLang combina o melhor dos paradigmas orientado a objetos e funcional.
+Stack: Makefile
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/consultoria-em-ia [PRIVADO]
+Site: https://v0-lp-reny-grando-ebon.vercel.app
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/ai-data-scientist [PRIVADO]
+Site: https://v0-ai-data-scientist-flax.vercel.app
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/galeria-fotos-pedacinho-do-ceu [PRIVADO]
+Site: https://v0-personalized-meal-delivery-app-neon-beta.vercel.app
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/interprise-pet-care [PRIVADO]
+Site: https://v0-proactive-pet-care-ten.vercel.app
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/modern-task-management [PRIVADO]
+Site: https://v0-tasko-modern-task-management-puce.vercel.app
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/modern-smart-home-dashboard [PRIVADO]
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/DCC
+Site: N/A
+Descrição: O Docker Control Center é um painel de administração que permite gerenciar todos os aspectos do seu ambiente Docker local de forma intuitiva e eficiente. Ideal para desenvolvedores e administradores de sistemas que precisam de uma interface visual para gerenciar containers, imagens, volumes e redes Docker.
+Stack: TypeScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/Stock_Manager
+Site: N/A
+Descrição: Aplicação de controle de estoque com interface Tkinter, usando Banco de Dados SQL e análises de dados.
+Stack: Python
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/hsrb_sistemas
+Site: N/A
+Descrição: Sitema para Clínicas parceiras
+Stack: N/A
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/outro-portfolio
+Site: N/A
+Descrição: Created from HugoBlox template: hugo-theme-developer-portfolio
+Stack: N/A
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/aegisarch-linux [PRIVADO]
+Site: N/A
+Descrição: AegisArch Linux is a professional security-focused distribution based on Arch Linux, designed for cybersecurity professionals, penetration testers, forensic analysts, and DevSecOps engineers.
+Stack: Shell
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/sistema-provas [PRIVADO]
+Site: https://sistema-provas-zeta.vercel.app
+Descrição: Um sistema completo desenvolvido em ReactJS para gerenciar provas e simulados de pós-graduação, com funcionalidades abrangentes de cadastro, visualização, execução de simulados e análise de desempenho.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/AegisX [PRIVADO]
+Site: N/A
+Descrição: AegisX é uma linguagem de programação de propósito geral especializada em cibersegurança ética, desenvolvida inteiramente em Python 3.
+Stack: Python
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/controle-caixa [PRIVADO]
+Site: N/A
+Descrição: Sistema de controle de caixa para gerenciamento de vendas, estoque e finanças.
+Stack: Java
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/Axiom-cpp [PRIVADO]
+Site: N/A
+Descrição: Axiom++ é uma linguagem de programação de propósito geral, fortemente orientada a objetos, projetada para fornecer performance de nível C++ com segurança moderna.
+Stack: C++
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/MQL [PRIVADO]
+Site: N/A
+Descrição: MQL (Modular Quantum Language) é uma linguagem de consulta e banco de dados NoSQL multi-model distribuído.
+Stack: Go
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/Quasar [PRIVADO]
+Site: N/A
+Descrição: Quasar é uma linguagem de programação moderna e expressiva que transforma conceitos tradicionais de programação em uma experiência intuitiva e inspirada no universo. Combinando a elegância do Python com palavras-chave temáticas cósmicas, Quasar faz a programação parecer uma exploração espacial.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/PetCareScript [PRIVADO]
+Site: https://www.npmjs.com/package/petcarescript
+Descrição: PetCareScript é uma linguagem de programação revolucionária que combina simplicidade, poder e elegância. Desenvolvida pela PetCareAI, ela oferece uma sintaxe naturalmente legível que torna a programação mais humana e acessível.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/OrbisML [PRIVADO]
+Site: N/A
+Descrição: OrbisML é uma linguagem de marcação moderna e expressiva projetada para criar interfaces web de forma rápida e elegante. Ela combina a simplicidade de HTML com a poder de linguagens como JSX e Pug, oferecendo uma sintaxe limpa baseada em indentação que é fácil de ler e manter.
+Stack: Rust
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/KronosSQL [PRIVADO]
+Site: N/A
+Descrição: O KronosSQL é um sistema de banco de dados SQL de nova geração, projetado para aplicações modernas
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/DataForge [PRIVADO]
+Site: https://dataforge-pi.vercel.app
+Descrição: A revolutionary programming language built on Python with intuitive syntax, powerful data processing capabilities, and modern language features.
+Stack: Python
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/site-stefani [PRIVADO]
+Site: https://stefani-advogada.vercel.app
+Descrição: Sem descrição disponível
+Stack: HTML
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/clonagem-websites-avancada [PRIVADO]
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: HTML
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/estudos-algoritmos
+Site: N/A
+Descrição: 🕹️ Material das aulas de Criação de Aplicações e Sistemas 🕹️
+Stack: N/A
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/studynotes
+Site: https://bellesamways.github.io/studynotes
+Descrição: Repositório para armazenar todas as anotações de cursos feitos
+Stack: N/A
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/bitcoin-wallet [PRIVADO]
+Site: N/A
+Descrição: O próprio Electrum é Python puro, e assim são a maioria das dependências necessárias, e mas nem tudo. As seções a seguir descrevem como executar a partir do código-fonte, mas aqui é um TL;DR
+Stack: Python
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/bruteforce
+Site: N/A
+Descrição: Este é um sistema web completo para teste de segurança em redes WiFi, desenvolvido com tecnologias modernas e interface visual intuitiva. O projeto foi criado com base no script Python WifiBF.py e expandido para incluir:
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/astronomia [PRIVADO]
+Site: https://astronomia-seven.vercel.app
+Descrição: Através da integração inteligente de hardware acessível (Arduino), APIs científicas (NASA), inteligência artificial (Google Gemini) e uma interface web moderna (React), o projeto transforma qualquer telescópio convencional em um observatório automatizado capaz de rastrear, observar e fotografar objetos celestes com precisão profissional.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/laboratorio-devops
+Site: N/A
+Descrição: Sem descrição disponível
+Stack: N/A
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/nvseguros.com.br [PRIVADO]
+Site: https://nvseguros.vercel.app
+Descrição: Clone de um site onde eu trabalhei por algumas semanas.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/voltbras.com [PRIVADO]
+Site: https://voltbras.onrender.com
+Descrição: Clone de um site onde eu trabalhei por algumas semanas.
+Stack: HTML
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/SetupOrion
+Site: https://oriondesign.art.br
+Descrição: Dito como o maior e melhor Setup de soluções Open Source, 100% Gratuito.
+Stack: N/A
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/stellarium
+Site: https://stellarium.org
+Descrição: O Stellarium é um software GPL gratuito que torna os céus realistas em tempo real com o OpenGL. Está disponível para Linux/Unix, Windows e macOS. Com Stellarium, você realmente vê o que pode ver com seus olhos, binóculos ou um pequeno telescópio.
+Stack: N/A
+Logo: 
+--------------------------------------------------
+
+Github: https://github.com/estevam5s/alexa-skill
+Site: N/A
+Descrição: Skill avançada para Alexa aproveitando capacidades de IA do GPT-4 para interações por voz aprimoradas. Implementa processamento sofisticado de linguagem natural e geração de respostas.
+Stack: JavaScript
+Logo: 
+--------------------------------------------------
+Github: https://github.com/estevam5s/eloquente-javascript
+Site: N/A
+Descrição: Tradução do livro Eloquent JavaScript - 2ª edição.
+Stack: N/A
+Logo: 

@@ -1,0 +1,522 @@
+{% extends "base.html" %}
+
+{% block title %}Análise Avançada - {{ data.repository.name }}{% endblock %}
+
+{% block content %}
+<div class="container-fluid px-2">
+    <!-- Header Section -->
+    <div class="hero-section-fullscreen text-center">
+        <div class="container-fluid">
+            <div class="row justify-content-center">
+                <div class="col-lg-12">
+                    <div class="hero-content">
+                        <div class="hero-icon mb-3">
+                            <i class="fas fa-chart-line fa-3x text-primary"></i>
+                        </div>
+                        <h1 class="display-5 fw-bold text-white mb-3">
+                            Análise Avançada com IA
+                        </h1>
+                        <p class="lead text-white mb-4">
+                            Análise completa do repositório <strong>{{ data.repository.name }}</strong> 
+                            com insights de IA e visualizações interativas
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Repository Summary -->
+    <div class="repository-summary-section py-4">
+        <div class="container-fluid">
+            <div class="row justify-content-center">
+                <div class="col-lg-12">
+                    <div class="card shadow-lg border-0 mb-4">
+                        <div class="card-header bg-gradient-primary text-white">
+                            <div class="row align-items-center">
+                                <div class="col-md-8">
+                                    <h4 class="mb-0">
+                                        <i class="fab fa-github me-2"></i>
+                                        {{ data.repository.full_name }}
+                                    </h4>
+                                </div>
+                                <div class="col-md-4 text-end">
+                                    <div class="repo-badges">
+                                        <span class="badge bg-info">
+                                            <i class="fas fa-star"></i> {{ data.repository.stargazers_count }}
+                                        </span>
+                                        <span class="badge bg-success ms-2">
+                                            <i class="fas fa-code-branch"></i> {{ data.repository.forks_count }}
+                                        </span>
+                                        <span class="badge bg-warning ms-2">
+                                            <i class="fas fa-exclamation-circle"></i> {{ data.repository.open_issues_count }}
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-8">
+                                    <p class="text-muted mb-3">{{ data.repository.description or 'Sem descrição' }}</p>
+                                    <div class="repo-links">
+                                        <a href="{{ data.repository.html_url }}" target="_blank" class="btn btn-outline-primary btn-sm me-2">
+                                            <i class="fab fa-github"></i> GitHub
+                                        </a>
+                                        {% if data.repository.homepage %}
+                                            <a href="{{ data.repository.homepage }}" target="_blank" class="btn btn-outline-info btn-sm">
+                                                <i class="fas fa-globe"></i> Website
+                                            </a>
+                                        {% endif %}
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="repo-stats">
+                                        <div class="row text-center">
+                                            <div class="col-4">
+                                                <div class="stat-item">
+                                                    <div class="stat-number">{{ data.repository.size }}</div>
+                                                    <div class="stat-label">KB</div>
+                                                </div>
+                                            </div>
+                                            <div class="col-4">
+                                                <div class="stat-item">
+                                                    <div class="stat-number">{{ data.repository.watchers_count or 0 }}</div>
+                                                    <div class="stat-label">Watchers</div>
+                                                </div>
+                                            </div>
+                                            <div class="col-4">
+                                                <div class="stat-item">
+                                                    <div class="stat-number">{{ data.repository.network_count or 0 }}</div>
+                                                    <div class="stat-label">Network</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Analysis Section -->
+    <div class="ai-analysis-section py-4">
+        <div class="container-fluid">
+            <div class="row justify-content-center">
+                <div class="col-lg-12">
+                    <div class="card shadow-lg border-0 mb-4">
+                        <div class="card-header bg-gradient-success text-white">
+                            <h4 class="mb-0">
+                                <i class="fas fa-brain me-2"></i>
+                                Análise com Inteligência Artificial
+                            </h4>
+                        </div>
+                        <div class="card-body">
+                            <div class="ai-content" id="aiAnalysisContent">
+                                <!-- Content will be rendered here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Charts and Statistics Section -->
+    <div class="charts-section py-4">
+        <div class="container-fluid">
+            <div class="row">
+                <!-- Languages Chart -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow-lg border-0">
+                        <div class="card-header bg-gradient-info text-white">
+                            <h5 class="mb-0">
+                                <i class="fas fa-code me-2"></i>
+                                Distribuição de Linguagens
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            <canvas id="languagesChart" width="400" height="300"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Commit Activity Chart -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow-lg border-0">
+                        <div class="card-header bg-gradient-warning text-white">
+                            <h5 class="mb-0">
+                                <i class="fas fa-chart-bar me-2"></i>
+                                Atividade de Commits
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            <canvas id="commitsChart" width="400" height="300"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contributors Chart -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow-lg border-0">
+                        <div class="card-header bg-gradient-danger text-white">
+                            <h5 class="mb-0">
+                                <i class="fas fa-users me-2"></i>
+                                Top Contribuidores
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            <canvas id="contributorsChart" width="400" height="300"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Code Frequency Chart -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow-lg border-0">
+                        <div class="card-header bg-gradient-dark text-white">
+                            <h5 class="mb-0">
+                                <i class="fas fa-chart-line me-2"></i>
+                                Frequência de Código
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            <canvas id="codeFrequencyChart" width="400" height="300"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Commits Section -->
+    <div class="recent-commits-section py-4">
+        <div class="container-fluid">
+            <div class="row justify-content-center">
+                <div class="col-lg-12">
+                    <div class="card shadow-lg border-0">
+                        <div class="card-header bg-gradient-secondary text-white">
+                            <h4 class="mb-0">
+                                <i class="fas fa-history me-2"></i>
+                                Commits Recentes
+                            </h4>
+                        </div>
+                        <div class="card-body">
+                            <div class="commits-list">
+                                {% if data.commits %}
+                                    {% for commit in data.commits[:10] %}
+                                        <div class="commit-item mb-3 p-3 border-start border-primary border-3">
+                                            <div class="row align-items-center">
+                                                <div class="col-md-8">
+                                                    <h6 class="mb-1">{{ commit.commit.message[:100] }}{% if commit.commit.message|length > 100 %}...{% endif %}</h6>
+                                                    <small class="text-muted">
+                                                        por <strong>{{ commit.commit.author.name }}</strong> em 
+                                                        {{ commit.commit.author.date[:10] }}
+                                                    </small>
+                                                </div>
+                                                <div class="col-md-4 text-end">
+                                                    <a href="{{ commit.html_url }}" target="_blank" class="btn btn-outline-primary btn-sm">
+                                                        <i class="fab fa-github"></i> Ver Commit
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    {% endfor %}
+                                {% else %}
+                                    <div class="text-center text-muted py-4">
+                                        <i class="fas fa-info-circle fa-2x mb-3"></i>
+                                        <p>Nenhum commit encontrado</p>
+                                    </div>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Include Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<!-- Include Marked.js for markdown rendering -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+<script>
+// Preparar dados
+const languagesData = {{ data.languages | tojson | safe }};
+const commitsData = {{ data.statistics.commits | tojson | safe }};
+const contributorsData = {{ data.contributors | tojson | safe }};
+const codeFrequencyData = {{ data.statistics.code_frequency | tojson | safe }};
+const aiAnalysisText = {{ data.ai_analysis | tojson | safe }};
+
+// Render AI analysis with markdown
+document.addEventListener('DOMContentLoaded', function() {
+    if (aiAnalysisText && typeof marked !== 'undefined') {
+        // Configure marked for better rendering
+        marked.setOptions({
+            breaks: true,
+            gfm: true,
+            sanitize: false
+        });
+        
+        const renderedHtml = marked.parse(aiAnalysisText);
+        document.getElementById('aiAnalysisContent').innerHTML = renderedHtml;
+    } else {
+        // Fallback if marked.js fails to load
+        document.getElementById('aiAnalysisContent').innerHTML = aiAnalysisText || 'Análise não disponível.';
+    }
+});
+
+// Chart.js default configuration
+Chart.defaults.font.family = 'Inter, system-ui, sans-serif';
+Chart.defaults.color = '#6c757d';
+
+// Languages Chart
+if (languagesData && Object.keys(languagesData).length > 0) {
+    const languagesCtx = document.getElementById('languagesChart').getContext('2d');
+    const languagesChart = new Chart(languagesCtx, {
+        type: 'doughnut',
+        data: {
+            labels: Object.keys(languagesData),
+            datasets: [{
+                data: Object.values(languagesData),
+                backgroundColor: [
+                    '#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0',
+                    '#9966FF', '#FF9F40', '#FF6384', '#C9CBCF'
+                ],
+                borderWidth: 2,
+                borderColor: '#fff'
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    position: 'bottom',
+                    labels: {
+                        padding: 20,
+                        usePointStyle: true
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        label: function(context) {
+                            const total = context.dataset.data.reduce((a, b) => a + b, 0);
+                            const percentage = ((context.raw / total) * 100).toFixed(1);
+                            return context.label + ': ' + percentage + '%';
+                        }
+                    }
+                }
+            }
+        }
+    });
+}
+
+// Commits Activity Chart
+if (commitsData && commitsData.length > 0) {
+    const commitsCtx = document.getElementById('commitsChart').getContext('2d');
+    const weeks = commitsData.map(item => new Date(item.week * 1000).toLocaleDateString());
+    const commits = commitsData.map(item => item.total);
+    
+    const commitsChart = new Chart(commitsCtx, {
+        type: 'line',
+        data: {
+            labels: weeks,
+            datasets: [{
+                label: 'Commits por Semana',
+                data: commits,
+                borderColor: '#36A2EB',
+                backgroundColor: 'rgba(54, 162, 235, 0.1)',
+                fill: true,
+                tension: 0.4
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+                y: {
+                    beginAtZero: true
+                }
+            }
+        }
+    });
+}
+
+// Contributors Chart
+if (contributorsData && contributorsData.length > 0) {
+    const contributorsCtx = document.getElementById('contributorsChart').getContext('2d');
+    const topContributors = contributorsData.slice(0, 10);
+    
+    const contributorsChart = new Chart(contributorsCtx, {
+        type: 'bar',
+        data: {
+            labels: topContributors.map(c => c.login),
+            datasets: [{
+                label: 'Contribuições',
+                data: topContributors.map(c => c.contributions),
+                backgroundColor: '#FF6384',
+                borderColor: '#FF6384',
+                borderWidth: 1
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+                y: {
+                    beginAtZero: true
+                }
+            }
+        }
+    });
+}
+
+// Code Frequency Chart
+if (codeFrequencyData && codeFrequencyData.length > 0) {
+    const codeFrequencyCtx = document.getElementById('codeFrequencyChart').getContext('2d');
+    const weeks = codeFrequencyData.map(item => new Date(item[0] * 1000).toLocaleDateString());
+    const additions = codeFrequencyData.map(item => item[1]);
+    const deletions = codeFrequencyData.map(item => Math.abs(item[2]));
+    
+    const codeFrequencyChart = new Chart(codeFrequencyCtx, {
+        type: 'bar',
+        data: {
+            labels: weeks,
+            datasets: [
+                {
+                    label: 'Adições',
+                    data: additions,
+                    backgroundColor: '#4BC0C0',
+                    borderColor: '#4BC0C0',
+                    borderWidth: 1
+                },
+                {
+                    label: 'Remoções',
+                    data: deletions,
+                    backgroundColor: '#FF6384',
+                    borderColor: '#FF6384',
+                    borderWidth: 1
+                }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+                y: {
+                    beginAtZero: true
+                }
+            }
+        }
+    });
+}
+</script>
+
+<style>
+.bg-gradient-primary {
+    background: linear-gradient(45deg, #007bff, #0056b3);
+}
+
+.bg-gradient-success {
+    background: linear-gradient(45deg, #28a745, #1e7e34);
+}
+
+.bg-gradient-info {
+    background: linear-gradient(45deg, #17a2b8, #117a8b);
+}
+
+.bg-gradient-warning {
+    background: linear-gradient(45deg, #ffc107, #d39e00);
+}
+
+.bg-gradient-danger {
+    background: linear-gradient(45deg, #dc3545, #bd2130);
+}
+
+.bg-gradient-secondary {
+    background: linear-gradient(45deg, #6c757d, #545b62);
+}
+
+.bg-gradient-dark {
+    background: linear-gradient(45deg, #343a40, #1d2124);
+}
+
+.ai-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #495057;
+}
+
+.ai-content h1, .ai-content h2, .ai-content h3, .ai-content h4 {
+    color: #28a745;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.ai-content h1:first-child, .ai-content h2:first-child {
+    margin-top: 0;
+}
+
+.ai-content ul, .ai-content ol {
+    margin-left: 2rem;
+}
+
+.ai-content li {
+    margin-bottom: 0.5rem;
+}
+
+.commit-item {
+    background: #f8f9fa;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.commit-item:hover {
+    background: #e9ecef;
+    transform: translateX(5px);
+}
+
+.stat-item {
+    text-align: center;
+    padding: 0.5rem;
+}
+
+.stat-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: #6c757d;
+    text-transform: uppercase;
+}
+
+.repo-badges .badge {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.75rem;
+}
+
+canvas {
+    max-height: 300px;
+}
+
+@media (max-width: 768px) {
+    .repo-badges {
+        margin-top: 1rem;
+        text-align: left !important;
+    }
+    
+    .stat-item {
+        margin-bottom: 1rem;
+    }
+}
+</style>
+{% endblock %}

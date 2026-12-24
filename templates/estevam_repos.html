@@ -1,0 +1,899 @@
+{% extends "base.html" %}
+
+{% block title %}Repositórios Estevam5s - GitHub Repository Analyzer{% endblock %}
+
+{% block content %}
+<div class="container-fluid px-2">
+    <!-- Header Section -->
+    <div class="hero-section-fullscreen text-center">
+        <div class="container-fluid">
+            <div class="row justify-content-center">
+                <div class="col-lg-12">
+                <div class="hero-content">
+                    <div class="hero-icon mb-3">
+                        <i class="fab fa-github fa-3x text-primary"></i>
+                    </div>
+                    <h1 class="display-5 fw-bold text-gradient mb-3">
+                        Repositórios Estevam5s
+                    </h1>
+                    <p class="lead text-white mb-4">
+                        Explore todos os repositórios públicos e privados do <strong>estevam5s</strong> com análise detalhada de tecnologias e estatísticas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Statistics Section -->
+    <div class="stats-section-fullscreen py-4 mb-4">
+        <div class="container-fluid">
+            <div class="row text-center" id="repository-stats">
+                <div class="col-md-2 col-6">
+                    <div class="stat-card-large">
+                        <div class="stat-icon">
+                            <i class="fas fa-code-branch text-primary"></i>
+                        </div>
+                        <div class="stat-number" id="total-repos">0</div>
+                        <div class="stat-label text-muted">Total</div>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="stat-card-large">
+                        <div class="stat-icon">
+                            <i class="fas fa-unlock text-success"></i>
+                        </div>
+                        <div class="stat-number text-success" id="public-repos">0</div>
+                        <div class="stat-label text-muted">Públicos</div>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="stat-card-large">
+                        <div class="stat-icon">
+                            <i class="fas fa-lock text-warning"></i>
+                        </div>
+                        <div class="stat-number text-warning" id="private-repos">0</div>
+                        <div class="stat-label text-muted">Privados</div>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="stat-card-large">
+                        <div class="stat-icon">
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <div class="stat-number" id="total-stars">0</div>
+                        <div class="stat-label text-muted">Stars</div>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="stat-card-large">
+                        <div class="stat-icon">
+                            <i class="fas fa-code-branch text-info"></i>
+                        </div>
+                        <div class="stat-number" id="total-forks">0</div>
+                        <div class="stat-label text-muted">Forks</div>
+                    </div>
+                </div>
+                <div class="col-md-2 col-6">
+                    <div class="stat-card-large">
+                        <div class="stat-icon">
+                            <i class="fas fa-globe text-info"></i>
+                        </div>
+                        <div class="stat-number" id="with-website">0</div>
+                        <div class="stat-label text-muted">Com Site</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Filter Section -->
+    <div class="filter-section mb-4">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <div class="btn-group filter-buttons" role="group">
+                            <button type="button" class="btn btn-outline-primary active" onclick="filterRepositories('all')">
+                                <i class="fas fa-list me-2"></i>Todos (<span id="count-all">0</span>)
+                            </button>
+                            <button type="button" class="btn btn-outline-success" onclick="filterRepositories('public')">
+                                <i class="fas fa-unlock me-2"></i>Públicos (<span id="count-public">0</span>)
+                            </button>
+                            <button type="button" class="btn btn-outline-warning" onclick="filterRepositories('private')">
+                                <i class="fas fa-lock me-2"></i>Privados (<span id="count-private">0</span>)
+                            </button>
+                            <button type="button" class="btn btn-outline-info" onclick="filterRepositories('website')">
+                                <i class="fas fa-globe me-2"></i>Com Website (<span id="count-website">0</span>)
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="input-group">
+                            <span class="input-group-text">
+                                <i class="fas fa-search"></i>
+                            </span>
+                            <input type="text" class="form-control" id="search-input" placeholder="Buscar repositórios..." onkeyup="searchRepositories()">
+                        </div>
+                    </div>
+                    <div class="col-md-1">
+                        <button onclick="downloadRepositoriesTxt()" class="btn btn-outline-dark" title="Exportar para TXT (download instantâneo)">
+                            <i class="fas fa-download"></i> TXT
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Section -->
+    <div class="loading-section text-center py-5" id="loading-section">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="loading-spinner mb-4">
+                    <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;">
+                        <span class="visually-hidden">Carregando...</span>
+                    </div>
+                </div>
+                <h4 class="mb-3">Carregando Repositórios...</h4>
+                <p class="text-muted mb-3">Buscando todos os repositórios do <strong>estevam5s</strong> no GitHub</p>
+                <div class="progress" style="height: 8px;">
+                    <div class="progress-bar progress-bar-striped progress-bar-animated" 
+                         role="progressbar" style="width: 100%"></div>
+                </div>
+                <small class="text-muted mt-2 d-block">Isso pode levar alguns segundos...</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- Error Section -->
+    <div class="error-section text-center py-5" id="error-section" style="display: none;">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <i class="fas fa-exclamation-triangle fa-4x text-warning mb-3"></i>
+                <h4>Erro ao Carregar Repositórios</h4>
+                <p class="text-muted mb-3" id="error-message">Ocorreu um erro ao buscar os repositórios do GitHub.</p>
+                <div class="error-actions">
+                    <button class="btn btn-primary me-2" onclick="retryLoadRepositories()">
+                        <i class="fas fa-redo me-2"></i>Tentar Novamente
+                    </button>
+                    <button class="btn btn-outline-secondary" onclick="loadWithFallbackData()">
+                        <i class="fas fa-database me-2"></i>Usar Dados de Fallback
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Repositories Section -->
+    <div class="repositories-section" id="repositories-section" style="display: none;">
+        <div class="row" id="repositories-container">
+            <!-- Repositories will be loaded here by JavaScript -->
+        </div>
+    </div>
+
+    <!-- No Results Message -->
+    <div class="no-results text-center py-5" id="no-results" style="display: none;">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <i class="fas fa-search fa-4x text-muted mb-3"></i>
+                <h4>Nenhum repositório encontrado</h4>
+                <p class="text-muted">Tente ajustar os filtros ou termo de busca.</p>
+                <button class="btn btn-primary" onclick="resetFilters()">
+                    <i class="fas fa-refresh me-2"></i>Limpar Filtros
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Repository Detail Modal -->
+<div class="modal fade" id="repoDetailModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modal-repo-title">
+                    <i class="fab fa-github me-2"></i>
+                    Detalhes do Repositório
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="modal-repo-content">
+                <!-- Content will be loaded here -->
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-primary" id="modal-repo-link" target="_blank">
+                        <i class="fab fa-github me-1"></i>GitHub
+                    </a>
+                    <div class="btn-group">
+                        <button type="button" class="btn btn-success" id="modal-edit-btn">
+                            <i class="fas fa-edit me-1"></i>Editar
+                        </button>
+                        <button type="button" class="btn btn-success dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown">
+                            <span class="visually-hidden">Toggle Dropdown</span>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#" id="modal-advanced-edit-btn">
+                                <i class="fas fa-tools me-2"></i>Edição Avançada
+                            </a></li>
+                        </ul>
+                    </div>
+                    <button type="button" class="btn btn-warning" id="modal-analysis-btn">
+                        <i class="fas fa-chart-line me-1"></i>Analisar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='estevam-repos.js') }}"></script>
+<script>
+// Global variables
+let currentFilter = 'all';
+let filteredRepositories = [];
+
+// Initialize page
+document.addEventListener('DOMContentLoaded', async function() {
+    await initializePage();
+});
+
+// Initialize the page with loading states
+async function initializePage() {
+    try {
+        console.log('🚀 Initializing page...');
+        showLoadingState();
+        
+        // Fetch repositories from GitHub API
+        await repositoryManager.fetchRepositories();
+        
+        // Load data into UI
+        loadStatistics();
+        loadRepositories();
+        updateFilterCounts();
+        
+        showRepositoriesState();
+        console.log('✅ Page initialized successfully');
+        
+    } catch (error) {
+        console.error('💥 Error initializing page:', error);
+        
+        // Check if we have fallback data loaded
+        if (repositoryManager.isLoaded() && repositoryManager.getAllRepositories().length > 0) {
+            console.log('📦 Using fallback data');
+            loadStatistics();
+            loadRepositories();
+            updateFilterCounts();
+            showRepositoriesState();
+            
+            // Show a warning toast instead of full error screen
+            showWarningToast('Usando dados de fallback - alguns recursos de IA podem estar limitados');
+        } else {
+            showErrorState(error.message);
+        }
+    }
+}
+
+// Show loading state
+function showLoadingState() {
+    document.getElementById('loading-section').style.display = 'block';
+    document.getElementById('error-section').style.display = 'none';
+    document.getElementById('repositories-section').style.display = 'none';
+    document.getElementById('no-results').style.display = 'none';
+    
+    // Hide filter section temporarily
+    document.querySelector('.filter-section').style.opacity = '0.5';
+    document.querySelector('.filter-section').style.pointerEvents = 'none';
+}
+
+// Show repositories state
+function showRepositoriesState() {
+    document.getElementById('loading-section').style.display = 'none';
+    document.getElementById('error-section').style.display = 'none';
+    document.getElementById('repositories-section').style.display = 'block';
+    
+    // Enable filter section
+    document.querySelector('.filter-section').style.opacity = '1';
+    document.querySelector('.filter-section').style.pointerEvents = 'auto';
+}
+
+// Show error state
+function showErrorState(message) {
+    document.getElementById('loading-section').style.display = 'none';
+    document.getElementById('error-section').style.display = 'block';
+    document.getElementById('repositories-section').style.display = 'none';
+    document.getElementById('no-results').style.display = 'none';
+    
+    // Update error message
+    document.getElementById('error-message').textContent = message || 'Erro desconhecido ao carregar repositórios.';
+    
+    // Disable filter section
+    document.querySelector('.filter-section').style.opacity = '0.5';
+    document.querySelector('.filter-section').style.pointerEvents = 'none';
+}
+
+// Retry loading repositories
+async function retryLoadRepositories() {
+    // Reset manager state
+    repositoryManager.loaded = false;
+    repositoryManager.error = null;
+    
+    await initializePage();
+}
+
+// Load with fallback data
+function loadWithFallbackData() {
+    repositoryManager.loadFallbackData();
+    loadStatistics();
+    loadRepositories();
+    updateFilterCounts();
+    showRepositoriesState();
+}
+
+// Show warning toast
+function showWarningToast(message) {
+    const toast = document.createElement('div');
+    toast.className = 'toast align-items-center text-white bg-warning border-0 position-fixed';
+    toast.style.cssText = 'top: 20px; right: 20px; z-index: 9999; min-width: 300px;';
+    toast.setAttribute('role', 'alert');
+    toast.innerHTML = `
+        <div class="d-flex">
+            <div class="toast-body">
+                <i class="fas fa-exclamation-triangle me-2"></i>
+                ${message}
+            </div>
+            <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+        </div>
+    `;
+    
+    document.body.appendChild(toast);
+    
+    const bsToast = new bootstrap.Toast(toast, { delay: 5000 });
+    bsToast.show();
+    
+    // Remove from DOM after hiding
+    toast.addEventListener('hidden.bs.toast', () => {
+        toast.remove();
+    });
+}
+
+// Load statistics
+function loadStatistics() {
+    const stats = getRepositoryStats();
+    
+    document.getElementById('total-repos').textContent = stats.total;
+    document.getElementById('public-repos').textContent = stats.public;
+    document.getElementById('private-repos').textContent = stats.private;
+    document.getElementById('total-stars').textContent = stats.stars;
+    document.getElementById('total-forks').textContent = stats.forks;
+    document.getElementById('with-website').textContent = getRepositoriesWithWebsite().length;
+}
+
+// Update filter counts
+function updateFilterCounts() {
+    document.getElementById('count-all').textContent = getAllRepositories().length;
+    document.getElementById('count-public').textContent = getPublicRepositories().length;
+    document.getElementById('count-private').textContent = getPrivateRepositories().length;
+    document.getElementById('count-website').textContent = getRepositoriesWithWebsite().length;
+}
+
+// Load repositories
+function loadRepositories() {
+    const container = document.getElementById('repositories-container');
+    const repositories = getAllRepositories();
+    
+    container.innerHTML = '';
+    
+    repositories.forEach(repo => {
+        const repoCard = createRepositoryCard(repo);
+        container.appendChild(repoCard);
+    });
+    
+    filteredRepositories = repositories;
+    checkNoResults();
+}
+
+// Create repository card
+function createRepositoryCard(repo) {
+    const col = document.createElement('div');
+    col.className = 'col-lg-6 col-md-6 mb-4 repository-item';
+    col.setAttribute('data-visibility', repo.private ? 'private' : 'public');
+    col.setAttribute('data-language', repo.language || '');
+    col.setAttribute('data-name', repo.nome_original.toLowerCase());
+    col.setAttribute('data-description', (repo.descricao || '').toLowerCase());
+    
+    const websiteLink = repo.link_site ? `
+        <a href="${repo.link_site}" target="_blank" class="btn btn-sm btn-outline-info me-2">
+            <i class="fas fa-globe me-1"></i>Site
+        </a>
+    ` : '';
+    
+    const visibilityBadge = repo.private ? 
+        '<span class="badge bg-warning text-dark"><i class="fas fa-lock me-1"></i>Privado</span>' :
+        '<span class="badge bg-success"><i class="fas fa-unlock me-1"></i>Público</span>';
+    
+    const technologiesBadges = repo.tecnologias.slice(0, 3).map(tech => 
+        `<span class="badge bg-secondary me-1">${tech}</span>`
+    ).join('');
+    
+    col.innerHTML = `
+        <div class="card repo-card-large h-100 shadow-sm">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                    <h5 class="repo-title mb-1">
+                        <i class="fab fa-github text-dark me-2"></i>
+                        ${repo.nome_ia_gerado}
+                    </h5>
+                    ${visibilityBadge}
+                </div>
+                
+                <p class="repo-description text-muted mb-3">
+                    ${repo.descricao || 'Sem descrição disponível'}
+                </p>
+                
+                <div class="repo-stats mb-3">
+                    <div class="row g-2 text-center">
+                        <div class="col-4">
+                            <small class="text-muted d-block">Stars</small>
+                            <span class="badge bg-warning">
+                                <i class="fas fa-star"></i> ${repo.stars || 0}
+                            </span>
+                        </div>
+                        <div class="col-4">
+                            <small class="text-muted d-block">Forks</small>
+                            <span class="badge bg-info">
+                                <i class="fas fa-code-branch"></i> ${repo.forks || 0}
+                            </span>
+                        </div>
+                        <div class="col-4">
+                            <small class="text-muted d-block">Linguagem</small>
+                            <span class="badge bg-primary">
+                                ${repo.language || 'N/A'}
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="technologies-list mb-3">
+                    <small class="text-muted d-block mb-2">Tecnologias:</small>
+                    ${technologiesBadges}
+                    ${repo.tecnologias.length > 3 ? `<span class="badge bg-light text-dark">+${repo.tecnologias.length - 3} mais</span>` : ''}
+                </div>
+                
+                <div class="repo-actions">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <small class="text-muted">
+                            <i class="fas fa-clock me-1"></i>
+                            Atualizado: ${new Date(repo.updated_at).toLocaleDateString('pt-BR')}
+                        </small>
+                    </div>
+                    <div class="action-buttons d-flex flex-wrap gap-1">
+                        ${websiteLink}
+                        <button class="btn btn-sm btn-primary" onclick="showRepoDetails('${repo.nome_original}')">
+                            <i class="fas fa-info-circle me-1"></i>Detalhes
+                        </button>
+                        <div class="btn-group">
+                            <button class="btn btn-sm btn-success" onclick="window.location.href='/repo/estevam5s/${repo.nome_original}/edit'">
+                                <i class="fas fa-edit me-1"></i>Editar
+                            </button>
+                            <button class="btn btn-sm btn-success dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown">
+                                <span class="visually-hidden">Toggle Dropdown</span>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="/repo/estevam5s/${repo.nome_original}/edit/advanced">
+                                    <i class="fas fa-tools me-2"></i>Edição Avançada
+                                </a></li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-sm btn-warning" onclick="window.location.href='/repo/estevam5s/${repo.nome_original}/analysis'">
+                            <i class="fas fa-chart-line me-1"></i>Analisar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+    
+    return col;
+}
+
+// Filter repositories
+function filterRepositories(filter) {
+    currentFilter = filter;
+    
+    // Update active button
+    document.querySelectorAll('.filter-buttons .btn').forEach(btn => {
+        btn.classList.remove('active');
+    });
+    event.target.classList.add('active');
+    
+    let repositories;
+    
+    switch(filter) {
+        case 'public':
+            repositories = getPublicRepositories();
+            break;
+        case 'private':
+            repositories = getPrivateRepositories();
+            break;
+        case 'website':
+            repositories = getRepositoriesWithWebsite();
+            break;
+        default:
+            repositories = getAllRepositories();
+    }
+    
+    // Apply search filter if active
+    const searchTerm = document.getElementById('search-input').value.toLowerCase();
+    if (searchTerm) {
+        repositories = repositories.filter(repo => 
+            repo.nome_original.toLowerCase().includes(searchTerm) ||
+            repo.nome_ia_gerado.toLowerCase().includes(searchTerm) ||
+            (repo.descricao && repo.descricao.toLowerCase().includes(searchTerm)) ||
+            repo.tecnologias.some(tech => tech.toLowerCase().includes(searchTerm))
+        );
+    }
+    
+    filteredRepositories = repositories;
+    displayFilteredRepositories();
+}
+
+// Search repositories
+function searchRepositories() {
+    const searchTerm = document.getElementById('search-input').value.toLowerCase();
+    
+    let repositories;
+    
+    // Get repositories based on current filter
+    switch(currentFilter) {
+        case 'public':
+            repositories = getPublicRepositories();
+            break;
+        case 'private':
+            repositories = getPrivateRepositories();
+            break;
+        case 'website':
+            repositories = getRepositoriesWithWebsite();
+            break;
+        default:
+            repositories = getAllRepositories();
+    }
+    
+    // Apply search filter
+    if (searchTerm) {
+        repositories = repositories.filter(repo => 
+            repo.nome_original.toLowerCase().includes(searchTerm) ||
+            repo.nome_ia_gerado.toLowerCase().includes(searchTerm) ||
+            (repo.descricao && repo.descricao.toLowerCase().includes(searchTerm)) ||
+            repo.tecnologias.some(tech => tech.toLowerCase().includes(searchTerm))
+        );
+    }
+    
+    filteredRepositories = repositories;
+    displayFilteredRepositories();
+}
+
+// Display filtered repositories
+function displayFilteredRepositories() {
+    const container = document.getElementById('repositories-container');
+    container.innerHTML = '';
+    
+    filteredRepositories.forEach(repo => {
+        const repoCard = createRepositoryCard(repo);
+        container.appendChild(repoCard);
+    });
+    
+    checkNoResults();
+}
+
+// Check if no results
+function checkNoResults() {
+    const noResults = document.getElementById('no-results');
+    const container = document.getElementById('repositories-container');
+    const repositoriesSection = document.getElementById('repositories-section');
+    
+    // Only show no results if we have loaded data and there are no filtered results
+    if (repositoryManager.isLoaded() && filteredRepositories.length === 0) {
+        container.style.display = 'none';
+        noResults.style.display = 'block';
+        repositoriesSection.style.display = 'block';
+    } else if (repositoryManager.isLoaded() && filteredRepositories.length > 0) {
+        container.style.display = 'flex';
+        noResults.style.display = 'none';
+        repositoriesSection.style.display = 'block';
+    }
+}
+
+// Reset filters
+function resetFilters() {
+    document.getElementById('search-input').value = '';
+    document.querySelectorAll('.filter-buttons .btn').forEach(btn => {
+        btn.classList.remove('active');
+    });
+    document.querySelector('.filter-buttons .btn').classList.add('active');
+    
+    currentFilter = 'all';
+    filteredRepositories = getAllRepositories();
+    displayFilteredRepositories();
+}
+
+// Download all repositories as TXT file
+function downloadRepositoriesTxt() {
+    const repositories = repositoryManager.getAllRepositories();
+    if (!repositories || repositories.length === 0) {
+        alert('Nenhum repositório carregado. Aguarde o carregamento completar.');
+        return;
+    }
+
+    const now = new Date().toLocaleString('pt-BR');
+    const publicCount = repositories.filter(r => !r.private).length;
+    const privateCount = repositories.filter(r => r.private).length;
+
+    const lines = [];
+    lines.push('='.repeat(60));
+    lines.push('REPOSITÓRIOS GITHUB - ESTEVAM5S');
+    lines.push(`Exportado em: ${now}`);
+    lines.push(`Total: ${repositories.length} repositórios (${publicCount} públicos, ${privateCount} privados)`);
+    lines.push('='.repeat(60));
+    lines.push('');
+
+    repositories.forEach(repo => {
+        const githubLink = repo.url_repositorio || 'N/A';
+        const siteLink = repo.link_site || 'N/A';
+        const descricao = repo.descricao || 'Sem descrição';
+
+        // Combinar tecnologias e topics para montar a stack
+        const allTech = [...new Set([
+            ...(repo.tecnologias || []),
+            ...(repo.topics || [])
+        ])].filter(Boolean);
+        const stack = allTech.length > 0 ? allTech.join(', ') : (repo.language || 'N/A');
+
+        const visibility = repo.private ? ' [PRIVADO]' : '';
+
+        lines.push(`Github: ${githubLink}${visibility}`);
+        lines.push(`Site: ${siteLink}`);
+        lines.push(`Descrição: ${descricao}`);
+        lines.push(`Stack: ${stack}`);
+        lines.push('Logo: ');
+        lines.push('-'.repeat(50));
+        lines.push('');
+    });
+
+    const content = lines.join('\n');
+    const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `repositorios_estevam5s_${new Date().toISOString().slice(0, 10)}.txt`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+}
+
+// Show repository details
+function showRepoDetails(repoName) {
+    const repo = estevamRepositories.find(r => r.nome_original === repoName);
+    if (!repo) return;
+    
+    document.getElementById('modal-repo-title').innerHTML = `
+        <i class="fab fa-github me-2"></i>
+        ${repo.nome_ia_gerado}
+    `;
+    
+    const modalContent = `
+        <div class="analysis-header mb-4">
+            <div class="row">
+                <div class="col-md-8">
+                    <h6 class="text-muted">Nome Original:</h6>
+                    <p class="mb-2">${repo.nome_original}</p>
+                    
+                    <h6 class="text-muted">Descrição:</h6>
+                    <p class="mb-2">${repo.descricao || 'Sem descrição disponível'}</p>
+                    
+                    <h6 class="text-muted">Visibilidade:</h6>
+                    <p class="mb-2">
+                        ${repo.private ? 
+                            '<span class="badge bg-warning text-dark"><i class="fas fa-lock me-1"></i>Repositório Privado</span>' :
+                            '<span class="badge bg-success"><i class="fas fa-unlock me-1"></i>Repositório Público</span>'
+                        }
+                    </p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="repo-avatar mb-3">
+                        <i class="fab fa-github fa-4x text-muted"></i>
+                    </div>
+                    <div class="repo-stats">
+                        <div class="row g-2 text-center">
+                            <div class="col-6">
+                                <div class="stat-item">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <div>${repo.stars || 0} Stars</div>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="stat-item">
+                                    <i class="fas fa-code-branch text-info"></i>
+                                    <div>${repo.forks || 0} Forks</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-6">
+                <div class="analysis-item">
+                    <label class="text-muted mb-2">
+                        <i class="fas fa-code me-1"></i>
+                        Linguagem Principal:
+                    </label>
+                    <p class="analysis-value">
+                        <span class="badge bg-primary">${repo.language || 'Não especificada'}</span>
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="analysis-item">
+                    <label class="text-muted mb-2">
+                        <i class="fas fa-calendar me-1"></i>
+                        Última Atualização:
+                    </label>
+                    <p class="analysis-value">${new Date(repo.updated_at).toLocaleDateString('pt-BR')}</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="analysis-item">
+            <label class="text-muted mb-2">
+                <i class="fas fa-tools me-1"></i>
+                Tecnologias Utilizadas:
+            </label>
+            <div class="technologies-list">
+                ${repo.tecnologias.map(tech => 
+                    `<span class="badge bg-secondary me-1 mb-1">${tech}</span>`
+                ).join('')}
+            </div>
+        </div>
+        
+        ${repo.topics.length > 0 ? `
+            <div class="analysis-item">
+                <label class="text-muted mb-2">
+                    <i class="fas fa-tags me-1"></i>
+                    Topics:
+                </label>
+                <div class="topics-list">
+                    ${repo.topics.map(topic => 
+                        `<span class="badge bg-info me-1 mb-1">${topic}</span>`
+                    ).join('')}
+                </div>
+            </div>
+        ` : ''}
+        
+        ${repo.link_site ? `
+            <div class="analysis-item">
+                <label class="text-muted mb-2">
+                    <i class="fas fa-globe me-1"></i>
+                    Website:
+                </label>
+                <p class="analysis-value">
+                    <a href="${repo.link_site}" target="_blank" class="text-decoration-none">
+                        ${repo.link_site} <i class="fas fa-external-link-alt ms-1"></i>
+                    </a>
+                </p>
+            </div>
+        ` : ''}
+    `;
+    
+    document.getElementById('modal-repo-content').innerHTML = modalContent;
+    document.getElementById('modal-repo-link').href = repo.url_repositorio;
+    
+    // Configure modal buttons
+    document.getElementById('modal-edit-btn').onclick = function() {
+        window.location.href = `/repo/estevam5s/${repo.nome_original}/edit`;
+    };
+    
+    document.getElementById('modal-advanced-edit-btn').onclick = function() {
+        window.location.href = `/repo/estevam5s/${repo.nome_original}/edit/advanced`;
+    };
+    
+    document.getElementById('modal-analysis-btn').onclick = function() {
+        window.location.href = `/repo/estevam5s/${repo.nome_original}/analysis`;
+    };
+    
+    const modal = new bootstrap.Modal(document.getElementById('repoDetailModal'));
+    modal.show();
+}
+</script>
+
+<style>
+/* Loading and Error States */
+.loading-section, .error-section {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loading-spinner {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.error-section .fa-exclamation-triangle {
+    animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-5px);
+    }
+    75% {
+        transform: translateX(5px);
+    }
+}
+
+.filter-section {
+    transition: opacity 0.3s ease, pointer-events 0.3s ease;
+}
+
+.repositories-section {
+    transition: opacity 0.3s ease;
+}
+
+.error-actions .btn {
+    margin: 0.25rem;
+}
+
+/* Repository cards fade-in animation */
+.repository-item {
+    animation: fadeInUp 0.5s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Stagger animation for repository cards */
+.repository-item:nth-child(1) { animation-delay: 0.1s; }
+.repository-item:nth-child(2) { animation-delay: 0.2s; }
+.repository-item:nth-child(3) { animation-delay: 0.3s; }
+.repository-item:nth-child(4) { animation-delay: 0.4s; }
+.repository-item:nth-child(5) { animation-delay: 0.5s; }
+.repository-item:nth-child(6) { animation-delay: 0.6s; }
+
+/* Success state for statistics */
+.stat-card-large {
+    transition: transform 0.3s ease;
+}
+
+.stat-card-large:hover {
+    transform: translateY(-3px);
+}
+</style>
+{% endblock %}

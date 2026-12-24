@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Erro {{ error_code }} - GitHub Repository Analyzer{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-lg-6">
+            <div class="error-page text-center py-5">
+                <div class="error-icon mb-4">
+                    <i class="fas fa-exclamation-triangle fa-5x text-warning"></i>
+                </div>
+                
+                <h1 class="display-1 fw-bold text-primary">{{ error_code }}</h1>
+                
+                <h3 class="mb-3">{{ error_message }}</h3>
+                
+                <p class="text-muted mb-4">
+                    {% if error_code == 404 %}
+                        A página que você está procurando não foi encontrada.
+                    {% else %}
+                        Ocorreu um erro interno no servidor. Nossa equipe foi notificada.
+                    {% endif %}
+                </p>
+                
+                <div class="error-actions">
+                    <a href="{{ url_for('index') }}" class="btn btn-primary me-2">
+                        <i class="fas fa-home me-2"></i>
+                        Voltar ao Início
+                    </a>
+                    
+                    <button onclick="history.back()" class="btn btn-outline-secondary">
+                        <i class="fas fa-arrow-left me-2"></i>
+                        Página Anterior
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

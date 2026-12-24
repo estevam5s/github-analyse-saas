@@ -1,0 +1,14 @@
+[
+  {
+    "type": "deps",
+    "severity": "high",
+    "name": "Deps high: 1",
+    "note": "npm audit fix"
+  },
+  {
+    "type": "deps",
+    "severity": "medium",
+    "name": "Deps moderate: 1",
+    "note": "npm audit fix"
+  }
+]
