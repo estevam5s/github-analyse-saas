@@ -11,28 +11,28 @@ type Item = { titulo: string; texto: string; href: string };
 const MENUS: { nome: string; grupos: { titulo: string; itens: Item[] }[] }[] = [
   { nome: "Produto", grupos: [
     { titulo: "Medir", itens: [
-      { titulo: "Analytics de engenharia", texto: "Commits, PRs, releases e cadência", href: "#plataforma" },
-      { titulo: "Métricas DORA", texto: "Lead time, frequência de deploy, falhas e recuperação", href: "#plataforma" },
-      { titulo: "Score de qualidade", texto: "Nota A+ a D por repositório", href: "#recursos" },
+      { titulo: "Analytics de engenharia", texto: "Commits, PRs, releases e cadência", href: "/#plataforma" },
+      { titulo: "Métricas DORA", texto: "Lead time, frequência de deploy, falhas e recuperação", href: "/#plataforma" },
+      { titulo: "Score de qualidade", texto: "Nota A+ a D por repositório", href: "/#recursos" },
     ] },
     { titulo: "Revisar", itens: [
-      { titulo: "Code review por IA", texto: "Bugs, code smells e riscos em segundos", href: "#ia" },
-      { titulo: "Varredura de vulnerabilidades", texto: "Heurística AppSec com severidade e correção", href: "#recursos" },
-      { titulo: "Documentação automática", texto: "README, changelog e arquitetura", href: "#ia" },
+      { titulo: "Code review por IA", texto: "Bugs, code smells e riscos em segundos", href: "/#ia" },
+      { titulo: "Varredura de vulnerabilidades", texto: "Heurística AppSec com severidade e correção", href: "/#recursos" },
+      { titulo: "Documentação automática", texto: "README, changelog e arquitetura", href: "/#ia" },
     ] },
   ] },
   { nome: "Para quem", grupos: [
     { titulo: "Times", itens: [
-      { titulo: "Devs solo", texto: "Comece grátis com 3 repositórios", href: "#planos" },
-      { titulo: "Times pequenos", texto: "Pro com 60 repositórios e varredura", href: "#planos" },
-      { titulo: "Empresas", texto: "Organizações, SSO e white label", href: "#planos" },
+      { titulo: "Devs solo", texto: "Comece grátis com 3 repositórios", href: "/#planos" },
+      { titulo: "Times pequenos", texto: "Pro com 60 repositórios e varredura", href: "/#planos" },
+      { titulo: "Empresas", texto: "Organizações, SSO e white label", href: "/#planos" },
     ] },
   ] },
   { nome: "Recursos", grupos: [
     { titulo: "Aprender", itens: [
-      { titulo: "Perguntas frequentes", texto: "Acesso ao GitHub, teste e reembolso", href: "#faq" },
-      { titulo: "Privacidade", texto: "Como tratamos os seus dados", href: "/privacidade" },
-      { titulo: "Termos de uso", texto: "Regras do serviço", href: "/termos" },
+      { titulo: "Perguntas frequentes", texto: "Acesso ao GitHub, teste e reembolso", href: "/#faq" },
+      { titulo: "Privacidade", texto: "Como tratamos os seus dados", href: "/legal/privacidade" },
+      { titulo: "Termos de uso", texto: "Regras do serviço", href: "/legal/termos" },
     ] },
   ] },
 ];
@@ -99,7 +99,7 @@ export function Topo() {
               )}
             </div>
           ))}
-          <a href="#planos" className="rounded-md px-3 py-2 text-[16px] text-[#0E1116] hover:text-[#0F8A62]">Preços</a>
+          <a href="/#planos" className="rounded-md px-3 py-2 text-[16px] text-[#0E1116] hover:text-[#0F8A62]">Preços</a>
         </nav>
 
         <div className="ml-auto flex items-center gap-3">
@@ -133,7 +133,7 @@ export function Topo() {
               </ul>
             </details>
           ))}
-          <a href="#planos" onClick={() => setMovel(false)} className="block py-3 text-[17px] font-semibold">Preços</a>
+          <a href="/#planos" onClick={() => setMovel(false)} className="block py-3 text-[17px] font-semibold">Preços</a>
           {!logado && <Link href="/login" className="mt-2 block text-[16px] font-medium">Entrar</Link>}
         </div>
       )}
@@ -145,7 +145,7 @@ export function Topo() {
 
 const ATALHOS: Item[] = [
   ...MENUS.flatMap((m) => m.grupos.flatMap((g) => g.itens)),
-  { titulo: "Planos e preços", texto: "Mensal ou anual com 20% de desconto", href: "#planos" },
+  { titulo: "Planos e preços", texto: "Mensal ou anual com 20% de desconto", href: "/#planos" },
   { titulo: "Criar conta", texto: "7 dias de Pro grátis, sem cartão", href: "/login?mode=signup" },
   { titulo: "Entrar", texto: "Acessar o painel", href: "/login" },
 ];

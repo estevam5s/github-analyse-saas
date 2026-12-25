@@ -9,6 +9,10 @@ const nextConfig = {
       { protocol: "https", hostname: "pligxkmabyawemrfgciu.supabase.co" },
     ],
   },
+  // endereços antigos dos documentos
+  async redirects() {
+    return ['termos', 'privacidade', 'cookies', 'lgpd'].map((d) => ({ source: `/${d}`, destination: `/legal/${d}`, permanent: true }));
+  },
   async headers() {
     // Cabeçalhos de segurança (hardening — pentest saas-security-pentest)
     const s = [

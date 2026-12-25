@@ -1,2 +1,17 @@
-import Link from "next/link";
-export default function NotFound() { return (<main className="min-h-screen flex items-center justify-center bg-gradient-to-br from-neutral-950 via-neutral-900 to-indigo-950 px-6 text-center font-mono"><div className="max-w-md"><p className="text-[6rem] font-black leading-none bg-gradient-to-r from-indigo-400 to-violet-500 bg-clip-text text-transparent">404</p><h1 className="mt-2 text-2xl font-bold text-white">Página não encontrada</h1><p className="mt-3 text-neutral-400">A rota que você procura não existe.</p><Link href="/" className="mt-8 inline-block rounded-xl bg-gradient-to-r from-indigo-500 to-violet-500 px-6 py-3 font-semibold text-white shadow-lg hover:opacity-90">Voltar ao início</Link></div></main>); }
+import type { Metadata } from 'next';
+import { PaginaNaoEncontrada } from '@/components/legal/documentos';
+import { Rodape } from "@/components/site/v2/secoes";
+import { Topo } from "@/components/site/v2/topo";
+
+export const metadata: Metadata = { title: 'Página não encontrada', robots: { index: false, follow: true } };
+const PAGINAS: [string, string, string][] = [
+  ['/', 'Início', 'Números e revisão dos seus repositórios'],
+  ['/#recursos', 'Recursos', 'Métricas, nota de qualidade e varredura'],
+  ['/#planos', 'Planos', 'Do grátis ao time inteiro'],
+  ['/#faq', 'Perguntas', 'Acesso ao GitHub, teste e reembolso'],
+  ['/login', 'Entrar', 'Acesse o painel com a sua conta'],
+];
+
+export default function NaoEncontrada() {
+  return <div className="lp-v2 min-h-screen"><Topo /><main><PaginaNaoEncontrada paginas={PAGINAS} /></main><Rodape /></div>;
+}

@@ -3,6 +3,7 @@ import { BarChart3, Bot, Building2, FileText, GitBranch, GitCommitHorizontal, Gi
 
 import { Botao, Contador, Marca, Revelar } from "./base";
 import { cx } from "./util";
+import { LEGAL_LINKS } from "@/lib/legal-links";
 
 function Rotulo({ children, id }: { children: React.ReactNode; id?: string }) {
   return (
@@ -228,13 +229,13 @@ export function Chamada() {
 
 export function Rodape() {
   const cols: [string, [string, string][]][] = [
-    ["Produto", [["Plataforma", "/#plataforma"], ["Recursos", "/#recursos"], ["Inteligência artificial", "/#ia"], ["Preços", "/#planos"]]],
-    ["Conta", [["Entrar", "/login"], ["Criar conta", "/login?mode=signup"], ["Assinatura", "/assinatura"], ["Minha conta", "/conta"]]],
-    ["Ajuda", [["Perguntas frequentes", "/#faq"], ["Privacidade", "/privacidade"], ["Termos de uso", "/termos"]]],
+    ["Produto", [["Plataforma", "/#plataforma"], ["Recursos", "/#recursos"], ["Inteligência artificial", "/#ia"], ["Preços", "/#planos"], ["Perguntas", "/#faq"]]],
+    ["Conta", [["Entrar", "/login"], ["Assinatura", "/assinatura"], ["Minha conta", "/conta"]]],
+    ["Documentos", LEGAL_LINKS.map(([h, n]): [string, string] => [n, h])],
   ];
   return (
     <footer className="border-t border-[#E6E8EB] bg-[#FAFBFB]">
-      <div className="mx-auto grid max-w-[1280px] gap-10 px-6 py-16 sm:px-10 lg:grid-cols-[1.4fr_repeat(3,1fr)]">
+      <div className="mx-auto grid max-w-[1280px] gap-10 px-6 py-16 sm:px-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_.8fr_.8fr_1.5fr]">
         <div>
           <Marca />
           <p className="mt-4 max-w-[300px] text-[15px] leading-relaxed text-[#5B6470]">Analytics, gestão e inteligência artificial para os seus repositórios do GitHub.</p>
@@ -242,7 +243,7 @@ export function Rodape() {
         {cols.map(([t, links]) => (
           <div key={t}>
             <p className="text-[14px] font-semibold text-[#0E1116]">{t}</p>
-            <ul className="mt-4 flex flex-col gap-2.5">
+            <ul className={t === "Documentos" ? "mt-4 grid gap-x-8 gap-y-2.5 sm:grid-cols-2" : "mt-4 flex flex-col gap-2.5"}>
               {links.map(([n, h]) => <li key={n}><Link href={h} className="text-[15px] text-[#5B6470] hover:text-[#0E1116]">{n}</Link></li>)}
             </ul>
           </div>

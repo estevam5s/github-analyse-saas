@@ -1,2 +1,3 @@
 import type { MetadataRoute } from "next";
-export default function sitemap(): MetadataRoute.Sitemap { const b = "https://github-analyse-saas.vercel.app"; const n = new Date(); return ["", "/termos", "/privacidade"].map((p) => ({ url: b + p, lastModified: n, changeFrequency: "weekly" as const, priority: p === "" ? 1 : 0.5 })); }
+import { LEGAL } from "@/lib/legal";
+export default function sitemap(): MetadataRoute.Sitemap { const b = "https://github.sysresearch.com.br"; const n = new Date(); return ["", "/legal", ...LEGAL.map((d) => `/legal/${d.slug}`)].map((p) => ({ url: b + p, lastModified: n, changeFrequency: "weekly" as const, priority: p === "" ? 1 : 0.5 })); }

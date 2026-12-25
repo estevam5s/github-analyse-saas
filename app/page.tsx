@@ -6,6 +6,8 @@ import { Hero, Vitrine } from "@/components/site/v2/vitrine";
 import { Planos } from "@/components/site/v2/planos";
 import { Chamada, Numeros, Perguntas, Plataforma, Recursos, Rodape, SecaoIA, Seguranca } from "@/components/site/v2/secoes";
 
+export const metadata = { alternates: { canonical: "/" } };
+
 export const dynamic = "force-dynamic";
 
 async function getPlans(): Promise<Plan[]> {
