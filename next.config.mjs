@@ -11,7 +11,14 @@ const nextConfig = {
   },
   // endereços antigos dos documentos
   async redirects() {
-    return ['termos', 'privacidade', 'cookies', 'lgpd'].map((d) => ({ source: `/${d}`, destination: `/legal/${d}`, permanent: true }));
+    // Site no endereço novo; login e painel ainda no antigo, porque o widget do Turnstile (conta Apple da Cloudflare)
+    // não aceita gitanalytica.sysresearch.com.br. Depois de incluir o hostname lá, trocar as duas regras por
+    // uma só: tudo que não é /api vai do antigo para o novo, com permanent: true.
+    const LOGADO = 'login|auth|dashboard|admin|2fa|conta|assinatura';
+    return [
+      { source: `/:p((?!api/|_next/|.*\\.|(?:${LOGADO})(?:/|$)).*)`, has: [{ type: 'host', value: 'github.sysresearch.com.br' }], destination: 'https://gitanalytica.sysresearch.com.br/:p', permanent: false },
+      { source: `/:a(${LOGADO})/:p*`, has: [{ type: 'host', value: 'gitanalytica.sysresearch.com.br' }], destination: 'https://github.sysresearch.com.br/:a/:p*', permanent: false },
+      ...['termos', 'privacidade', 'cookies', 'lgpd'].map((d) => ({ source: `/${d}`, destination: `/legal/${d}`, permanent: true }))];
   },
   async headers() {
     // Cabeçalhos de segurança (hardening — pentest saas-security-pentest)

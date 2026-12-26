@@ -16,7 +16,7 @@ const mono = JetBrains_Mono({
 });
 
 const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME || "GitAnalytica";
-const APP_URL = "https://github.sysresearch.com.br";
+const APP_URL = "https://gitanalytica.sysresearch.com.br";
 
 export const metadata: Metadata = {
   metadataBase: new URL(APP_URL),
