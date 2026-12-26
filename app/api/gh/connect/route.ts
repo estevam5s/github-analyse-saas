@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 
+import { cifrar } from "@/lib/cofre";
 import { GitHubClient } from "@/lib/github";
 import { createAdminClient, getUserFromRequest, logAudit } from "@/lib/saas";
 
@@ -22,7 +23,7 @@ export async function POST(req: Request) {
     {
       user_id: user.id,
       github_username: v.user.login,
-      access_token: token.trim(),
+      access_token: cifrar(token.trim()),
       token_type: "pat",
       scopes: v.scopes ?? [],
       avatar_url: v.user.avatar_url,

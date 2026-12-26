@@ -1,3 +1,4 @@
+import { cifrar } from "@/lib/cofre";
 import { type NextRequest, NextResponse } from "next/server";
 
 import { createSupabaseServer } from "@/lib/supabase/server";
@@ -30,7 +31,7 @@ export async function GET(req: NextRequest) {
         {
           user_id: user.id,
           github_username: ghUser,
-          access_token: providerToken,
+          access_token: cifrar(providerToken),
           token_type: "oauth",
           scopes: ["read:user", "repo", "read:org"],
           avatar_url: user.user_metadata?.avatar_url ?? null,

@@ -1,16 +1,28 @@
 import { createAdminClient } from "@/lib/saas";
+import { cifrado, cifrar, decifrar } from "@/lib/cofre";
 import { GitHubClient } from "@/lib/github";
 
-/** Recupera o token GitHub salvo (OAuth ou PAT) e devolve um client pronto. */
-export async function getUserGitHub(userId: string): Promise<{ client: GitHubClient; username: string | null } | null> {
+/** Recupera e decifra o token GitHub salvo (OAuth ou PAT). */
+export async function tokenDoGitHub(userId: string): Promise<{ token: string; username: string | null } | null> {
   const admin = createAdminClient();
   const { data } = await admin
     .from("github_connections")
     .select("access_token,github_username")
     .eq("user_id", userId)
     .maybeSingle();
-  if (!data?.access_token) return null;
-  return { client: new GitHubClient(data.access_token), username: data.github_username ?? null };
+  const token = decifrar(data?.access_token);
+  if (!token) return null;
+  // Linha gravada antes da cifra: passa a ficar cifrada na primeira leitura.
+  if (!cifrado(data!.access_token)) {
+    await admin.from("github_connections").update({ access_token: cifrar(token) }).eq("user_id", userId);
+  }
+  return { token, username: data!.github_username ?? null };
+}
+
+/** O mesmo, já com o cliente do GitHub pronto. */
+export async function getUserGitHub(userId: string): Promise<{ client: GitHubClient; username: string | null } | null> {
+  const t = await tokenDoGitHub(userId);
+  return t ? { client: new GitHubClient(t.token), username: t.username } : null;
 }
 
 /** Uso de IA no período atual (yyyy-mm). */

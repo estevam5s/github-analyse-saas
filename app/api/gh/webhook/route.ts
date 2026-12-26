@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 
 import { AI } from "@/lib/openrouter";
+import { tokenDoGitHub } from "@/lib/gh-server";
 import { GitHubClient } from "@/lib/github";
 import { createAdminClient, getAccessForUser, isAdminEmail, logAudit } from "@/lib/saas";
 
@@ -68,11 +69,11 @@ export async function POST(req: Request) {
   }
 
   // token do dono
-  const { data: conn } = await admin.from("github_connections").select("access_token").eq("user_id", match.user_id).maybeSingle();
-  if (!conn?.access_token) return NextResponse.json({ ok: true, skipped: "no_token" });
+  const conn = await tokenDoGitHub(match.user_id);
+  if (!conn) return NextResponse.json({ ok: true, skipped: "no_token" });
 
   const [owner, name] = repoFull.split("/");
-  const client = new GitHubClient(conn.access_token);
+  const client = new GitHubClient(conn.token);
 
   // monta o diff (limitado) e roda o review
   const files = await client.pullFiles(owner, name, number);

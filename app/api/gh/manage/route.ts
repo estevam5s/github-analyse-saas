@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 
+import { tokenDoGitHub } from "@/lib/gh-server";
 import { createAdminClient, getAccessForUser, getUserFromRequest, logAudit } from "@/lib/saas";
 
 export const runtime = "nodejs";
@@ -12,14 +13,13 @@ export async function POST(req: Request) {
   const access = await getAccessForUser(user.id, user.email ?? null);
   if (!access.limits.org_management) return NextResponse.json({ error: "plan_required" }, { status: 402 });
 
-  const admin = createAdminClient();
-  const { data: conn } = await admin.from("github_connections").select("access_token").eq("user_id", user.id).maybeSingle();
-  if (!conn?.access_token) return NextResponse.json({ error: "github_not_connected" }, { status: 400 });
+  const conn = await tokenDoGitHub(user.id);
+  if (!conn) return NextResponse.json({ error: "github_not_connected" }, { status: 400 });
 
   const body = await req.json().catch(() => ({}));
   const action = String(body.action || "");
   const headers = {
-    Authorization: `Bearer ${conn.access_token}`,
+    Authorization: `Bearer ${conn.token}`,
     Accept: "application/vnd.github+json",
     "Content-Type": "application/json",
   };

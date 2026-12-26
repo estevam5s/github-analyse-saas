@@ -22,3 +22,5 @@ creds.txt
 keys.txt
 .vercel
 .env*
+
+._*
