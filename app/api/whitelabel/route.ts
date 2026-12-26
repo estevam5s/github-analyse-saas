@@ -25,7 +25,7 @@ export async function POST(req: Request) {
   const settings = {
     user_id: user.id,
     brand_name: String(body.brand_name || "").slice(0, 60) || null,
-    logo_url: String(body.logo_url || "").slice(0, 300) || null,
+    logo_url: /^https:\/\/[^\s"'<>]{4,290}$/.test(String(body.logo_url || "")) ? String(body.logo_url) : null,
     accent_color: /^#[0-9a-fA-F]{3,8}$/.test(String(body.accent_color || "")) ? body.accent_color : null,
     hide_badge: !!body.hide_badge,
     updated_at: new Date().toISOString(),

@@ -1,3 +1,5 @@
+import { createHmac, timingSafeEqual } from "node:crypto";
+
 import { createClient } from "@supabase/supabase-js";
 
 const URL = process.env.NEXT_PUBLIC_SUPABASE_URL!;
@@ -218,11 +220,13 @@ export async function verifyStripeSignature(payload: string, sigHeader: string |
   if (!sigHeader || !secret) return false;
   const parts = Object.fromEntries(sigHeader.split(",").map((p) => p.split("=")));
   const t = parts["t"];
-  const v1 = parts["v1"];
-  if (!t || !v1) return false;
-  const enc = new TextEncoder();
-  const key = await crypto.subtle.importKey("raw", enc.encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
-  const mac = await crypto.subtle.sign("HMAC", key, enc.encode(`${t}.${payload}`));
-  const hex = Array.from(new Uint8Array(mac)).map((b) => b.toString(16).padStart(2, "0")).join("");
-  return hex === v1;
+  if (!t) return false;
+  // aviso antigo repetido por outra pessoa não vale: tolerância de 5 minutos, como na biblioteca da Stripe
+  if (Math.abs(Date.now() / 1000 - Number(t)) > 300) return false;
+  const esperado = createHmac("sha256", secret).update(`${t}.${payload}`).digest();
+  // pode haver mais de uma v1 enquanto o segredo está sendo trocado
+  return sigHeader.split(",").filter((p) => p.startsWith("v1=")).some((p) => {
+    const recebido = Buffer.from(p.slice(3), "hex");
+    return recebido.length === esperado.length && timingSafeEqual(recebido, esperado);
+  });
 }

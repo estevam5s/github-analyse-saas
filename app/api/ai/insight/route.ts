@@ -22,7 +22,7 @@ export async function POST(req: Request) {
   const { repo, metrics } = await req.json().catch(() => ({}));
   const output = await aiChat(
     "Você é um coach de DevOps/Engineering Excellence especialista em DORA. Responda em português do Brasil, objetivo e acionável. Use seções: Diagnóstico, Prioridades (top 3) e Próximos passos. Marcadores '[+]'.",
-    `Repositório: ${repo}\nMétricas DORA:\n${JSON.stringify(metrics, null, 2)}\n\nExplique o que os números indicam e como evoluir cada métrica para o nível Elite.`,
+    `Repositório: ${String(repo ?? "").slice(0, 140)}\nMétricas DORA:\n${(JSON.stringify(metrics, null, 2) ?? "").slice(0, 8000)}\n\nExplique o que os números indicam e como evoluir cada métrica para o nível Elite.`,
     { maxTokens: 1000 },
   );
 

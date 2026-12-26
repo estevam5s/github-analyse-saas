@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 
 import { ConnectGitHub } from "@/components/dashboard/connect-github";
 import { DisconnectGitHub } from "@/components/dashboard/disconnect-github";
+import { MeusDados } from "@/components/meus-dados";
 import { Panel, PanelHeader } from "@/components/dashboard/ui";
 import { createSupabaseServer } from "@/lib/supabase/server";
 import { createAdminClient, getAccessForUser } from "@/lib/saas";
@@ -65,6 +66,7 @@ export default async function ContaPage() {
             </div>
           </Panel>
         </div>
+        <MeusDados />
       </div>
     </div>
   );

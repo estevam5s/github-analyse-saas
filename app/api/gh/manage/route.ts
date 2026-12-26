@@ -27,7 +27,7 @@ export async function POST(req: Request) {
   try {
     if (action === "create_issue") {
       const { repo, title, issue_body } = body;
-      if (!repo || !title) return NextResponse.json({ error: "missing_fields" }, { status: 400 });
+      if (!/^[\w.-]+\/[\w.-]+$/.test(String(repo || "")) || !title) return NextResponse.json({ error: "missing_fields" }, { status: 400 });
       const res = await fetch(`https://api.github.com/repos/${repo}/issues`, {
         method: "POST",
         headers,

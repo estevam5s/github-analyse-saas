@@ -1,20 +1,13 @@
 import type { Metadata } from "next";
 import { CookieConsent } from "@/components/cookie-consent";
 import { ScrollFX } from "@/components/scroll-fx";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import "@fontsource-variable/inter";
+import "@fontsource-variable/jetbrains-mono";
 
 import "./globals.css";
 
 import ChatSistema from "@/components/ChatSistema";
 import { DadosDoSite } from "@/components/legal/dados-do-site";
-const sans = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swap", preload: false });
-const mono = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
-  variable: "--font-mono",
-  display: "swap",
-});
-
 const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME || "GitAnalytica";
 const APP_URL = "https://gitanalytica.sysresearch.com.br";
 
@@ -55,7 +48,7 @@ async function getBrandStyle(): Promise<string> {
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const brandStyle = await getBrandStyle();
   return (
-    <html lang="pt-BR" className={`${mono.variable} ${sans.variable}`}>
+    <html lang="pt-BR">
       <body className="min-h-screen bg-canvas font-mono text-ink antialiased"><style dangerouslySetInnerHTML={{ __html: brandStyle }} /><ScrollFX />{children}<CookieConsent />        <ChatSistema />
       <DadosDoSite /></body>
     </html>

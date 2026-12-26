@@ -47,6 +47,7 @@ export async function POST(req: Request) {
   const gh = await getUserGitHub(user.id);
   if (!gh) return NextResponse.json({ error: "github_not_connected" }, { status: 400 });
 
+  if (repoFull && !/^[\w.-]+\/[\w.-]+$/.test(repoFull)) return NextResponse.json({ error: "invalid_repo" }, { status: 400 });
   const [owner, name] = repoFull.split("/");
   let output = "";
 
@@ -70,7 +71,7 @@ export async function POST(req: Request) {
       output = await AI.architecture({ name: repoFull || owner, tree: tree || repoFull });
     } else if (kind === "review" || kind === "vuln") {
       const code = body.code
-        ? String(body.code)
+        ? String(body.code).slice(0, 40_000)
         : (await gh.client.readme(owner, name)) || "(não foi possível obter o conteúdo)";
       const fn = kind === "review" ? AI.codeReview : AI.vulnScan;
       output = await fn({ filename: body.filename || `${name}/README`, code });
@@ -92,7 +93,7 @@ export async function POST(req: Request) {
       });
       output = JSON.stringify(q);
     } else if (kind === "commit") {
-      output = await AI.commitMessage(String(body.changes || body.code || ""));
+      output = await AI.commitMessage(String(body.changes || body.code || "").slice(0, 40_000));
     }
   } catch {
     return NextResponse.json({ error: "ai_failed" }, { status: 500 });

@@ -1,3 +1,5 @@
+import { createHmac, timingSafeEqual } from "node:crypto";
+
 import { NextResponse } from "next/server";
 
 import { AI } from "@/lib/openrouter";
@@ -10,10 +12,10 @@ export const maxDuration = 60;
 
 const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME || "GitAnalytica";
 
-async function hmacHex(secret: string, payload: string) {
-  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
-  const mac = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(payload));
-  return Array.from(new Uint8Array(mac)).map((b) => b.toString(16).padStart(2, "0")).join("");
+function assinaturaVale(secret: string, payload: string, recebida: string) {
+  const a = Buffer.from(recebida, "hex");
+  const b = createHmac("sha256", secret).update(payload).digest();
+  return a.length === b.length && timingSafeEqual(a, b);
 }
 
 export async function POST(req: Request) {
@@ -47,7 +49,7 @@ export async function POST(req: Request) {
   // encontra o registro cujo secret valida a assinatura
   let match: any = null;
   for (const h of hooks ?? []) {
-    if (h.secret && (await hmacHex(h.secret, payload)) === sig) { match = h; break; }
+    if (h.secret && assinaturaVale(h.secret, payload, sig)) { match = h; break; }
   }
   if (!match) return NextResponse.json({ error: "bad_signature" }, { status: 401 });
   if (!match.auto_review) return NextResponse.json({ ok: true, disabled: true });
@@ -84,13 +86,13 @@ export async function POST(req: Request) {
 
   let summary = "";
   try {
-    summary = await AI.codeReview({ filename: `PR #${number} — ${title}`, code: diff || "(sem diff disponível)" });
+    summary = await AI.codeReview({ filename: `PR #${number}: ${title}`, code: diff || "(sem diff disponível)" });
   } catch {
     await admin.from("pr_reviews").insert({ user_id: match.user_id, repo_full_name: repoFull, pr_number: number, pr_title: title, status: "error", files_changed: files.length });
     return NextResponse.json({ ok: false, error: "ai_failed" });
   }
 
-  const reviewBody = `🤖 **Code review automático — ${APP_NAME}**\n\n${summary}\n\n---\n_Gerado por IA com base em ${files.length} arquivo(s) alterado(s). Revise antes de mesclar._`;
+  const reviewBody = `**Revisão automática de código, ${APP_NAME}**\n\n${summary}\n\n---\n_Gerado por IA com base em ${files.length} arquivo(s) alterado(s). Revise antes de mesclar._`;
   const posted = await client.createReview(owner, name, number, reviewBody, "COMMENT");
 
   await admin.rpc("increment_ai_usage", { p_user: match.user_id, p_period: period });

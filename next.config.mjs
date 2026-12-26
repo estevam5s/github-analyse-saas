@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  poweredByHeader: false,
   eslint: { ignoreDuringBuilds: true },
   typescript: { ignoreBuildErrors: true },
   images: {
@@ -28,7 +29,7 @@ const nextConfig = {
         key: "Content-Security-Policy",
         value: [
           "default-src 'self'",
-          "script-src 'self' https://sistemas.estevamsouza.com.br 'unsafe-inline' 'unsafe-eval' https://js.stripe.com https://*.vercel-scripts.com https://challenges.cloudflare.com",
+          "script-src 'self' https://sistemas.estevamsouza.com.br 'unsafe-inline' https://js.stripe.com https://*.vercel-scripts.com https://challenges.cloudflare.com",
           "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
           "img-src 'self' data: blob: https:",
           "font-src 'self' data: https://fonts.gstatic.com",

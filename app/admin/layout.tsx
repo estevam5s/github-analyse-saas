@@ -12,5 +12,5 @@ export default async function AdminLayout({ children }: { children: React.ReactN
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login?next=/admin");
   if (!isAdminEmail(user.email)) redirect("/dashboard");
-  return <AdminShell pinned={cookies().get("sx-lateral")?.value === "fixa"}>{children}</AdminShell>;
+  return <AdminShell pinned={(await cookies()).get("sx-lateral")?.value === "fixa"}>{children}</AdminShell>;
 }

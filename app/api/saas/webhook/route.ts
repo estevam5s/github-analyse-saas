@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-import { createAdminClient, logAudit, stripeReq, verifyStripeSignature } from "@/lib/saas";
+import { createAdminClient, logAudit, verifyStripeSignature } from "@/lib/saas";
 import { notifyCancellation, notifyDunning } from "@/lib/notify-email";
 
 async function emailForCustomer(admin: any, customerId?: string | null, userId?: string | null): Promise<string | null> {
@@ -25,10 +25,9 @@ export async function POST(req: Request) {
   const sig = req.headers.get("stripe-signature");
   const secret = process.env.STRIPE_WEBHOOK_SECRET || "";
 
-  if (secret) {
-    const ok = await verifyStripeSignature(payload, sig, secret);
-    if (!ok) return NextResponse.json({ error: "bad_signature" }, { status: 400 });
-  }
+  // sem segredo não há como saber se veio da Stripe: recusa
+  if (!secret) return NextResponse.json({ error: "webhook_nao_configurado" }, { status: 503 });
+  if (!(await verifyStripeSignature(payload, sig, secret))) return NextResponse.json({ error: "bad_signature" }, { status: 400 });
 
   let event: any;
   try {
@@ -108,6 +107,5 @@ export async function POST(req: Request) {
 export async function GET() {
   // util p/ smoke-test
   const enabled = !!process.env.STRIPE_SECRET_KEY;
-  await stripeReq; // noop ref
   return NextResponse.json({ ok: true, stripe: enabled });
 }

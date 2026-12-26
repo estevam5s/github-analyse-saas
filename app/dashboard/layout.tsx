@@ -38,7 +38,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
   };
 
   return (
-    <DashboardShell plan={access.plan_slug} isAdmin={access.is_admin} flags={flags} pinned={cookies().get("sx-lateral")?.value === "fixa"}>
+    <DashboardShell plan={access.plan_slug} isAdmin={access.is_admin} flags={flags} pinned={(await cookies()).get("sx-lateral")?.value === "fixa"}>
       {tfaGuard}
       <div>
         {/* banner de trial / bloqueio */}

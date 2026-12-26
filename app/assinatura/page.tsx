@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 
 import { CreditCard, Loader2, ShieldCheck } from "lucide-react";
 
+import { pedirAceite } from "@/lib/aceite";
 import { CycleToggle, PlanCards, type Plan } from "@/components/site/plan-cards";
 import { createSupabaseBrowser } from "@/lib/supabase/client";
 
@@ -53,9 +54,10 @@ function Inner() {
 
   async function subscribe(slug: string) {
     if (slug === "free" || slug === currentSlug) return;
+    if (!(await pedirAceite(cycle === "year" ? "anual" : "mensal"))) return;
     setBusy(slug);
     try {
-      const r = await authFetch("/api/saas/checkout", { method: "POST", body: JSON.stringify({ slug, cycle }) });
+      const r = await authFetch("/api/saas/checkout", { method: "POST", body: JSON.stringify({ slug, cycle, aceite: true }) });
       const d = await r.json();
       if (d.url) window.location.href = d.url;
       else { setNotice(d.error || "Erro ao iniciar checkout."); setBusy(null); }
@@ -84,7 +86,7 @@ function Inner() {
             <h1 className="text-[24px] font-bold tracking-tight text-ink">Assinatura</h1>
             <p className="mt-1 text-[14px] text-mute">
               {isAdmin
-                ? "Conta de administrador — acesso Enterprise."
+                ? "Conta de administrador, com acesso Enterprise."
                 : sub?.trial_active
                   ? "Teste Pro de 7 dias ativo."
                   : `Plano atual: ${sub?.plan?.name || "Inicial"}.`}
