@@ -49,7 +49,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const brandStyle = await getBrandStyle();
   return (
     <html lang="pt-BR">
-      <body className="min-h-screen bg-canvas font-mono text-ink antialiased"><style dangerouslySetInnerHTML={{ __html: brandStyle }} /><ScrollFX />{children}<CookieConsent />        <ChatSistema />
+      <body className="min-h-screen bg-canvas font-mono text-ink antialiased"><a className="pular" href="#conteudo">Pular para o conteúdo</a><style dangerouslySetInnerHTML={{ __html: brandStyle }} /><ScrollFX />{children}<CookieConsent />        <ChatSistema />
       <DadosDoSite /></body>
     </html>
   );

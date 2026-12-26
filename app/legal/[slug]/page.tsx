@@ -15,5 +15,5 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 export default async function Pagina({ params }: P) {
   const d = docLegal((await params).slug);
   if (!d) notFound();
-  return <div className="lp-v2 min-h-screen"><Topo /><main><AberturaLegal titulo={d.titulo} texto={d.resumo} /><DocumentoLegal d={d} /></main><Rodape /></div>;
+  return <div className="lp-v2 min-h-screen"><Topo /><main id="conteudo" tabIndex={-1}><AberturaLegal titulo={d.titulo} texto={d.resumo} /><DocumentoLegal d={d} /></main><Rodape /></div>;
 }

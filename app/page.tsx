@@ -29,7 +29,7 @@ export default async function LandingPage() {
   return (
     <div className="lp-v2 min-h-screen">
       <Topo />
-      <main>
+      <main id="conteudo" tabIndex={-1}>
         <Trilhos>
           <Hero />
         </Trilhos>

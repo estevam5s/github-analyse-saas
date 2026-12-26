@@ -13,5 +13,5 @@ const PAGINAS: [string, string, string][] = [
 ];
 
 export default function NaoEncontrada() {
-  return <div className="lp-v2 min-h-screen"><Topo /><main><PaginaNaoEncontrada paginas={PAGINAS} /></main><Rodape /></div>;
+  return <div className="lp-v2 min-h-screen"><Topo /><main id="conteudo" tabIndex={-1}><PaginaNaoEncontrada paginas={PAGINAS} /></main><Rodape /></div>;
 }
