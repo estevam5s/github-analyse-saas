@@ -5,7 +5,7 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 
 import "./globals.css";
 
-import ChatwootLoader from "./ChatwootLoader";
+import ChatSistema from "@/components/ChatSistema";
 import { DadosDoSite } from "@/components/legal/dados-do-site";
 const sans = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swap", preload: false });
 const mono = JetBrains_Mono({
@@ -56,7 +56,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const brandStyle = await getBrandStyle();
   return (
     <html lang="pt-BR" className={`${mono.variable} ${sans.variable}`}>
-      <body className="min-h-screen bg-canvas font-mono text-ink antialiased"><style dangerouslySetInnerHTML={{ __html: brandStyle }} /><ScrollFX />{children}<CookieConsent />        <ChatwootLoader />
+      <body className="min-h-screen bg-canvas font-mono text-ink antialiased"><style dangerouslySetInnerHTML={{ __html: brandStyle }} /><ScrollFX />{children}<CookieConsent />        <ChatSistema />
       <DadosDoSite /></body>
     </html>
   );

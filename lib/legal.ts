@@ -77,7 +77,7 @@ export const LEGAL: DocLegal[] = [
           "Base legal: legítimo interesse em manter o site seguro e responder quem escreve (LGPD, art. 7º, IX)."
         ],
         l: [
-          "Conversa do chat: o que você escrever, para responder e retomar o assunto.",
+          "Conversa do chat: o que você escrever, os arquivos que mandar e o e-mail, se você deixar, para responder e retomar o assunto.",
           "Registro técnico do servidor: IP, horário e endereço pedido, para segurança e para resolver defeitos."
         ]
       },
