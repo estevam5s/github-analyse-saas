@@ -1,5 +1,6 @@
 "use client";
 
+import { pedirAcesso, SIGNUP_ENABLED } from "@/lib/signup";
 import * as React from "react";
 import { useRouter } from "next/navigation";
 import { Activity, AlertTriangle, BarChart3, Bug, Check, FolderGit2, GitPullRequest, Pause, Play, Search, ShieldCheck, Sparkles } from "lucide-react";
@@ -13,6 +14,7 @@ export function Hero() {
     e.preventDefault();
     const q = new URLSearchParams({ mode: "signup" });
     if (email.trim()) q.set("email", email.trim());
+    if (!SIGNUP_ENABLED) { window.location.href = pedirAcesso(undefined, email.trim()); return; }
     router.push(`/login?${q}`);
   };
   return (
@@ -30,11 +32,11 @@ export function Hero() {
         <div className="flex flex-1 items-center rounded-[12px] border border-[#D0D5DB] bg-[#F6F7F8] p-1.5 focus-within:border-[#0F8A62] focus-within:ring-2 focus-within:ring-[#0F8A62]/20">
           <label htmlFor="hero-email" className="sr-only">Seu e-mail</label>
           <input id="hero-email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Seu e-mail" className="h-12 min-w-0 flex-1 bg-transparent px-3 text-[17px] text-[#0E1116] outline-none placeholder:text-[#7A838E]" />
-          <button type="submit" className="h-12 shrink-0 rounded-[9px] bg-[#0F8A62] px-5 text-[16px] font-semibold text-white transition-colors hover:bg-[#0C7553]">Começar grátis</button>
+          <button type="submit" className="h-12 shrink-0 rounded-[9px] bg-[#0F8A62] px-5 text-[16px] font-semibold text-white transition-colors hover:bg-[#0C7553]">{SIGNUP_ENABLED ? "Começar grátis" : "Pedir acesso"}</button>
         </div>
         <a href="#planos" className="inline-flex h-[60px] items-center justify-center rounded-[12px] border border-[#D0D5DB] bg-white px-6 text-[16px] font-semibold text-[#0E1116] hover:bg-[#F6F7F8]">Ver planos</a>
       </form>
-      <p className="lp-entra mt-4 text-[14px] text-[#5B6470]" style={{ animationDelay: "300ms" }}>7 dias no plano Pro, sem cartão. Reembolso garantido em até 7 dias nos planos pagos.</p>
+      <p className="lp-entra mt-4 text-[14px] text-[#5B6470]" style={{ animationDelay: "300ms" }}>{SIGNUP_ENABLED ? "" : "Contas abertas por convite. "}7 dias no plano Pro, sem cartão. Reembolso garantido em até 7 dias nos planos pagos.</p>
     </section>
   );
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import { COMECAR } from "@/lib/signup";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
@@ -47,10 +48,10 @@ export function NavAuth() {
         Entrar
       </Link>
       <Link
-        href="/login?mode=signup"
+        href={COMECAR.href}
         className="inline-flex h-9 items-center rounded-sm bg-ink px-4 font-medium text-canvas hover:bg-ink-deep"
       >
-        Começar grátis
+        {COMECAR.texto}
       </Link>
     </>
   );

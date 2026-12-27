@@ -25,6 +25,9 @@ type Props = {
   onSwitchMode?: () => void;
   initialEmail?: string;
   resetUrl?: string;
+  /** Esconde o convite para criar conta. */
+  semCadastro?: boolean;
+  aviso?: string;
 };
 
 const GoogleIcon = () => (
@@ -115,7 +118,7 @@ export default function AuthExperience(props: Props) {
   const {
     mode, appName, logoSrc, siteUrl = "/", loginUrl = "/login", registerUrl = "/register",
     heroImageSrc, heroTagline, accent = "#7c5cff",
-    testimonials = [], onLogin, onRegister, onGoogle, onSwitchMode, resetUrl = "/reset-password",
+    testimonials = [], onLogin, onRegister, onGoogle, onSwitchMode, resetUrl = "/reset-password", semCadastro = false, aviso = "",
   } = props;
   const switchLink = (label: string) =>
     onSwitchMode ? (
@@ -264,6 +267,7 @@ export default function AuthExperience(props: Props) {
               </div>
             )}
 
+            {aviso && !error && <p role="status" className="rounded-xl border border-white/15 bg-white/5 px-3.5 py-2.5 text-sm text-zinc-200">{aviso}</p>}
             {error && <p className="ax-el rounded-xl border border-red-500/30 bg-red-500/10 px-3.5 py-2.5 text-sm text-red-300">{error}</p>}
 
             {TURNSTILE_SITE_KEY && (
@@ -278,9 +282,9 @@ export default function AuthExperience(props: Props) {
             </button>
           </form>
 
-          <p className="ax-el ax-d9 mt-6 text-center text-sm text-zinc-400">
+          {!semCadastro && <p className="ax-el ax-d9 mt-6 text-center text-sm text-zinc-400">
             {isReg ? <>Já tem conta? {switchLink("Entrar")}</> : <>Novo por aqui? {switchLink("Criar conta grátis")}</>}
-          </p>
+          </p>}
         </div>
       </section>
 

@@ -1,3 +1,4 @@
+import { COMECAR } from "@/lib/signup";
 import Link from "next/link";
 import { LogoIcone } from "@/components/brand/logo";
 
@@ -46,7 +47,7 @@ export function SiteNav() {
 export function SiteFooter() {
   const cols: [string, [string, string][]][] = [
     ["Produto", [["Recursos", "/#recursos"], ["Planos", "/#planos"], ["IA", "/#ia"]]],
-    ["Conta", [["Entrar", "/login"], ["Criar conta", "/login?mode=signup"], ["Assinatura", "/assinatura"]]],
+    ["Conta", [["Entrar", "/login"], [COMECAR.texto, COMECAR.href], ["Assinatura", "/assinatura"]]],
     ["Legal", [["Política de Privacidade", "/privacidade"], ["Termos de Uso", "/termos"], ["LGPD", "/privacidade"]]],
     ["Recursos", [["Documentação", "/docs"], ["Contato", "mailto:contato@estevamsouza.com.br"]]],
   ];

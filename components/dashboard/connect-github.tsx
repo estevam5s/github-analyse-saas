@@ -57,6 +57,7 @@ export function ConnectGitHub() {
       <Button onClick={connectOAuth} size="lg" className="mt-5 w-full">
         <Github className="size-4" /> Continuar com GitHub
       </Button>
+      <p className="mt-2 text-[13px] text-mute">Funciona quando o e-mail do GitHub é o mesmo da sua conta aqui. Se for outro, use o token.</p>
 
       <div className="my-5 flex items-center gap-3 text-[12px] text-stone">
         <span className="h-px flex-1 bg-hairline" /> ou token pessoal <span className="h-px flex-1 bg-hairline" />

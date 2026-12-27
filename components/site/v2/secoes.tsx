@@ -1,3 +1,4 @@
+import { COMECAR, SIGNUP_ENABLED } from "@/lib/signup";
 import Link from "next/link";
 import { BarChart3, Bot, Building2, FileText, GitBranch, GitCommitHorizontal, GitPullRequest, Gauge, KeyRound, Lock, Plus, ShieldCheck, Sparkles, Webhook } from "lucide-react";
 
@@ -189,6 +190,7 @@ export function Seguranca() {
 const FAQ: [string, string][] = [
   ["Preciso dar acesso ao meu GitHub?", "Você conecta via OAuth do GitHub ou um token pessoal (PAT). O token fica restrito à sua conta e pode ser revogado a qualquer momento."],
   ["Como funciona o teste grátis?", "Ao criar a conta você recebe 7 dias no nível Pro, sem cartão. Depois, sem assinatura, a conta passa para o plano Inicial (grátis)."],
+  ...(SIGNUP_ENABLED ? [] : [["Como consigo uma conta?", "O cadastro está fechado e as contas são abertas por convite. Escreva para contato@estevamsouza.com.br dizendo o plano que você quer."] as [string, string]]),
   ["Posso pedir reembolso?", "Sim. Todos os planos pagos têm reembolso garantido em até 7 dias."],
   ["Os dados ficam seguros?", "Métricas e tokens ficam isolados por conta com RLS no Supabase. Tokens são usados apenas no servidor."],
   ["Posso trocar de plano depois?", "Sim. O upgrade vale na hora, com cobrança proporcional; o downgrade fica agendado para o fim do ciclo."],
@@ -218,9 +220,9 @@ export function Chamada() {
   return (
     <section className="lp-papel border-t border-[#E6E8EB] px-6 py-24 text-center sm:py-32">
       <Revelar><h2 className="mx-auto max-w-[760px] text-[40px] font-medium leading-[1.04] tracking-[-0.035em] text-[#0E1116] sm:text-[60px]">Conecte um repositório e veja a primeira nota hoje.</h2></Revelar>
-      <Revelar atraso={80}><p className="mx-auto mt-5 max-w-[520px] text-[18px] text-[#5B6470]">7 dias de Pro grátis, sem cartão. Depois, escolha um plano ou siga no grátis.</p></Revelar>
+      <Revelar atraso={80}><p className="mx-auto mt-5 max-w-[520px] text-[18px] text-[#5B6470]">{SIGNUP_ENABLED ? "" : "Contas abertas por convite. "}7 dias de Pro grátis, sem cartão. Depois, escolha um plano ou siga no grátis.</p></Revelar>
       <Revelar atraso={140} className="mt-9 flex flex-wrap justify-center gap-3">
-        <Botao href="/login?mode=signup" variante="verde">Criar conta grátis</Botao>
+        <Botao href={COMECAR.href} variante="verde">{SIGNUP_ENABLED ? "Criar conta grátis" : COMECAR.texto}</Botao>
         <Botao href="#planos" variante="claro">Comparar planos</Botao>
       </Revelar>
     </section>

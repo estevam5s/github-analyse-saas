@@ -1,5 +1,6 @@
 "use client";
 
+import { pedirAcesso, SIGNUP_ENABLED } from "@/lib/signup";
 import * as React from "react";
 import Link from "next/link";
 import { Check } from "lucide-react";
@@ -44,8 +45,8 @@ export function Planos({ plans }: { plans: Plan[] }) {
                   {!gratis && <span className="mb-1 text-[14px] text-[#5B6470]">/mês</span>}
                 </p>
                 <p className="mt-1.5 h-5 text-[13px] text-[#5B6470]">{gratis ? "para sempre" : ciclo === "year" ? `${brl(preco)} por ano` : "cobrança mensal"}</p>
-                <Link href={`/login?mode=signup&plan=${p.slug}`} className={cx("mt-5 inline-flex h-11 items-center justify-center rounded-[10px] text-[15px] font-semibold transition-colors", p.highlighted ? "bg-[#0F8A62] text-white hover:bg-[#0C7553]" : "border border-[#D0D5DB] text-[#0E1116] hover:bg-[#F6F7F8]")}>
-                  {gratis ? "Começar grátis" : "Testar 7 dias"}
+                <Link href={SIGNUP_ENABLED ? `/login?mode=signup&plan=${p.slug}` : pedirAcesso(p.name)} className={cx("mt-5 inline-flex h-11 items-center justify-center rounded-[10px] text-[15px] font-semibold transition-colors", p.highlighted ? "bg-[#0F8A62] text-white hover:bg-[#0C7553]" : "border border-[#D0D5DB] text-[#0E1116] hover:bg-[#F6F7F8]")}>
+                  {!SIGNUP_ENABLED ? "Pedir acesso" : gratis ? "Começar grátis" : "Testar 7 dias"}
                 </Link>
                 <ul className="mt-6 flex flex-col gap-2.5 border-t border-[#E6E8EB] pt-5">
                   {p.features.map((f) => <li key={f} className="flex gap-2 text-[14px] leading-snug text-[#3B434D]"><Check className="mt-0.5 size-4 shrink-0 text-[#0F8A62]" />{f}</li>)}
@@ -55,7 +56,7 @@ export function Planos({ plans }: { plans: Plan[] }) {
           })}
         </div>
       )}
-      <p className="mt-8 text-[14px] text-[#5B6470]">Pagamento seguro pela Stripe. Reembolso garantido em até 7 dias. Sem cobrança por GB.</p>
+      <p className="mt-8 text-[14px] text-[#5B6470]">{SIGNUP_ENABLED ? "" : "Contas abertas por convite. "}Pagamento seguro pela Stripe. Reembolso garantido em até 7 dias. Sem cobrança por GB.</p>
     </section>
   );
 }

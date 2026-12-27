@@ -46,7 +46,7 @@ export const LEGAL: DocLegal[] = [
       {
         h: "5. Preço",
         p: [
-          "Os preços estão em [Planos](/#planos). A conta nova usa o Pro por 7 dias, sem cartão.",
+          "Os preços estão em [Planos](/#planos). O cadastro está fechado e as contas são abertas por convite. A conta nova usa o Pro por 7 dias, sem cartão.",
           "Quem contrata pela internet pode desistir em até 7 dias e receber o valor de volta (Código de Defesa do Consumidor, art. 49). Cancelar interrompe as cobranças seguintes, e o acesso segue até o fim do período pago."
         ]
       },

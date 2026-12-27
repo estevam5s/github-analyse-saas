@@ -1,5 +1,6 @@
 "use client";
 
+import { COMECAR } from "@/lib/signup";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
@@ -54,8 +55,8 @@ export function MobileMenu() {
               <Link href="/login" onClick={close} className="flex h-14 items-center justify-center rounded-2xl border border-hairline text-lg font-medium text-ink">
                 Entrar
               </Link>
-              <Link href="/login?mode=signup" onClick={close} className="flex h-16 items-center justify-center rounded-2xl bg-ink text-xl font-semibold text-canvas">
-                Criar conta
+              <Link href={COMECAR.href} onClick={close} className="flex h-16 items-center justify-center rounded-2xl bg-ink text-xl font-semibold text-canvas">
+                {COMECAR.texto}
               </Link>
             </div>
           </div>

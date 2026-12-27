@@ -1,5 +1,6 @@
 "use client";
 
+import { COMECAR } from "@/lib/signup";
 import * as React from "react";
 import Link from "next/link";
 import { ChevronDown, Menu, Search, X } from "lucide-react";
@@ -112,7 +113,7 @@ export function Topo() {
           ) : (
             <>
               <Link href="/login" className="hidden text-[16px] font-medium text-[#0E1116] hover:text-[#0F8A62] sm:inline">Entrar</Link>
-              <Link href="/login?mode=signup" className="inline-flex h-10 items-center rounded-[10px] bg-[#0E1116] px-4 text-[15px] font-semibold text-white hover:bg-[#262B33]">Criar conta</Link>
+              <Link href={COMECAR.href} className="inline-flex h-10 items-center rounded-[10px] bg-[#0E1116] px-4 text-[15px] font-semibold text-white hover:bg-[#262B33]">{COMECAR.texto}</Link>
             </>
           )}
           <button className="grid size-10 place-items-center rounded-lg lg:hidden" onClick={() => setMovel(!movel)} aria-label={movel ? "Fechar menu" : "Abrir menu"} aria-expanded={movel}>
@@ -146,7 +147,7 @@ export function Topo() {
 const ATALHOS: Item[] = [
   ...MENUS.flatMap((m) => m.grupos.flatMap((g) => g.itens)),
   { titulo: "Planos e preços", texto: "Mensal ou anual com 20% de desconto", href: "/#planos" },
-  { titulo: "Criar conta", texto: "7 dias de Pro grátis, sem cartão", href: "/login?mode=signup" },
+  { titulo: COMECAR.texto, texto: "7 dias de Pro grátis, sem cartão", href: COMECAR.href },
   { titulo: "Entrar", texto: "Acessar o painel", href: "/login" },
 ];
 

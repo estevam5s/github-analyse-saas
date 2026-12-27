@@ -3,6 +3,8 @@ import { type NextRequest, NextResponse } from "next/server";
 
 import { createSupabaseServer } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/saas";
+import { destinoSeguro } from "@/lib/destino";
+import { SIGNUP_ENABLED } from "@/lib/signup";
 
 /**
  * Callback de OAuth (GitHub) e de links de e-mail (confirmação / recuperação).
@@ -11,14 +13,25 @@ import { createAdminClient } from "@/lib/saas";
 export async function GET(req: NextRequest) {
   const url = new URL(req.url);
   const code = url.searchParams.get("code");
-  const next = url.searchParams.get("next") || "/dashboard";
+  const next = destinoSeguro(url.searchParams.get("next"), "/dashboard");
   const origin = url.origin;
 
+  // O Supabase recusou criar a conta (cadastro desligado lá).
+  if (/signup_disabled|signups not allowed/i.test(`${url.searchParams.get("error_code")} ${url.searchParams.get("error_description")}`)) return NextResponse.redirect(`${origin}/login?error=signup_disabled`);
   if (!code) return NextResponse.redirect(`${origin}/login?error=missing_code`);
 
   const supabase = await createSupabaseServer();
   const { data, error } = await supabase.auth.exchangeCodeForSession(code);
   if (error) return NextResponse.redirect(`${origin}/login?error=auth`);
+
+  // Cadastro fechado: a primeira entrada com Google ou GitHub cria a conta no Supabase. Se acabou de nascer, desfaz.
+  const novo = data.user;
+  if (!SIGNUP_ENABLED && novo && novo.app_metadata?.provider !== "email" && Date.now() - Date.parse(novo.created_at) < 120_000) {
+    await supabase.auth.signOut();
+    const { error: falha } = await createAdminClient().auth.admin.deleteUser(novo.id);
+    if (falha) console.error("[auth/callback] conta nova não removida", falha.message);
+    return NextResponse.redirect(`${origin}/login?error=signup_disabled`);
+  }
 
   // Persiste a conexão GitHub quando o login foi via OAuth (provider_token disponível).
   try {
