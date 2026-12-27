@@ -113,7 +113,7 @@ export function Topo() {
           ) : (
             <>
               <Link href="/login" className="hidden text-[16px] font-medium text-[#0E1116] hover:text-[#0F8A62] sm:inline">Entrar</Link>
-              <Link href={COMECAR.href} className="inline-flex h-10 items-center rounded-[10px] bg-[#0E1116] px-4 text-[15px] font-semibold text-white hover:bg-[#262B33]">{COMECAR.texto}</Link>
+              <Link href={COMECAR.href} className="inline-flex shrink-0 whitespace-nowrap h-10 items-center rounded-[10px] bg-[#0E1116] px-4 text-[15px] font-semibold text-white hover:bg-[#262B33]">{COMECAR.texto}</Link>
             </>
           )}
           <button className="grid size-10 place-items-center rounded-lg lg:hidden" onClick={() => setMovel(!movel)} aria-label={movel ? "Fechar menu" : "Abrir menu"} aria-expanded={movel}>
