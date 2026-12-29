@@ -103,7 +103,7 @@ export function Topo() {
           <a href="/#planos" className="rounded-md px-3 py-2 text-[16px] text-[#0E1116] hover:text-[#0F8A62]">Preços</a>
         </nav>
 
-        <div className="ml-auto flex items-center gap-3">
+        <div className="ml-auto flex items-center gap-1.5 sm:gap-3">
           <button onClick={() => setBusca(true)} className="hidden h-10 w-[260px] items-center gap-2 rounded-[10px] border border-[#D0D5DB] px-3 text-left text-[15px] text-[#5B6470] hover:border-[#9AA3AD] md:flex" aria-label="Buscar no site">
             <Search className="size-4" /> Buscar
             <kbd className="ml-auto rounded border border-[#D0D5DB] px-1.5 text-[12px]">/</kbd>
@@ -113,7 +113,7 @@ export function Topo() {
           ) : (
             <>
               <Link href="/login" className="hidden text-[16px] font-medium text-[#0E1116] hover:text-[#0F8A62] sm:inline">Entrar</Link>
-              <Link href={COMECAR.href} className="inline-flex shrink-0 whitespace-nowrap h-10 items-center rounded-[10px] bg-[#0E1116] px-4 text-[15px] font-semibold text-white hover:bg-[#262B33]">{COMECAR.texto}</Link>
+              <Link href={COMECAR.href} className="inline-flex shrink-0 whitespace-nowrap h-10 items-center rounded-[10px] bg-[#0E1116] px-3 text-[14px] sm:px-4 sm:text-[15px] font-semibold text-white hover:bg-[#262B33]">{COMECAR.texto}</Link>
             </>
           )}
           <button className="grid size-10 place-items-center rounded-lg lg:hidden" onClick={() => setMovel(!movel)} aria-label={movel ? "Fechar menu" : "Abrir menu"} aria-expanded={movel}>
