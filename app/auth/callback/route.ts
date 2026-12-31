@@ -38,15 +38,17 @@ export async function GET(req: NextRequest) {
   }
 
   // Persiste a conexão GitHub quando o login foi via OAuth (provider_token disponível).
+  let guardou = true;
   try {
     const providerToken = (data.session as any)?.provider_token as string | undefined;
     const user = data.user;
     // o token do Google também chega em provider_token: só o do GitHub é guardado
+    if (tokenDoGitHubValido(providerToken)) guardou = false;
     const v = tokenDoGitHubValido(providerToken) ? await new GitHubClient(providerToken).verify() : null;
     if (providerToken && user && v?.ok) {
       const admin = createAdminClient();
       const ghUser: string | null = v.user?.login ?? null;
-      await admin.from("github_connections").upsert(
+      const { error: falha } = await admin.from("github_connections").upsert(
         {
           user_id: user.id,
           github_username: ghUser,
@@ -58,11 +60,14 @@ export async function GET(req: NextRequest) {
         },
         { onConflict: "user_id" },
       );
+      guardou = !falha;
+      if (falha) console.error("[auth/callback] ligação não guardada", falha.message);
       if (ghUser) await admin.from("profiles").update({ github_username: ghUser }).eq("id", user.id);
     }
-  } catch {
-    /* não bloqueia o login */
+  } catch (e) {
+    console.error("[auth/callback] ligação não guardada", e instanceof Error ? e.message : "erro"); // não bloqueia o login
   }
+  if (!guardou) return voltar("guardar");
 
   return NextResponse.redirect(`${origin}${next}`);
 }
