@@ -7,6 +7,8 @@ import {
   BarChart3,
   Bot,
   Building2,
+  CalendarDays,
+  CircleDot,
   CreditCard,
   Download,
   FileSearch,
@@ -28,6 +30,7 @@ import {
   ShieldCheck,
   Users,
   Webhook,
+  Workflow,
   X,
 } from "lucide-react";
 
@@ -58,6 +61,9 @@ export function DashboardShell({ plan, isAdmin, flags, pinned, children }: { pla
       items: [
         { href: "/dashboard", label: "Visão geral", icon: LayoutDashboard },
         { href: "/dashboard/repositorios", label: "Repositórios", icon: GitBranch },
+        { href: "/dashboard/atividade", label: "Atividade", icon: CalendarDays },
+        { href: "/dashboard/pulls", label: "Pull requests", icon: GitPullRequest },
+        { href: "/dashboard/issues", label: "Issues", icon: CircleDot },
         { href: "/dashboard/analytics", label: "Analytics", icon: BarChart3, locked: !flags.advanced_analytics },
         { href: "/dashboard/dora", label: "Métricas DORA", icon: Activity, locked: !flags.advanced_analytics },
       ],
@@ -73,7 +79,7 @@ export function DashboardShell({ plan, isAdmin, flags, pinned, children }: { pla
     {
       title: "Automação",
       items: [
-        { href: "/dashboard/automacoes", label: "Automações", icon: GitPullRequest, locked: !flags.webhooks },
+        { href: "/dashboard/automacoes", label: "Automações", icon: Workflow, locked: !flags.webhooks },
         { href: "/dashboard/webhooks", label: "Webhooks", icon: Webhook, locked: !flags.webhooks },
         { href: "/dashboard/api", label: "API de acesso", icon: KeyRound, locked: !flags.api_access },
       ],

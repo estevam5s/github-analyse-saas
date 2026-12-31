@@ -44,7 +44,7 @@ export default function MarcaPage() {
   if (state === "denied") return <div className="p-6 text-mute">Acesso restrito ao administrador.</div>;
 
   return (
-    <div className="sx-enter mx-auto max-w-3xl px-4 py-6 lg:px-8 lg:py-8">
+    <div className="sx-enter w-full px-4 py-6 lg:px-8 lg:py-8">
       <h1 className="text-[1.75rem] font-[660] tracking-[-0.02em] text-ink">Personalização da marca</h1>
       <p className="mt-1 text-sm text-mute">Ajuste os tamanhos das logos e as informações institucionais exibidas no site.</p>
 

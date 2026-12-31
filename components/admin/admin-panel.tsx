@@ -55,7 +55,7 @@ export function AdminPanel() {
   }
 
   return (
-    <div className="sx-enter mx-auto w-full max-w-[1600px] px-4 py-6 lg:px-8 lg:py-8">
+    <div className="sx-enter w-full px-4 py-6 lg:px-7 lg:py-7">
       <div>
         <p className="text-[12.5px] font-[560] text-mute">Administração</p>
         <h1 className="mt-1 text-[1.5rem] font-[660] leading-tight tracking-[-0.02em] text-ink lg:text-[1.75rem]">{rotulo}</h1>

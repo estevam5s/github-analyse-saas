@@ -28,6 +28,13 @@ export type RepoSummary = {
   topics?: string[];
 };
 
+export type Contribuicoes = {
+  totalCommitContributions: number; totalPullRequestContributions: number; totalPullRequestReviewContributions: number; totalIssueContributions: number; restrictedContributionsCount: number;
+  contributionCalendar: { totalContributions: number; weeks: { contributionDays: { date: string; contributionCount: number }[] }[] };
+};
+export type GhEvento = { id: string; type: string; created_at: string; repo: { name: string }; payload: any };
+export type GhIssue = { id: number; number: number; title: string; html_url: string; repository_url: string; created_at: string; updated_at: string; comments: number; draft?: boolean; user: { login: string }; labels: { name: string; color: string }[] };
+
 export class GitHubClient {
   constructor(private token: string | null = process.env.GITHUB_TOKEN || null) {}
 
@@ -69,13 +76,13 @@ export class GitHubClient {
     const u = new URL(`${BASE}/user`);
     try {
       const res = await fetch(u.toString(), { headers: this.headers(), cache: "no-store" });
-      if (!res.ok) return { ok: false as const };
+      if (!res.ok) return { ok: false as const, status: res.status };
       const user = await res.json();
       const scopes = (res.headers.get("x-oauth-scopes") || "").split(",").map((s) => s.trim()).filter(Boolean);
       const rateLimit = res.headers.get("x-ratelimit-remaining");
       return { ok: true as const, user, scopes, rateLimit };
     } catch {
-      return { ok: false as const };
+      return { ok: false as const, status: 0 };
     }
   }
 
@@ -89,7 +96,7 @@ export class GitHubClient {
       affiliation: "owner,collaborator,organization_member",
       sort: "pushed",
       ...params,
-    });
+    }, 10);
   }
 
   repo(owner: string, repo: string) {
@@ -150,6 +157,43 @@ export class GitHubClient {
     } catch {
       return null;
     }
+  }
+
+  /* ── Detalhe do repositório ── */
+  /** 52 semanas com os sete dias de cada uma. O GitHub calcula na hora e responde 202 na primeira vez. */
+  async commitActivity(owner: string, repo: string) {
+    for (let i = 0; i < 3; i++) {
+      try {
+        const r = await fetch(`${BASE}/repos/${owner}/${repo}/stats/commit_activity`, { headers: this.headers(), next: { revalidate: i ? 0 : 900 } });
+        if (r.status === 200) { const d = await r.json(); if (Array.isArray(d)) return d as { days: number[]; total: number; week: number }[]; }
+        if (r.status !== 202) return null;
+      } catch { return null; }
+      await new Promise((ok) => setTimeout(ok, 900));
+    }
+    return null;
+  }
+  community(owner: string, repo: string) {
+    return this.get<{ health_percentage: number; files: Record<string, unknown> }>(`/repos/${owner}/${repo}/community/profile`);
+  }
+  traffic(owner: string, repo: string, tipo: "views" | "clones") {
+    return this.get<{ count: number; uniques: number }>(`/repos/${owner}/${repo}/traffic/${tipo}`);
+  }
+  events(login: string) {
+    return this.getAll<GhEvento>(`/users/${login}/events`, {}, 3);
+  }
+  search(q: string, porPagina = 50) {
+    return this.get<{ total_count: number; items: GhIssue[] }>("/search/issues", { q, per_page: String(porPagina), sort: "updated" }, 120);
+  }
+  /** Calendário de contribuições e, por repositório, o que a lista comum não traz. */
+  async graphql<T = any>(query: string, variables: Record<string, unknown> = {}): Promise<T | null> {
+    try {
+      const r = await fetch(`${BASE}/graphql`, { method: "POST", headers: { ...this.headers(), "Content-Type": "application/json" } as Record<string, string>, body: JSON.stringify({ query, variables }), next: { revalidate: 300 } });
+      if (!r.ok) return null;
+      return ((await r.json()).data ?? null) as T | null;
+    } catch { return null; }
+  }
+  calendario() {
+    return this.graphql<{ viewer: { login: string; contributionsCollection: Contribuicoes } }>(`{viewer{login contributionsCollection{totalCommitContributions totalPullRequestContributions totalPullRequestReviewContributions totalIssueContributions restrictedContributionsCount contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}`);
   }
 
   /* ── DORA / deploys ── */

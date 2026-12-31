@@ -7,6 +7,7 @@
  * Canvas creme único, tinta quase-preta, sem sombras, sem gradientes.
  */
 :root {
+  --font-sans: "Inter Variable"; --font-mono: "JetBrains Mono Variable";
   /* paleta do site público (DESIGN.md, creme mono), em canais RGB para o Tailwind */
   --gx-canvas: 253 252 252; --gx-ink: 32 29 29; --gx-ink-deep: 15 0 0; --gx-charcoal: 48 44 44;
   --gx-body: 66 66 69; --gx-mute: 100 98 98; --gx-stone: 110 110 115; --gx-ash: 154 152 152;
@@ -162,6 +163,7 @@ body {
 
 /* painéis */
 .sx-panel {
+  position: relative;
   border-radius: 22px;
   background: rgb(var(--gx-canvas));
   box-shadow: inset 0 0 0 1px rgb(var(--gx-hairline)), var(--sx-lift);
@@ -304,3 +306,30 @@ body {
 .pular { position: fixed; left: 12px; top: -80px; z-index: 9999; padding: 12px 18px; border-radius: 10px; background: #fff; color: #111; font: 600 15px system-ui, sans-serif; box-shadow: 0 6px 24px rgb(0 0 0 / .3); }
 .pular:focus { top: 12px; }
 #conteudo:focus { outline: none; }
+
+/* ── Gráficos do painel ── */
+.sx-app { --gx-verde: #0F8A62; }
+.sx-app[data-tema="escuro"] { --gx-verde: #3DD6A3; }
+@media (prefers-color-scheme: dark) { .sx-app:not([data-tema="claro"]) { --gx-verde: #3DD6A3; } }
+.gx-cal-rola { overflow-x: auto; padding: 4px 20px 18px; }
+.gx-cal { display: grid; gap: 3px; min-width: 760px; }
+.gx-cal-s { display: grid; grid-template-rows: 16px repeat(7, auto); align-content: start; gap: 3px; min-width: 0; }
+.gx-cal-m { font-size: 11px; line-height: 14px; color: rgb(var(--gx-mute)); white-space: nowrap; overflow: visible; width: 0; }
+.gx-cal-s i, .gx-cal-leg i { display: block; aspect-ratio: 1; border-radius: 3px; background: rgb(var(--gx-surface-card)); }
+.gx-cal-rola i[data-n="1"] { background: color-mix(in oklab, var(--gx-verde) 28%, rgb(var(--gx-surface-card))); }
+.gx-cal-rola i[data-n="2"] { background: color-mix(in oklab, var(--gx-verde) 52%, rgb(var(--gx-surface-card))); }
+.gx-cal-rola i[data-n="3"] { background: color-mix(in oklab, var(--gx-verde) 76%, rgb(var(--gx-surface-card))); }
+.gx-cal-rola i[data-n="4"] { background: var(--gx-verde); }
+.gx-cal-leg { display: flex; align-items: center; justify-content: flex-end; gap: 4px; margin-top: 10px; font-size: 11.5px; color: rgb(var(--gx-mute)); }
+.gx-cal-leg i { width: 11px; }
+.gx-barras { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; height: 200px; }
+.gx-barras > div { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 6px; min-width: 0; font-size: 12px; color: rgb(var(--gx-mute)); }
+.gx-barras b { font-weight: 600; font-variant-numeric: tabular-nums; color: rgb(var(--gx-charcoal)); }
+.gx-barras i { display: block; width: 100%; max-width: 64px; border-radius: 8px 8px 4px 4px; background: rgb(var(--gx-surface-card)); }
+.gx-barras i[data-top] { background: var(--gx-verde); }
+.gx-tab { width: 100%; border-collapse: collapse; font-size: 14px; }
+.gx-tab :is(th, td) { padding: 11px 12px; text-align: left; white-space: nowrap; }
+.gx-tab :is(th, td):first-child { padding-left: 20px; } .gx-tab :is(th, td):last-child { padding-right: 20px; }
+.gx-tab th { font-size: 12.5px; color: rgb(var(--gx-mute)); letter-spacing: 0 !important; }
+.gx-tab th button { font: inherit; color: inherit; } .gx-tab th[aria-sort]:not([aria-sort="none"]) button { color: rgb(var(--gx-ink)); }
+.gx-tab td { border-top: 1px solid rgb(var(--gx-hairline)); } .gx-tab .num { text-align: right; font-variant-numeric: tabular-nums; }

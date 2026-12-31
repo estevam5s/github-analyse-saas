@@ -6,6 +6,7 @@ import { DisconnectGitHub } from "@/components/dashboard/disconnect-github";
 import { MeusDados } from "@/components/meus-dados";
 import { Panel, PanelHeader } from "@/components/dashboard/ui";
 import { createSupabaseServer } from "@/lib/supabase/server";
+import { ligacaoGitHub } from "@/lib/gh-server";
 import { createAdminClient, getAccessForUser } from "@/lib/saas";
 
 export const dynamic = "force-dynamic";
@@ -20,14 +21,16 @@ export default async function ContaPage() {
   const admin = createAdminClient();
   const { data: conn } = await admin.from("github_connections").select("github_username,avatar_url,token_type,scopes,connected_at").eq("user_id", user.id).maybeSingle();
 
+  const ligada = (await ligacaoGitHub(user.id)).estado;
+
   return (
     <div className="min-h-screen">
 
-      <div className="mx-auto max-w-content">
+      <div>
         <h1 className="text-[24px] font-bold tracking-tight text-ink">Conta</h1>
         <p className="mt-1 text-[14px] text-mute">Perfil, conexão GitHub e plano.</p>
 
-        <div className="mt-6 grid gap-6">
+        <div className="mt-6 grid items-start gap-5 xl:grid-cols-2">
           <Panel>
             <PanelHeader title="Perfil" />
             <div className="space-y-2 p-4 text-[14px]">
@@ -40,7 +43,7 @@ export default async function ContaPage() {
           <Panel>
             <PanelHeader title="Conexão GitHub" action={conn ? <DisconnectGitHub /> : undefined} />
             <div className="p-4">
-              {conn ? (
+              {conn && ligada === "ok" ? (
                 <div className="flex items-center gap-3 text-[14px]">
                   {conn.avatar_url && (
                     // eslint-disable-next-line @next/next/no-img-element

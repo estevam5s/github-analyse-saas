@@ -80,7 +80,7 @@ function Inner() {
   return (
     <div className="min-h-screen">
 
-      <div className="mx-auto max-w-frame">
+      <div className="w-full">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <h1 className="text-[24px] font-bold tracking-tight text-ink">Assinatura</h1>

@@ -1,4 +1,6 @@
 import { cifrar } from "@/lib/cofre";
+import { tokenDoGitHubValido } from "@/lib/gh-token";
+import { GitHubClient } from "@/lib/github";
 import { type NextRequest, NextResponse } from "next/server";
 
 import { createSupabaseServer } from "@/lib/supabase/server";
@@ -37,17 +39,19 @@ export async function GET(req: NextRequest) {
   try {
     const providerToken = (data.session as any)?.provider_token as string | undefined;
     const user = data.user;
-    if (providerToken && user) {
+    // o token do Google também chega em provider_token: só o do GitHub é guardado
+    const v = tokenDoGitHubValido(providerToken) ? await new GitHubClient(providerToken).verify() : null;
+    if (providerToken && user && v?.ok) {
       const admin = createAdminClient();
-      const ghUser = user.user_metadata?.user_name || user.user_metadata?.preferred_username || null;
+      const ghUser: string | null = v.user?.login ?? null;
       await admin.from("github_connections").upsert(
         {
           user_id: user.id,
           github_username: ghUser,
           access_token: cifrar(providerToken),
           token_type: "oauth",
-          scopes: ["read:user", "repo", "read:org"],
-          avatar_url: user.user_metadata?.avatar_url ?? null,
+          scopes: v.scopes,
+          avatar_url: v.user?.avatar_url ?? null,
           connected_at: new Date().toISOString(),
         },
         { onConflict: "user_id" },

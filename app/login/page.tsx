@@ -10,8 +10,6 @@ import { SIGNUP_DISABLED_MSG, SIGNUP_ENABLED } from "@/lib/signup";
 
 export const dynamic = "force-dynamic";
 
-const HERO = "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=1400&q=80"; // código/GitHub
-
 export default function LoginPage() {
   return <Suspense fallback={null}><Inner /></Suspense>;
 }
@@ -34,27 +32,30 @@ function Inner() {
   async function onRegister({ name, email, password }: { name: string; email: string; password: string }) {
     if (!SIGNUP_ENABLED) return SIGNUP_DISABLED_MSG;
     const { data, error } = await supabase.auth.signUp({ email, password, options: { data: { full_name: name }, emailRedirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(next)}` } });
-    if (error) return error.message;
+    if (error) return "Não deu para criar a conta com esses dados.";
     if (data.session) { router.push(next); router.refresh(); return; }
-    return "Conta criada! Confirme seu e-mail para continuar.";
+    return "Conta criada. Confirme pelo link que mandamos no seu e-mail.";
   }
-  async function onGoogle() {
-    await supabase.auth.signInWithOAuth({ provider: "google", options: { redirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(next)}` } });
+  async function onSocial(provider: "github" | "google") {
+    const { error } = await supabase.auth.signInWithOAuth({ provider, options: {
+      redirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(next)}`,
+      ...(provider === "github" ? { scopes: "read:user user:email repo read:org" } : {}),
+    } });
+    if (error) return "Não deu para abrir essa entrada. Use o e-mail e a senha.";
+  }
+  async function onEsqueci(email: string) {
+    await supabase.auth.resetPasswordForEmail(email, { redirectTo: `${window.location.origin}/auth/callback?next=/nova-senha` });
+    return "Se existir uma conta com esse e-mail, o link para trocar a senha chega em alguns minutos.";
   }
 
   return (
     <AuthExperience
       mode={mode}
       initialEmail={(params.get("email") || "").slice(0, 254)}
-      appName="GitAnalytica"
-      logoSrc="/logo-icone.svg"
-      siteUrl="/"
-      heroImageSrc={HERO}
-      heroTagline="Analise repositórios, contribuições e produtividade no GitHub."
-      accent="#0F8A62"
       onLogin={onLogin}
       onRegister={onRegister}
-      onGoogle={onGoogle}
+      onSocial={onSocial}
+      onEsqueci={onEsqueci}
       semCadastro={!SIGNUP_ENABLED}
       aviso={aviso}
       onSwitchMode={() => setMode((m) => (m === "login" ? "register" : "login"))}
