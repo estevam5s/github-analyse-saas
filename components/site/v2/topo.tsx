@@ -55,7 +55,7 @@ export function Topo() {
   const [aberto, setAberto] = React.useState<string | null>(null);
   const [movel, setMovel] = React.useState(false);
   const [busca, setBusca] = React.useState(false);
-  const fechar = React.useRef<ReturnType<typeof setTimeout>>();
+  const fechar = React.useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   // "/" abre a busca rápida, Esc fecha
   React.useEffect(() => {
