@@ -35,13 +35,13 @@ export default async function AtividadePage() {
             <Stat label="Melhor dia" value={fmtInt(seq.melhor?.n ?? 0)} sub={seq.melhor ? new Date(`${seq.melhor.data}T12:00:00`).toLocaleDateString("pt-BR") : undefined} />
           </div>
           <Panel className="mt-5"><PanelHeader title="Calendário" hint="cada quadrado é um dia" /><Calendario semanas={semanas} /></Panel>
-          <div className="mt-5 grid gap-5 xl:grid-cols-3">
+          <div className="mt-3 grid gap-3 xl:grid-cols-3">
             <Panel className="xl:col-span-2"><PanelHeader title="Últimos 30 dias" hint="tracejado: os 30 dias anteriores" /><div className="px-5 pb-5"><Curva atual={dias.slice(-30).map((d) => d.n)} anterior={dias.slice(-60, -30).map((d) => d.n)} rotulos={[29, 20, 10, 0].map((n) => { const d = dias.at(-1 - n); return d ? `${d.data.slice(8)}/${d.data.slice(5, 7)}` : ""; })} unidade="Contribuições por dia" /></div></Panel>
             <Panel><PanelHeader title="Do que é feito" /><div className="px-5 pb-5">{[["Commits", c.totalCommitContributions], ["Pull requests", c.totalPullRequestContributions], ["Revisões", c.totalPullRequestReviewContributions], ["Issues", c.totalIssueContributions]].map(([n, v]) => <BarRow key={n} label={String(n)} value={Number(v)} max={Math.max(c.totalCommitContributions, c.totalPullRequestContributions, c.totalPullRequestReviewContributions, c.totalIssueContributions, 1)} suffix={fmtInt(Number(v))} />)}</div></Panel>
           </div>
         </>
-      ) : <p className="rounded-[18px] bg-surface-card px-5 py-4 text-[14px] text-ink">O GitHub não entregou o calendário para esta ligação. O restante continua abaixo.</p>}
-      <div className="mt-5 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+      ) : <p className="rounded-[14px] bg-surface-card px-5 py-4 text-[14px] text-ink">O GitHub não entregou o calendário para esta ligação. O restante continua abaixo.</p>}
+      <div className="mt-3 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
         {dias.length > 0 && <Panel><PanelHeader title="Por dia da semana" hint="12 meses" /><div className="px-5 pb-5"><Barras valores={porDiaDaSemana(dias)} /></div></Panel>}
         <Panel><PanelHeader title="Por horário" hint="eventos recentes, hora de Brasília" /><div className="px-5 pb-5"><Barras valores={faixas} rotulos={faixas.map((_, i) => `${i * 3}h`)} /></div></Panel>
         <Panel><PanelHeader title="Onde você mais mexeu" hint="eventos recentes" /><div className="px-5 pb-5">{repos.length ? repos.map(([n, v]) => <Link key={n} href={`/dashboard/repositorios/${n}`} className="block hover:opacity-75"><BarRow label={n.split("/")[1] ?? n} value={v} max={repos[0][1]} suffix={fmtInt(v)} /></Link>) : <p className="text-[14px] text-mute">Nada nos últimos 90 dias.</p>}</div></Panel>

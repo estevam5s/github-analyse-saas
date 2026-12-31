@@ -55,17 +55,16 @@ export function AdminPanel() {
   }
 
   return (
-    <div className="sx-enter w-full px-4 py-6 lg:px-7 lg:py-7">
+    <div className="sx-enter w-full">
       <div>
-        <p className="text-[12.5px] font-[560] text-mute">Administração</p>
-        <h1 className="mt-1 text-[1.5rem] font-[660] leading-tight tracking-[-0.02em] text-ink lg:text-[1.75rem]">{rotulo}</h1>
+        <h1 className="pt-1 text-[16px] font-[650] tracking-tight text-ink">{rotulo}</h1>
         <p className="mt-1 text-[14px] text-mute">Gestão completa do ecossistema SaaS.</p>
       </div>
 
       <div>
         {toast && <div role="status" className="sx-metal fixed bottom-24 left-1/2 z-50 -translate-x-1/2 rounded-[22px] px-5 py-2.5 text-[13px] font-[620] shadow-xl lg:bottom-8">{toast}</div>}
 
-        <div className="mt-6">
+        <div className="mt-3">
           {loading ? (
             <div className="grid place-items-center py-20"><Loader2 className="size-5 animate-spin text-mute" /></div>
           ) : (
@@ -99,7 +98,7 @@ function Module({ tab, data, act }: { tab: string; data: any; act: (b: any) => v
             </div>
           ))}
         </div>
-        <div className="sx-panel mt-6 p-5">
+        <div className="sx-panel mt-3 p-5">
           <div className="mb-2 text-[0.9375rem] font-[650] text-ink">Distribuição por plano</div>
           {Object.entries(dist).map(([k, v]) => (
             <div key={k} className="flex items-center justify-between border-b border-hairline py-1.5 text-[14px] last:border-0">
@@ -122,8 +121,8 @@ function Module({ tab, data, act }: { tab: string; data: any; act: (b: any) => v
                 {["free", "starter", "pro", "team", "enterprise"].map((p) => <option key={p} value={p}>{p}</option>)}
               </select>
             </Td>
-            <Td>{u.blocked ? <span className="text-danger">bloqueado</span> : u.sub?.status || "—"}</Td>
-            <Td>{u.github_username ? `@${u.github_username}` : "—"}</Td>
+            <Td>{u.blocked ? <span className="text-danger">bloqueado</span> : u.sub?.status || "nenhum"}</Td>
+            <Td>{u.github_username ? `@${u.github_username}` : "sem dado"}</Td>
             <Td>
               <div className="flex gap-2">
                 <button onClick={() => act({ action: "user.update", user_id: u.id, blocked: !u.blocked })} className="text-[12px] text-mute hover:text-ink">{u.blocked ? "desbloquear" : "bloquear"}</button>
@@ -155,7 +154,7 @@ function Module({ tab, data, act }: { tab: string; data: any; act: (b: any) => v
   if (tab === "subscriptions")
     return <Table head={["Usuário", "Plano", "Status", "Ciclo", "Fim período"]}>
       {(data?.subscriptions ?? []).map((s: any) => (
-        <tr key={s.id} className="border-b border-hairline"><Td mono>{s.user_id.slice(0, 8)}</Td><Td>{s.plan_slug}</Td><Td>{s.status}</Td><Td>{s.cycle}</Td><Td>{s.current_period_end ? new Date(s.current_period_end).toLocaleDateString("pt-BR") : "—"}</Td></tr>
+        <tr key={s.id} className="border-b border-hairline"><Td mono>{s.user_id.slice(0, 8)}</Td><Td>{s.plan_slug}</Td><Td>{s.status}</Td><Td>{s.cycle}</Td><Td>{s.current_period_end ? new Date(s.current_period_end).toLocaleDateString("pt-BR") : "sem dado"}</Td></tr>
       ))}
     </Table>;
 
@@ -168,13 +167,13 @@ function Module({ tab, data, act }: { tab: string; data: any; act: (b: any) => v
     return <>
       <p className="mb-3 text-[14px] text-mute">Total de execuções: <b className="text-ink">{fmtInt(data?.total)}</b></p>
       <Table head={["Tipo", "Repositório", "Usuário", "Data"]}>
-        {(data?.jobs ?? []).map((j: any) => (<tr key={j.id} className="border-b border-hairline"><Td>{j.kind}</Td><Td>{j.repo_full_name || "—"}</Td><Td mono>{j.user_id.slice(0, 8)}</Td><Td>{new Date(j.created_at).toLocaleString("pt-BR")}</Td></tr>))}
+        {(data?.jobs ?? []).map((j: any) => (<tr key={j.id} className="border-b border-hairline"><Td>{j.kind}</Td><Td>{j.repo_full_name || "nenhum"}</Td><Td mono>{j.user_id.slice(0, 8)}</Td><Td>{new Date(j.created_at).toLocaleString("pt-BR")}</Td></tr>))}
       </Table>
     </>;
 
   if (tab === "logs")
     return <Table head={["Nível", "Ação", "Alvo", "Ator", "Data"]}>
-      {(data?.logs ?? []).map((l: any) => (<tr key={l.id} className="border-b border-hairline"><Td><Lvl v={l.level} /></Td><Td>{l.action}</Td><Td>{l.target || "—"}</Td><Td>{l.actor || "—"}</Td><Td>{new Date(l.created_at).toLocaleString("pt-BR")}</Td></tr>))}
+      {(data?.logs ?? []).map((l: any) => (<tr key={l.id} className="border-b border-hairline"><Td><Lvl v={l.level} /></Td><Td>{l.action}</Td><Td>{l.target || "nenhum"}</Td><Td>{l.actor || "nenhum"}</Td><Td>{new Date(l.created_at).toLocaleString("pt-BR")}</Td></tr>))}
     </Table>;
 
   if (tab === "monitoring")
@@ -194,7 +193,7 @@ function Module({ tab, data, act }: { tab: string; data: any; act: (b: any) => v
     return <>
       <PromoForm act={act} />
       <Table head={["Código", "Tipo", "Valor", "Stripe", "Ativo"]}>
-        {(data?.promotions ?? []).map((p: any) => (<tr key={p.id} className="border-b border-hairline"><Td>{p.code}</Td><Td>{p.kind}</Td><Td>{p.value}</Td><Td mono>{p.stripe_coupon || "—"}</Td><Td>{p.active ? "sim" : "não"}</Td></tr>))}
+        {(data?.promotions ?? []).map((p: any) => (<tr key={p.id} className="border-b border-hairline"><Td>{p.code}</Td><Td>{p.kind}</Td><Td>{p.value}</Td><Td mono>{p.stripe_coupon || "nenhum"}</Td><Td>{p.active ? "sim" : "não"}</Td></tr>))}
       </Table>
     </>;
 

@@ -24,12 +24,12 @@ export default async function Page() {
   return (
     <>
       <PageTitle title="Pull requests" desc="Os seus, os que esperam a sua revisão e os que já entraram." />
-      {falhou && <p role="status" className="mb-4 rounded-[18px] bg-warning/10 px-5 py-3 text-[14px] text-ink">O GitHub limita as buscas por minuto e uma das listas não veio. Atualize daqui a pouco.</p>}
+      {falhou && <p role="status" className="mb-4 rounded-[14px] bg-warning/10 px-5 py-3 text-[14px] text-ink">O GitHub limita as buscas por minuto e uma das listas não veio. Atualize daqui a pouco.</p>}
       <div className="sx-stats grid grid-cols-2 lg:grid-cols-4">
         {FILAS.map((f, i) => <Stat key={f.nome} label={f.nome} value={listas[i] ? fmtInt(listas[i]!.total_count) : "?"} sub={f.nota} />)}
       </div>
       {abertas.some((i) => diasDesde(i.created_at) > 14) && <p className="mt-4 text-[14px] text-mute"><b className="text-danger">{abertas.filter((i) => diasDesde(i.created_at) > 14).length}</b> esperando há mais de duas semanas, em vermelho nas listas.</p>}
-      <div className="mt-5 grid items-start gap-5 xl:grid-cols-2">
+      <div className="mt-3 grid items-start gap-3 xl:grid-cols-2">
         {FILAS.map((f, i) => <Panel key={f.nome}><PanelHeader title={f.nome} hint={listas[i] && listas[i]!.total_count > listas[i]!.items.length ? `mostrando ${listas[i]!.items.length} de ${listas[i]!.total_count}` : f.nota} /><ListaTrabalho itens={listas[i]?.items ?? []} vazio={f.vazio} /></Panel>)}
       </div>
     </>

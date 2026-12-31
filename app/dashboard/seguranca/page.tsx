@@ -45,7 +45,7 @@ export default async function SegurancaPage() {
   return (
     <>
       <PageTitle title="Segurança" desc="Varredura de vulnerabilidades com IA sobre os manifestos de dependências." />
-      <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <div className="sx-stats mb-3 grid grid-cols-2 lg:grid-cols-4">
         <Stat label="Varreduras feitas" value={String((scans ?? []).length)} sub={`${done} concluída(s)`} />
         <Stat label="Ações de IA no mês" value={access.limits.ai_per_month === -1 ? String(aiUsed) : `${aiUsed}/${access.limits.ai_per_month}`} />
         <Stat label="Repositórios" value={String(repos.length)} />

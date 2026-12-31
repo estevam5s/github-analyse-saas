@@ -17,7 +17,7 @@ function median(nums: number[]): number {
 }
 
 function fmtDuration(ms: number): string {
-  if (ms <= 0) return "—";
+  if (ms <= 0) return "sem dados";
   if (ms < HOUR) return `${Math.round(ms / 60000)} min`;
   if (ms < DAY) return `${(ms / HOUR).toFixed(1)} h`;
   return `${(ms / DAY).toFixed(1)} dias`;
@@ -57,10 +57,10 @@ export function computeDora(input: DoraInput): { metrics: Metric[]; period: stri
   const lt: Metric = {
     key: "lead_time",
     label: "Lead time de mudanças",
-    value: leadTimes.length ? fmtDuration(leadMed) : "—",
+    value: leadTimes.length ? fmtDuration(leadMed) : "sem dados",
     raw: leadMed,
     rating: leadTimes.length === 0 ? "—" : leadMed < DAY ? "Elite" : leadMed < 7 * DAY ? "Alto" : leadMed < 30 * DAY ? "Médio" : "Baixo",
-    detail: `mediana de ${leadTimes.length} PR(s) (criação → merge)`,
+    detail: `mediana de ${leadTimes.length} PR(s) da criação à mesclagem`,
   };
 
   // 3) Change Failure Rate — runs com failure / total no branch padrão
@@ -70,7 +70,7 @@ export function computeDora(input: DoraInput): { metrics: Metric[]; period: stri
   const cf: Metric = {
     key: "change_fail",
     label: "Taxa de falha de mudança",
-    value: branchRuns.length ? `${cfr.toFixed(0)}%` : "—",
+    value: branchRuns.length ? `${cfr.toFixed(0)}%` : "sem dados",
     raw: cfr,
     rating: branchRuns.length === 0 ? "—" : cfr <= 15 ? "Elite" : cfr <= 30 ? "Alto" : cfr <= 45 ? "Médio" : "Baixo",
     detail: `${failures} falha(s) em ${branchRuns.length} execução(ões) no ${input.defaultBranch}`,
@@ -89,7 +89,7 @@ export function computeDora(input: DoraInput): { metrics: Metric[]; period: stri
   const mt: Metric = {
     key: "mttr",
     label: "Tempo de restauração (MTTR)",
-    value: restores.length ? fmtDuration(mttrMed) : "—",
+    value: restores.length ? fmtDuration(mttrMed) : "sem dados",
     raw: mttrMed,
     rating: restores.length === 0 ? "—" : mttrMed < HOUR ? "Elite" : mttrMed < DAY ? "Alto" : mttrMed < 7 * DAY ? "Médio" : "Baixo",
     detail: `${restores.length} recuperação(ões) medidas`,
@@ -102,7 +102,7 @@ export const RATING_RANK: Record<Rating, number> = { Elite: 4, Alto: 3, "Médio"
 
 export function overallRating(metrics: Metric[]): Rating {
   const ranked = metrics.map((m) => RATING_RANK[m.rating]).filter((r) => r > 0);
-  if (!ranked.length) return "—";
+  if (ranked.length < 2) return "—"; // com um indicador só não dá para falar em desempenho geral
   const avg = ranked.reduce((a, b) => a + b, 0) / ranked.length;
   return (["—", "Baixo", "Médio", "Alto", "Elite"] as Rating[])[Math.round(avg)] ?? "—";
 }

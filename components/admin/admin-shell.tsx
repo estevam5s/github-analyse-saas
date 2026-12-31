@@ -5,12 +5,12 @@ import {
   LifeBuoy, MessageSquareHeart, Package, Palette, Receipt, ScrollText, Search, Tag, Users, Wallet, ArrowLeft,
 } from "lucide-react";
 
-import { AppShell, type ShellSection } from "@/components/shell/app-shell";
+import { AppShell, type ShellConta, type ShellSection } from "@/components/shell/app-shell";
 
 const t = (tab: string) => (tab === "overview" ? "/admin" : `/admin?tab=${tab}`);
 
 /** Admin no mesmo trilho do painel: cada módulo é uma rota própria (?tab=). */
-export function AdminShell({ pinned, children }: { pinned: boolean; children: React.ReactNode }) {
+export function AdminShell({ pinned, tema, conta, children }: { pinned: boolean; tema: "claro" | "escuro"; conta: ShellConta; children: React.ReactNode }) {
   const sections: ShellSection[] = [
     { items: [
       { href: t("overview"), label: "Visão geral", icon: LayoutDashboard },
@@ -50,8 +50,9 @@ export function AdminShell({ pinned, children }: { pinned: boolean; children: Re
         { href: t("payments"), label: "Pagamentos", icon: Wallet },
         { href: t("monitoring"), label: "Monitoramento", icon: Activity },
       ]}
-      badge={{ label: "Área", value: "Admin" }}
-      brand={{ name: "GitAnalytica Admin", mark: "G", href: "/admin" }}
+      conta={conta}
+      temaInicial={tema}
+      brand={{ name: "Administração", href: "/admin" }}
       pinnedInicial={pinned}
     >
       {children}

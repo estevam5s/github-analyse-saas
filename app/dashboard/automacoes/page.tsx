@@ -36,7 +36,7 @@ export default async function AutomacoesPage() {
 
   return (
     <>
-      <PageTitle title="Automações" desc="PR review automático por IA — ative por repositório." />
+      <PageTitle title="Automações" desc="PR review automático por IA, ative por repositório." />
       <Automacoes repos={repos} />
     </>
   );

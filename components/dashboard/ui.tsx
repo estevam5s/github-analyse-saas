@@ -1,39 +1,28 @@
 import { cn } from "@/lib/utils";
 
-/* Painel Sixpence: 22px, borda interna e sombra longa. */
 export function Panel({ className, children }: { className?: string; children: React.ReactNode }) {
   return <div className={cn("sx-panel", className)}>{children}</div>;
 }
 
 export function PanelHeader({ title, action, hint }: { title: string; action?: React.ReactNode; hint?: string }) {
   return (
-    <div className="flex items-center justify-between gap-3 px-5 pb-2 pt-4">
-      <div>
-        <h3 className="text-[0.9375rem] font-[650] leading-tight tracking-[-0.01em] text-ink">{title}</h3>
-        {hint && <p className="mt-0.5 text-[12.5px] text-mute">{hint}</p>}
-      </div>
-      {action}
+    <div className="flex items-start justify-between gap-3 px-4 pb-2 pt-3.5">
+      <div className="min-w-0"><h2 className="sx-tit">{title}</h2>{hint && <p className="mt-1.5 text-[12.5px] text-mute">{hint}</p>}</div>
+      {action && <div className="shrink-0">{action}</div>}
     </div>
   );
 }
 
-/* Indicador: rótulo + número largo. Numa grade .sx-stats o primeiro vira placa de metal. */
 export function Stat({ label, value, sub }: { label: string; value: React.ReactNode; sub?: string }) {
-  return (
-    <div className="sx-stat">
-      <div className="text-[12.5px] font-[560] text-mute">{label}</div>
-      <div className="sx-figure mt-2 text-[28px] leading-none text-ink">{value}</div>
-      {sub && <div className="mt-1.5 text-[12px] text-mute">{sub}</div>}
-    </div>
-  );
+  return <div className="sx-stat"><p className="sx-tit">{label}</p><p className="mt-2 text-[19px] font-[660] leading-tight tracking-tight tabular-nums text-ink">{value}</p>{sub && <p className="mt-1 text-[12.5px] text-mute">{sub}</p>}</div>;
 }
 
-export function PageTitle({ title, desc, children }: { title: string; desc?: string; children?: React.ReactNode }) {
+export function PageTitle({ title, desc, icone, children }: { title: string; desc?: string; icone?: React.ReactNode; children?: React.ReactNode }) {
   return (
-    <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
-      <div>
-        <h1 className="text-[1.5rem] font-[660] leading-tight tracking-[-0.02em] text-ink lg:text-[1.75rem]">{title}</h1>
-        {desc && <p className="mt-1 text-[14px] text-mute">{desc}</p>}
+    <div className="relative z-20 mb-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2.5">
+      <div className="flex min-w-0 flex-wrap items-center gap-x-2.5">
+        <h1 className="flex items-center gap-2 text-[16px] font-[650] leading-8 text-ink [&_svg]:size-[18px]">{icone}{title}</h1>
+        {desc && <p className="text-[13.5px] text-mute">{desc}</p>}
       </div>
       {children}
     </div>
@@ -41,27 +30,11 @@ export function PageTitle({ title, desc, children }: { title: string; desc?: str
 }
 
 export function Empty({ title, hint, action }: { title: string; hint?: string; action?: React.ReactNode }) {
-  return (
-    <div className="flex flex-col items-center gap-3 rounded-[22px] border-[1.5px] border-dashed border-hairline px-6 py-16 text-center">
-      <span className="grid size-12 place-items-center rounded-[14px] bg-surface-card" aria-hidden><span className="size-3 rounded-[4px] bg-ash" /></span>
-      <p className="font-[650] text-ink">{title}</p>
-      {hint && <p className="max-w-sm text-[14px] text-mute">{hint}</p>}
-      {action}
-    </div>
-  );
+  return <div className="sx-panel flex flex-col items-center gap-2 px-6 py-16 text-center"><p className="font-[620] text-ink">{title}</p>{hint && <p className="max-w-sm text-[13.5px] text-mute">{hint}</p>}{action}</div>;
 }
 
-/** Barra de proporção em blocos ASCII para linguagens/uso. */
+/** Barra de proporção: linguagens, uso do plano. */
 export function BarRow({ label, value, max, suffix }: { label: string; value: number; max: number; suffix?: string }) {
-  const pct = Math.min(100, Math.round((value / (max || 1)) * 100));
-  const filled = Math.round((pct / 100) * 24);
-  return (
-    <div className="flex items-center gap-3 py-1 text-[13px]">
-      <span className="w-28 shrink-0 truncate text-charcoal">{label}</span>
-      <span className="relative h-2.5 flex-1 overflow-hidden rounded-[5px] bg-surface-card" aria-hidden>
-        <span className="absolute inset-y-0 left-0 rounded-[5px] bg-[var(--sx-saved)]" style={{ width: `${(filled / 24) * 100}%` }} />
-      </span>
-      <span className="w-14 shrink-0 text-right tabular-nums text-mute">{suffix ?? `${pct}%`}</span>
-    </div>
-  );
+  const pct = Math.min(100, (value / (max || 1)) * 100);
+  return <div className="pn-barra !grid-cols-[minmax(0,1fr)_auto]"><span className="truncate" title={label}>{label}</span><b className="font-semibold tabular-nums">{suffix ?? `${Math.round(pct)}%`}</b><i style={{ "--w": `${Math.max(1, pct)}%` } as React.CSSProperties} /></div>;
 }

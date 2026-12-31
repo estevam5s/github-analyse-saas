@@ -18,7 +18,7 @@ export default async function WebhooksPage() {
       <>
         <PageTitle title="Webhooks" desc="Receba eventos de PR e dispare o review automático por IA." />
         <Upsell feature="Webhooks" plan={access.plan_slug} required="starter"
-          bullets={["Webhook instalado direto no repositório", "PR aberto → review automático por IA", "Gerencie tudo na aba Automações"]} />
+          bullets={["Webhook instalado direto no repositório", "PR aberto dispara review automático por IA", "Gerencie tudo na aba Automações"]} />
       </>
     );
   }
@@ -38,19 +38,18 @@ export default async function WebhooksPage() {
         </Link>
       </PageTitle>
 
-      <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <div className="sx-stats mb-3 grid grid-cols-2 lg:grid-cols-4">
         <Stat label="Webhooks ativos" value={String(active)} sub={`${(hooks ?? []).length} configurado(s)`} />
         <Stat label="Reviews automáticos" value={String((reviews ?? []).length)} sub="últimos 15" />
       </div>
 
       <Panel>
-        <PanelHeader title="Repositórios conectados" hint="evento pull_request → review por IA" />
+        <PanelHeader title="Repositórios conectados" hint="evento pull_request dispara review por IA" />
         <div className="divide-y divide-hairline">
           {(hooks ?? []).map((h) => (
             <div key={h.repo_full_name} className="flex items-center gap-2 px-4 py-2.5 text-[14px]">
-              <span className={`ascii-marker ${h.active ? "text-ink" : "text-ash"}`}>{h.active ? "[⇄]" : "[·]"}</span>
               <span className="font-medium text-ink">{h.repo_full_name}</span>
-              <span className="text-[12px] text-mute">{h.auto_review ? "auto-review ligado" : "auto-review desligado"}</span>
+              <span className="text-[12px] text-mute">{h.active ? "ativo, " : "desligado, "}{h.auto_review ? "auto-review ligado" : "auto-review desligado"}</span>
               <span className="ml-auto text-[12px] text-mute">{new Date(h.created_at).toLocaleDateString("pt-BR")}</span>
             </div>
           ))}
@@ -62,18 +61,17 @@ export default async function WebhooksPage() {
         </div>
       </Panel>
 
-      <Panel className="mt-6">
+      <Panel className="mt-3">
         <PanelHeader title="Entregas recentes" hint="reviews de PR gerados a partir dos webhooks" />
         <div className="divide-y divide-hairline">
           {(reviews ?? []).map((r) => (
             <div key={r.id} className="flex items-center gap-2 px-4 py-2.5 text-[14px]">
-              <span className="ascii-marker text-ink">[PR]</span>
               <span className="font-medium text-ink">{r.repo_full_name}</span>
               <span className="text-[12px] text-mute">#{r.pr_number}</span>
               <span className="ml-auto text-[12px] text-mute">{new Date(r.created_at).toLocaleString("pt-BR")}</span>
             </div>
           ))}
-          {(reviews ?? []).length === 0 && <p className="px-4 py-4 text-[14px] text-mute">Nenhuma entrega ainda — abra um PR num repositório conectado.</p>}
+          {(reviews ?? []).length === 0 && <p className="px-4 py-4 text-[14px] text-mute">Nenhuma entrega ainda, abra um PR num repositório conectado.</p>}
         </div>
       </Panel>
     </>

@@ -83,7 +83,7 @@ function Inner() {
       <div className="w-full">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h1 className="text-[24px] font-bold tracking-tight text-ink">Assinatura</h1>
+            <h1 className="text-[16px] font-[650] leading-8 text-ink">Assinatura</h1>
             <p className="mt-1 text-[14px] text-mute">
               {isAdmin
                 ? "Conta de administrador, com acesso Enterprise."

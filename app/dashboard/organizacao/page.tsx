@@ -47,13 +47,12 @@ export default async function OrgPage() {
     <>
       <PageTitle title="Gestão de organização" desc="Owners, repositórios e ações diretas no GitHub." />
 
-      <div className="grid gap-6 lg:grid-cols-2">
+      <div className="grid gap-3 lg:grid-cols-2">
         <Panel>
           <PanelHeader title="Owners & organizações" hint={`${owners.length} contas`} />
           <div className="divide-y divide-hairline">
             {owners.map(([owner, s]) => (
               <a key={owner} href={`https://github.com/${owner}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2.5 text-[14px] hover:bg-surface-soft">
-                <span className="ascii-marker text-ink">[+]</span>
                 <span className="font-medium text-ink">{owner}</span>
                 <span className="ml-auto text-[12px] text-mute">{fmtInt(s.count)} repos · ★ {fmtInt(s.stars)}</span>
               </a>

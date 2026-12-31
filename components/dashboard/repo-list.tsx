@@ -77,7 +77,7 @@ export function RepoList({ repos }: { repos: RepoSummary[] }) {
                   <span className="flex flex-wrap items-center gap-2"><Link href={`/dashboard/repositorios/${r.full_name}`} className="font-medium text-ink underline-offset-4 hover:underline"><span className="text-mute">{r.owner.login}/</span>{r.name}</Link>{r.private && <Selo>privado</Selo>}{r.archived && <Selo>arquivado</Selo>}{r.fork && <Selo>fork</Selo>}</span>
                   {r.description && <span className="mt-0.5 line-clamp-1 text-[13px] text-mute">{r.description}</span>}
                 </td>
-                <td className="text-charcoal">{r.language ?? ""}</td><td className="num">{fmtInt(r.stargazers_count)}</td><td className="num">{fmtInt(r.forks_count)}</td><td className="num">{fmtInt(r.open_issues_count)}</td><td className="num text-mute">{tamanho(r.size)}</td><td className="num text-mute">{haQuanto(r.pushed_at)}</td>
+                <td className="text-charcoal">{r.language ?? ""}</td><td className="num">{fmtInt(r.stargazers_count)}</td><td className="num">{fmtInt(r.forks_count)}</td><td className="num">{fmtInt(r.open_issues_count)}</td><td className="num text-mute">{tamanho(r.size)}</td><td suppressHydrationWarning className="num text-mute">{haQuanto(r.pushed_at)}</td>
                 <td><a href={r.html_url} target="_blank" rel="noopener noreferrer" aria-label={`Abrir ${r.full_name} no GitHub`} className="grid size-8 place-items-center rounded-full text-mute hover:bg-surface-card hover:text-ink"><ExternalLink className="size-4" /></a></td>
               </tr>
             ))}

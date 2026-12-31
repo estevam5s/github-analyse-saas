@@ -24,7 +24,7 @@ export default async function ExportacaoPage() {
 
   return (
     <>
-      <PageTitle title="Exportação de dados" desc="Baixe seus dados em JSON ou CSV — sem lock-in." />
+      <PageTitle title="Exportação de dados" desc="Baixe seus dados em JSON ou CSV, sem lock-in." />
       <ExportButtons />
     </>
   );

@@ -17,7 +17,7 @@ export default async function EquipePage() {
     return (
       <>
         <PageTitle title="Equipe" desc="Convide membros para acompanhar métricas e usar a IA com você." />
-        <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <div className="sx-stats mb-3 grid grid-cols-2 lg:grid-cols-4">
           <Stat label="Assentos no plano" value="1" sub={`plano ${PLAN_NAMES[access.plan_slug]}`} />
         </div>
         <Upsell

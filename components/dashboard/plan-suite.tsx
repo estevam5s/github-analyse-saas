@@ -48,7 +48,7 @@ export function TeamManager({ initialMembers, limit, plan, canSso }: { initialMe
     const r = await api("/api/team", { method: "POST", body: JSON.stringify({ email, role }) });
     setBusy(false);
     if (!r.ok) {
-      setMsg(r.json.error === "member_limit" ? `Limite de ${r.json.limit} assento(s) do plano atingido — faça upgrade para convidar mais.` : r.json.error === "already_invited" ? "Este e-mail já foi convidado." : "Não foi possível convidar.");
+      setMsg(r.json.error === "member_limit" ? `Limite de ${r.json.limit} assento(s) do plano atingido, faça upgrade para convidar mais.` : r.json.error === "already_invited" ? "Este e-mail já foi convidado." : "Não foi possível convidar.");
       return;
     }
     setMembers((m) => [...m, r.json.member]); setEmail("");
@@ -60,7 +60,7 @@ export function TeamManager({ initialMembers, limit, plan, canSso }: { initialMe
   async function requestSso() {
     setMsg(null);
     const r = await api("/api/team/sso", { method: "POST", body: JSON.stringify({ provider: "SAML/OIDC" }) });
-    setMsg(r.ok ? "Solicitação de SSO registrada — nossa equipe entra em contato." : "Não foi possível solicitar o SSO.");
+    setMsg(r.ok ? "Solicitação de SSO registrada, nossa equipe entra em contato." : "Não foi possível solicitar o SSO.");
   }
 
   return (
@@ -70,9 +70,9 @@ export function TeamManager({ initialMembers, limit, plan, canSso }: { initialMe
         <div className="p-4">
           <div className="flex items-center gap-1 text-[13px] font-bold tracking-tight text-ink" aria-hidden>
             {Array.from({ length: limit === -1 ? 10 : Math.min(limit, 24) }).map((_, i) => (
-              <span key={i} className={i < seats ? "text-ink" : "text-ash"}>█</span>
+              <span key={i} className={i < seats ? "text-ink" : "text-ash"}><i className="block h-4 w-2.5 rounded-[3px] bg-current" /></span>
             ))}
-            {limit === -1 && <span className="text-mute">… ∞</span>}
+            {limit === -1 && <span className="text-mute">sem limite</span>}
           </div>
           <form onSubmit={invite} className="mt-4 flex flex-wrap items-center gap-2">
             <input value={email} onChange={(e) => setEmail(e.target.value)} type="email" required placeholder="colega@empresa.com" className={`${inputCls} max-w-xs`} disabled={full} />
@@ -88,17 +88,15 @@ export function TeamManager({ initialMembers, limit, plan, canSso }: { initialMe
         </div>
       </Panel>
 
-      <Panel className="mt-6">
+      <Panel className="mt-3">
         <PanelHeader title="Membros" hint="convites e acessos da sua conta" />
         <div className="divide-y divide-hairline">
           <div className="flex items-center gap-2 px-4 py-2.5 text-[14px]">
-            <span className="ascii-marker text-ink">[@]</span>
             <span className="font-medium text-ink">Você</span>
             <span className="ml-auto text-[12px] uppercase text-mute">owner</span>
           </div>
           {members.map((m) => (
             <div key={m.id} className="flex items-center gap-2 px-4 py-2.5 text-[14px]">
-              <span className="ascii-marker text-ink">{m.status === "active" ? "[+]" : "[·]"}</span>
               <span className="truncate text-ink">{m.email}</span>
               <span className="text-[12px] uppercase text-mute">{m.role}</span>
               <span className="text-[12px] text-mute">{m.status === "invited" ? "convidado" : "ativo"}</span>
@@ -110,7 +108,7 @@ export function TeamManager({ initialMembers, limit, plan, canSso }: { initialMe
       </Panel>
 
       {canSso && (
-        <Panel className="mt-6">
+        <Panel className="mt-3">
           <PanelHeader title="SSO sob demanda" hint="SAML/OIDC para o seu time (plano Team+)" action={<Btn onClick={requestSso}>Solicitar SSO</Btn>} />
           <p className="px-4 py-3 text-[13px] text-mute">Abrimos um chamado prioritário e configuramos o provedor de identidade da sua empresa junto com você.</p>
         </Panel>
@@ -151,7 +149,7 @@ export function ApiKeysManager({ initialKeys }: { initialKeys: ApiKey[] }) {
         </form>
         {newKey && (
           <div className="mx-4 mb-4 rounded-sm border border-hairline bg-surface-soft p-3">
-            <p className="text-[12px] uppercase tracking-wide text-mute">Copie agora — não será exibida de novo</p>
+            <p className="text-[12px] uppercase tracking-wide text-mute">Copie agora, não será exibida de novo</p>
             <div className="mt-1 flex flex-wrap items-center gap-2">
               <code className="break-all text-[13px] font-bold text-ink">{newKey}</code>
               <Btn tone="ghost" onClick={() => navigator.clipboard.writeText(newKey)}>copiar</Btn>
@@ -160,12 +158,11 @@ export function ApiKeysManager({ initialKeys }: { initialKeys: ApiKey[] }) {
         )}
       </Panel>
 
-      <Panel className="mt-6">
+      <Panel className="mt-3">
         <PanelHeader title="Chaves ativas" />
         <div className="divide-y divide-hairline">
           {keys.map((k) => (
             <div key={k.id} className="flex flex-wrap items-center gap-2 px-4 py-2.5 text-[14px]">
-              <span className="ascii-marker text-ink">[k]</span>
               <span className="font-medium text-ink">{k.name}</span>
               <code className="text-[12px] text-mute">{k.prefix}</code>
               <span className="text-[12px] text-mute">{k.last_used_at ? `último uso ${new Date(k.last_used_at).toLocaleDateString("pt-BR")}` : "nunca usada"}</span>
@@ -210,17 +207,16 @@ export function ShareManager({ initialShares, origin }: { initialShares: Share[]
       <Panel>
         <PanelHeader title="Criar link público" hint="qualquer pessoa com o link vê as métricas (somente leitura)" />
         <form onSubmit={create} className="flex flex-wrap items-center gap-2 p-4">
-          <input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="ex.: Métricas do time — Q3" className={`${inputCls} max-w-xs`} />
+          <input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="ex.: Métricas do time, Q3" className={`${inputCls} max-w-xs`} />
           <Btn type="submit" disabled={busy}>{busy ? "Criando…" : "Criar link"}</Btn>
         </form>
       </Panel>
 
-      <Panel className="mt-6">
+      <Panel className="mt-3">
         <PanelHeader title="Links ativos" />
         <div className="divide-y divide-hairline">
           {shares.map((s) => (
             <div key={s.id} className="flex flex-wrap items-center gap-2 px-4 py-2.5 text-[14px]">
-              <span className="ascii-marker text-ink">[↗]</span>
               <span className="font-medium text-ink">{s.title}</span>
               <code className="truncate text-[12px] text-mute">/share/{s.token.slice(0, 10)}…</code>
               <div className="ml-auto flex items-center gap-2">
@@ -274,13 +270,12 @@ export function VulnScanner({ repos, initialScans, aiUsed, aiLimit }: { repos: s
         </div>
       </Panel>
 
-      <Panel className="mt-6">
+      <Panel className="mt-3">
         <PanelHeader title="Histórico de varreduras" />
         <div className="divide-y divide-hairline">
           {scans.map((s) => (
             <div key={s.id}>
               <button onClick={() => setOpen(open === s.id ? null : s.id)} className="flex w-full items-center gap-2 px-4 py-2.5 text-left text-[14px] hover:bg-surface-soft">
-                <span className={`ascii-marker ${s.status === "done" ? "text-ink" : "text-danger"}`}>{s.status === "done" ? "[✓]" : "[x]"}</span>
                 <span className="font-medium text-ink">{s.repo_full_name}</span>
                 <span className="ml-auto text-[12px] text-mute">{new Date(s.created_at).toLocaleString("pt-BR")}</span>
               </button>

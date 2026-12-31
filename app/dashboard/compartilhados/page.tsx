@@ -33,7 +33,7 @@ export default async function CompartilhadosPage() {
 
   return (
     <>
-      <PageTitle title="Dashboards compartilhados" desc="Compartilhe métricas com quem não tem conta — somente leitura." />
+      <PageTitle title="Dashboards compartilhados" desc="Compartilhe métricas com quem não tem conta, somente leitura." />
       <ShareManager initialShares={shares ?? []} origin={BASE} />
     </>
   );

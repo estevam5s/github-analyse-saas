@@ -50,10 +50,10 @@ export function Automacoes({ repos }: { repos: string[] }) {
   if (loading) return <div className="grid place-items-center py-16"><Loader2 className="size-5 animate-spin text-mute" /></div>;
 
   return (
-    <div className="grid gap-6 lg:grid-cols-2">
+    <div className="grid gap-3 lg:grid-cols-2">
       {/* repos */}
-      <div>
-        <h3 className="mb-3 text-[15px] font-bold text-ink">Repositórios</h3>
+      <div className="sx-panel p-4">
+        <h3 className="sx-tit mb-3">Repositórios</h3>
         <div className="relative mb-3">
           <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-mute" />
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Buscar repositório…" className="h-10 w-full rounded-sm border border-hairline bg-surface-soft pl-9 pr-3 text-[14px] outline-none focus:border-ink focus:bg-canvas" />
@@ -63,12 +63,11 @@ export function Automacoes({ repos }: { repos: string[] }) {
             const on = enabled.has(r);
             return (
               <div key={r} className="flex items-center gap-2 px-3 py-2.5 text-[14px]">
-                <span className="ascii-marker text-ink">[{on ? "+" : "-"}]</span>
                 <span className="truncate text-ink">{r}</span>
                 <button
                   onClick={() => toggle(r, !on)}
                   disabled={busy === r}
-                  className={cn("ml-auto rounded-sm border px-2.5 py-1 text-[12px] font-medium", on ? "border-ink bg-ink text-canvas" : "border-hairline-strong text-mute hover:text-ink")}
+                  className={cn("ml-auto shrink-0 rounded-full border px-2.5 py-1 text-[12px] font-medium", on ? "border-ink bg-ink text-canvas" : "border-hairline-strong text-mute hover:text-ink")}
                 >
                   {busy === r ? "…" : on ? "ativo" : "ativar review"}
                 </button>
@@ -81,8 +80,8 @@ export function Automacoes({ repos }: { repos: string[] }) {
       </div>
 
       {/* histórico */}
-      <div>
-        <h3 className="mb-3 text-[15px] font-bold text-ink">Reviews recentes</h3>
+      <div className="sx-panel p-4">
+        <h3 className="sx-tit mb-3">Reviews recentes</h3>
         <div className="divide-y divide-hairline rounded-sm border border-hairline">
           {reviews.length === 0 ? (
             <p className="px-3 py-10 text-center text-[13px] text-mute">Nenhum review automático ainda.</p>
@@ -90,7 +89,7 @@ export function Automacoes({ repos }: { repos: string[] }) {
             reviews.map((rv, i) => (
               <div key={i} className="px-3 py-2.5 text-[13px]">
                 <div className="flex items-center gap-2">
-                  <span className={cn("ascii-marker", rv.status === "done" ? "text-success" : rv.status === "error" ? "text-danger" : "text-warning")}>[{rv.status === "done" ? "+" : rv.status === "error" ? "x" : "-"}]</span>
+                  <span className={cn("size-2 shrink-0 rounded-full", rv.status === "done" ? "bg-success" : rv.status === "error" ? "bg-danger" : "bg-warning")} title={rv.status === "done" ? "feito" : rv.status === "error" ? "falhou" : "em andamento"} />
                   <span className="truncate font-medium text-ink">{rv.repo_full_name} #{rv.pr_number}</span>
                   <span className="ml-auto text-[11px] text-mute">{new Date(rv.created_at).toLocaleDateString("pt-BR")}</span>
                 </div>
@@ -101,7 +100,7 @@ export function Automacoes({ repos }: { repos: string[] }) {
                   </button>
                 )}
                 {open === `${i}` && rv.summary && (
-                  <pre className="mt-2 max-h-64 overflow-auto whitespace-pre-wrap rounded-sm bg-surface-dark p-3 text-[12px] text-canvas/90">{rv.summary}</pre>
+                  <pre className="mt-2 max-h-64 overflow-auto whitespace-pre-wrap rounded-sm bg-surface-soft p-3 text-[12px] text-ink">{rv.summary}</pre>
                 )}
               </div>
             ))

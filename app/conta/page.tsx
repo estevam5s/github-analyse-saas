@@ -24,17 +24,16 @@ export default async function ContaPage() {
   const ligada = (await ligacaoGitHub(user.id)).estado;
 
   return (
-    <div className="min-h-screen">
-
+    <div>
       <div>
-        <h1 className="text-[24px] font-bold tracking-tight text-ink">Conta</h1>
+        <h1 className="text-[16px] font-[650] leading-8 text-ink">Conta</h1>
         <p className="mt-1 text-[14px] text-mute">Perfil, conexão GitHub e plano.</p>
 
-        <div className="mt-6 grid items-start gap-5 xl:grid-cols-2">
+        <div className="mt-3 grid items-start gap-3 xl:grid-cols-2">
           <Panel>
             <PanelHeader title="Perfil" />
             <div className="space-y-2 p-4 text-[14px]">
-              <Row k="E-mail" v={user.email ?? "—"} />
+              <Row k="E-mail" v={user.email ?? "sem dado"} />
               <Row k="Plano atual" v={<span className="font-bold uppercase">{access.plan_slug}</span>} />
               <Row k="Status" v={access.is_admin ? "administrador" : access.trial_active ? "em teste (Pro)" : access.status} />
             </div>
@@ -52,7 +51,7 @@ export default async function ContaPage() {
                   <div>
                     <div className="font-medium text-ink">@{conn.github_username}</div>
                     <div className="text-[12px] text-mute">
-                      via {conn.token_type === "oauth" ? "OAuth" : "token"} · escopos: {(conn.scopes || []).join(", ") || "—"}
+                      via {conn.token_type === "oauth" ? "OAuth" : "token"} · escopos: {(conn.scopes || []).join(", ") || "nenhum"}
                     </div>
                   </div>
                 </div>
@@ -63,9 +62,9 @@ export default async function ContaPage() {
           </Panel>
 
           <Panel>
-            <PanelHeader title="Assinatura" action={<Link href="/assinatura" className="text-[13px] text-ink underline underline-offset-2">gerenciar →</Link>} />
+            <PanelHeader title="Assinatura" action={<Link href="/assinatura" className="text-[13px] text-ink underline underline-offset-2">Gerenciar</Link>} />
             <div className="p-4 text-[14px] text-mute">
-              {access.is_admin ? "Conta de administrador — acesso Enterprise." : access.trial_active ? "Teste Pro ativo." : `Plano ${access.plan_slug}.`}
+              {access.is_admin ? "Conta de administrador, acesso Enterprise." : access.trial_active ? "Teste Pro ativo." : `Plano ${access.plan_slug}.`}
             </div>
           </Panel>
         </div>

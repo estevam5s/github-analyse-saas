@@ -17,7 +17,7 @@ export default async function ReposPage() {
   return (
     <>
       <PageTitle title="Repositórios" desc={`Tudo o que @${g.login} alcança no GitHub: próprios, de organizações e como colaborador.`} />
-      {soPublicos && <p role="status" className="mb-4 rounded-[18px] bg-warning/10 px-5 py-3 text-[14px] text-ink">A ligação não tem a permissão <b>repo</b>, então os privados não aparecem. <Link href="/conta" className="underline underline-offset-4">Ligar de novo em Conta</Link>.</p>}
+      {soPublicos && <p role="status" className="mb-4 rounded-[14px] bg-warning/10 px-5 py-3 text-[14px] text-ink">A ligação não tem a permissão <b>repo</b>, então os privados não aparecem. <Link href="/conta" className="underline underline-offset-4">Ligar de novo em Conta</Link>.</p>}
       {repos.length === 0 ? <Empty title="O GitHub não devolveu nenhum repositório" hint="Se eles são de uma organização, ela precisa liberar o acesso do aplicativo ou do token." /> : (
         <>
           <div className="sx-stats mb-5 grid grid-cols-2 lg:grid-cols-4">

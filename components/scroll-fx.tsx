@@ -23,8 +23,8 @@ export function ScrollFX() {
   }, []);
   return (
     <>
-      <div ref={barRef} aria-hidden style={{ position: "fixed", left: 0, right: 0, top: 0, height: 3, transformOrigin: "left", transform: "scaleX(0)", zIndex: 60, background: "linear-gradient(90deg,#7c3aed,#d946ef,#7c3aed)" }} />
-      <div ref={glowRef} aria-hidden style={{ position: "fixed", left: 0, right: 0, top: 0, height: 420, zIndex: -10, pointerEvents: "none", filter: "blur(110px)", opacity: 0.35, transition: "opacity .3s", background: "radial-gradient(60% 100% at 50% 0%, rgba(147,51,234,.55), transparent 70%)" }} />
+      <div className="rolagem-fx" ref={barRef} aria-hidden style={{ position: "fixed", left: 0, right: 0, top: 0, height: 3, transformOrigin: "left", transform: "scaleX(0)", zIndex: 60, background: "linear-gradient(90deg,#7c3aed,#d946ef,#7c3aed)" }} />
+      <div className="rolagem-fx" ref={glowRef} aria-hidden style={{ position: "fixed", left: 0, right: 0, top: 0, height: 420, zIndex: -10, pointerEvents: "none", filter: "blur(110px)", opacity: 0.35, transition: "opacity .3s", background: "radial-gradient(60% 100% at 50% 0%, rgba(147,51,234,.55), transparent 70%)" }} />
     </>
   );
 }

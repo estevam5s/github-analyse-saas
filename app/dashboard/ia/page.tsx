@@ -27,7 +27,7 @@ export default async function AiPage() {
 
   return (
     <>
-      <PageTitle title="Inteligência IA" desc="Code review, README, arquitetura, qualidade e vulnerabilidades — por IA." />
+      <PageTitle title="Inteligência IA" desc="Code review, README, arquitetura, qualidade e vulnerabilidades, por IA." />
       <AiConsole repos={repos} limits={access.limits} />
     </>
   );

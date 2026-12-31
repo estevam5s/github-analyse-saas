@@ -6,7 +6,7 @@ import { cookies } from "next/headers";
 import { DashboardShell } from "@/components/dashboard/sidebar";
 import { TfaGuard } from "@/components/TfaGuard";
 import { createSupabaseServer } from "@/lib/supabase/server";
-import { getAccessForUser } from "@/lib/saas";
+import { createAdminClient, getAccessForUser, PLAN_NAMES } from "@/lib/saas";
 
 export const dynamic = "force-dynamic";
 
@@ -14,7 +14,6 @@ export default async function DashboardLayout({ children }: { children: React.Re
   const supabase = await createSupabaseServer();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/login?next=/dashboard");
-  const tfaGuard = <TfaGuard email={user.email} />;
 
   const access = await getAccessForUser(user.id, user.email ?? null);
 
@@ -37,30 +36,19 @@ export default async function DashboardLayout({ children }: { children: React.Re
     members: access.limits.members,
   };
 
-  return (
-    <DashboardShell plan={access.plan_slug} isAdmin={access.is_admin} flags={flags} pinned={(await cookies()).get("sx-lateral")?.value === "fixa"}>
-      {tfaGuard}
-      <div>
-        {/* banner de trial / bloqueio */}
-        {access.trial_active && (
-          <div className="mx-4 mt-4 rounded-full bg-canvas px-4 py-2 text-center text-[13px] text-charcoal shadow-[inset_0_0_0_1px_rgb(var(--gx-hairline))] lg:mx-8">
-            <span className="mr-1 inline-block size-2 rounded-full bg-[#aeec46] align-middle" aria-hidden /> Teste Pro ativo: {trialDaysLeft} dia(s) restante(s).{" "}
-            <Link href="/assinatura" className="font-medium text-ink underline underline-offset-2">
-              Escolher um plano
-            </Link>
-          </div>
-        )}
-        {access.blocked && (
-          <div className="mx-4 mt-4 rounded-full bg-danger/10 px-4 py-2 text-center text-[13px] text-danger lg:mx-8">
-            Seu teste expirou. Recursos premium estão bloqueados.{" "}
-            <Link href="/assinatura" className="font-medium underline underline-offset-2">
-              Assinar agora
-            </Link>
-          </div>
-        )}
+  const jar = await cookies();
+  const { data: gh } = await createAdminClient().from("github_connections").select("github_username,avatar_url").eq("user_id", user.id).maybeSingle();
+  const nome = PLAN_NAMES[access.plan_slug] ?? access.plan_slug;
+  const plano = access.trial_active
+    ? { texto: trialDaysLeft === 1 ? "O teste do Pro acaba hoje" : `Teste do Pro: ${trialDaysLeft} dias`, acao: "Escolher um plano", href: "/assinatura" }
+    : { texto: access.blocked ? "O seu teste acabou" : `Plano ${nome}`, acao: access.blocked || access.plan_slug === "free" ? "Assinar" : "Ver a assinatura", href: "/assinatura" };
 
-        <main id="conteudo" tabIndex={-1} className="sx-enter w-full px-4 py-6 lg:px-7 lg:py-7">{children}</main>
-      </div>
+  return (
+    <DashboardShell plano={plano} isAdmin={access.is_admin} flags={flags} pinned={jar.get("sx-lateral")?.value !== "auto"} tema={jar.get("ga-tema")?.value === "escuro" ? "escuro" : "claro"}
+      conta={{ nome: gh?.github_username ?? user.email?.split("@")[0] ?? "conta", email: user.email ?? null, avatar: gh?.avatar_url }}>
+      <TfaGuard email={user.email} />
+      {access.blocked && <p role="status" className="mx-4 mt-3 rounded-[12px] bg-danger/10 px-4 py-2 text-[13.5px] text-danger lg:mx-5">O seu teste acabou e os recursos pagos estão fechados. <Link href="/assinatura" className="font-medium underline underline-offset-2">Assinar agora</Link></p>}
+      <main id="conteudo" tabIndex={-1} className="sx-enter w-full px-4 py-4 lg:px-5">{children}</main>
     </DashboardShell>
   );
 }

@@ -19,7 +19,7 @@ export default async function ApiPage() {
       <>
         <PageTitle title="API de acesso" desc="Integre suas métricas a qualquer sistema." />
         <Upsell feature="API de acesso" plan={access.plan_slug} required="pro"
-          bullets={["Chaves de API com revogação", "GET /api/v1/metrics — métricas agregadas", "GET /api/v1/repos — inventário de repositórios"]} />
+          bullets={["Chaves de API com revogação", "GET /api/v1/metrics, métricas agregadas", "GET /api/v1/repos, inventário de repositórios"]} />
       </>
     );
   }
@@ -35,7 +35,7 @@ export default async function ApiPage() {
     <>
       <PageTitle title="API de acesso" desc="Chaves e endpoints para integrar o GitAnalytica ao seu stack." />
       <ApiKeysManager initialKeys={keys ?? []} />
-      <Panel className="mt-6">
+      <Panel className="mt-3">
         <PanelHeader title="Endpoints" hint="autentique com Authorization: Bearer gan_…" />
         <div className="space-y-4 p-4">
           {[

@@ -92,7 +92,7 @@ export function OrgManage({ repos }: { repos: string[] }) {
         {result && (
           <p className={`text-[13px] ${result.ok ? "text-charcoal" : "text-danger"}`}>
             [{result.ok ? "+" : "x"}] {result.msg}{" "}
-            {result.url && <a href={result.url} target="_blank" rel="noopener noreferrer" className="text-ink underline">abrir →</a>}
+            {result.url && <a href={result.url} target="_blank" rel="noopener noreferrer" className="text-ink underline">abrir</a>}
           </p>
         )}
 

@@ -3,6 +3,8 @@
  * em github_connections) e expõe os dados usados nos Analytics e na Gestão.
  * Sem token, cai no GITHUB_TOKEN de fallback (apenas para demos públicas).
  */
+import { CONSULTA, type Colecao } from "@/lib/numeros";
+
 const BASE = process.env.GITHUB_API_BASE || "https://api.github.com";
 
 export type RepoSummary = {
@@ -36,7 +38,9 @@ export type GhEvento = { id: string; type: string; created_at: string; repo: { n
 export type GhIssue = { id: number; number: number; title: string; html_url: string; repository_url: string; created_at: string; updated_at: string; comments: number; draft?: boolean; user: { login: string }; labels: { name: string; color: string }[] };
 
 export class GitHubClient {
-  constructor(private token: string | null = process.env.GITHUB_TOKEN || null) {}
+  /** `marca` separa o que está guardado de cada pessoa, para o "Atualizar agora" limpar só o dela. */
+  constructor(private token: string | null = process.env.GITHUB_TOKEN || null, private marca?: string) {}
+  private guardar(revalidate: number) { return this.marca ? { revalidate, tags: [this.marca] } : { revalidate }; }
 
   get hasToken() {
     return !!this.token;
@@ -52,7 +56,7 @@ export class GitHubClient {
     const u = new URL(path.startsWith("http") ? path : `${BASE}${path}`);
     if (params) Object.entries(params).forEach(([k, v]) => u.searchParams.set(k, v));
     try {
-      const res = await fetch(u.toString(), { headers: this.headers(), next: { revalidate } });
+      const res = await fetch(u.toString(), { headers: this.headers(), next: this.guardar(revalidate) });
       if (!res.ok) return null;
       return (await res.json()) as T;
     } catch {
@@ -90,13 +94,27 @@ export class GitHubClient {
     return this.get("/user");
   }
 
-  listRepos(params: Record<string, string> = {}) {
-    return this.getAll<RepoSummary>("/user/repos", {
-      visibility: "all",
-      affiliation: "owner,collaborator,organization_member",
-      sort: "pushed",
-      ...params,
-    }, 10);
+  /** Cinco páginas de cada vez: quem tem centenas de repositórios não espera uma após a outra. */
+  async listRepos(params: Record<string, string> = {}): Promise<RepoSummary[]> {
+    const q = { visibility: "all", affiliation: "owner,collaborator,organization_member", sort: "pushed", per_page: "100", ...params };
+    const saida: RepoSummary[] = [];
+    for (let ini = 1; ini <= 16; ini += 5) {
+      const lote = await Promise.all([0, 1, 2, 3, 4].map((i) => this.get<RepoSummary[]>("/user/repos", { ...q, page: String(ini + i) })));
+      for (const l of lote) if (Array.isArray(l)) saida.push(...l);
+      if (!Array.isArray(lote[4]) || lote[4].length < 100) break;
+    }
+    return [...new Map(saida.map((r) => [r.id, r])).values()];
+  }
+  contribuicoes(de: string, ate: string) {
+    return this.graphql<{ viewer: { contributionsCollection: Colecao } }>(CONSULTA, { de: `${de}T00:00:00Z`, ate: `${ate}T23:59:59Z` }).then((d) => d?.viewer.contributionsCollection ?? null);
+  }
+  /** Horário de cada commit de um dia, no fuso de Brasília. A busca do GitHub cobre só o ramo principal. */
+  async commitsDoDia(login: string, dia: string, dono = "") {
+    const q = `author:${login} author-date:${dia}T00:00:00-03:00..${dia}T23:59:59-03:00${dono ? ` user:${dono}` : ""}`;
+    const pag = (n: number) => this.get<{ total_count: number; items: { commit: { author: { date: string } } }[] }>("/search/commits", { q, per_page: "100", page: String(n) }, 120);
+    const um = await pag(1); if (!um) return null;
+    const resto = um.total_count > 100 ? await Promise.all([2, 3].filter((n) => um.total_count > (n - 1) * 100).map(pag)) : [];
+    return { total: um.total_count, horas: [um, ...resto].flatMap((x) => x?.items ?? []).map((i) => i.commit.author.date) };
   }
 
   repo(owner: string, repo: string) {
@@ -187,7 +205,7 @@ export class GitHubClient {
   /** Calendário de contribuições e, por repositório, o que a lista comum não traz. */
   async graphql<T = any>(query: string, variables: Record<string, unknown> = {}): Promise<T | null> {
     try {
-      const r = await fetch(`${BASE}/graphql`, { method: "POST", headers: { ...this.headers(), "Content-Type": "application/json" } as Record<string, string>, body: JSON.stringify({ query, variables }), next: { revalidate: 300 } });
+      const r = await fetch(`${BASE}/graphql`, { method: "POST", headers: { ...this.headers(), "Content-Type": "application/json" } as Record<string, string>, body: JSON.stringify({ query, variables }), next: this.guardar(300) });
       if (!r.ok) return null;
       return ((await r.json()).data ?? null) as T | null;
     } catch { return null; }

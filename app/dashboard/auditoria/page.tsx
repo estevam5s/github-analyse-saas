@@ -36,7 +36,7 @@ export default async function AuditoriaPage() {
   return (
     <>
       <PageTitle title="Auditoria avançada" desc="Últimos 100 eventos registrados na sua conta." />
-      <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <div className="sx-stats mb-3 grid grid-cols-2 lg:grid-cols-4">
         <Stat label="Eventos" value={String((logs ?? []).length)} sub="últimos 100" />
         {top.map(([k, v]) => <Stat key={k} label={`ações ${k}`} value={String(v)} />)}
       </div>
@@ -45,7 +45,6 @@ export default async function AuditoriaPage() {
         <div className="divide-y divide-hairline">
           {(logs ?? []).map((l) => (
             <div key={l.id} className="flex items-center gap-2 px-4 py-2 text-[13.5px]">
-              <span className={`ascii-marker ${l.level === "error" ? "text-danger" : "text-ink"}`}>[{l.level === "error" ? "x" : "•"}]</span>
               <code className="font-medium text-ink">{l.action}</code>
               {l.target && <span className="truncate text-mute">{l.target}</span>}
               <span className="ml-auto shrink-0 text-[12px] tabular-nums text-mute">{new Date(l.created_at).toLocaleString("pt-BR")}</span>

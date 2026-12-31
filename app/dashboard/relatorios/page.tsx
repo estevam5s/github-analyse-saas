@@ -67,28 +67,28 @@ export default async function RelatoriosPage() {
       });
       reports.push({ team, repoCount: list.length, sample: sample.full_name, metrics, overall: overallRating(metrics) });
     } catch {
-      /* time sem dados suficientes — segue */
+      /* time sem dados suficientes, segue */
     }
   }
 
   return (
     <>
       <PageTitle title="Relatórios DORA por time" desc={`Medição do repositório mais ativo de cada time · janela de ${windowDays} dias.`} />
-      <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <div className="sx-stats mb-3 grid grid-cols-2 lg:grid-cols-4">
         <Stat label="Times detectados" value={String(groups.size)} sub="por dono no GitHub" />
         <Stat label="Times no relatório" value={String(reports.length)} sub="top 4 por nº de repos" />
       </div>
 
-      <div className="grid gap-6 lg:grid-cols-2">
+      <div className="grid gap-3 lg:grid-cols-2">
         {reports.map((r) => (
           <Panel key={r.team}>
-            <PanelHeader title={r.team} hint={`${r.repoCount} repositório(s) · amostra: ${r.sample}`} action={<span className="text-[12px] font-bold uppercase text-ink">{r.overall}</span>} />
+            <PanelHeader title={r.team} hint={`${r.repoCount} repositório(s) · amostra: ${r.sample}`} action={<span className="text-[12px] font-bold uppercase text-ink">{r.overall === "—" ? "sem dados" : r.overall}</span>} />
             <div className="divide-y divide-hairline">
               {r.metrics.map((m) => (
                 <div key={m.key} className="flex items-center gap-2 px-4 py-2.5 text-[14px]">
                   <span className="text-charcoal">{m.label}</span>
                   <span className="ml-auto font-bold tabular-nums text-ink">{m.value}</span>
-                  <span className="w-14 text-right text-[12px] uppercase text-mute">{m.rating}</span>
+                  <span className="w-20 text-right text-[12px] uppercase text-mute">{m.rating === "—" ? "sem dados" : m.rating}</span>
                 </div>
               ))}
             </div>

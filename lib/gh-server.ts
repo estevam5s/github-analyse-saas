@@ -37,7 +37,7 @@ export async function tokenDoGitHub(userId: string): Promise<{ token: string; us
 export const ligacaoGitHub = cache(async (userId: string): Promise<Ligacao> => {
   const t = await tokenDoGitHub(userId);
   if (!t) return { estado: "sem" };
-  const client = new GitHubClient(t.token);
+  const client = new GitHubClient(t.token, `gh-${userId}`);
   const v = await client.verify();
   if (v.ok) return { estado: "ok", client, username: v.user?.login ?? t.username, scopes: v.scopes };
   return { estado: v.status === 401 ? "vencida" : "fora", username: t.username };

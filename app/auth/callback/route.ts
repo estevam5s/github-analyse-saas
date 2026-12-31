@@ -20,11 +20,13 @@ export async function GET(req: NextRequest) {
 
   // O Supabase recusou criar a conta (cadastro desligado lá).
   if (/signup_disabled|signups not allowed/i.test(`${url.searchParams.get("error_code")} ${url.searchParams.get("error_description")}`)) return NextResponse.redirect(`${origin}/login?error=signup_disabled`);
-  if (!code) return NextResponse.redirect(`${origin}/login?error=missing_code`);
+  // quem já estava dentro e só ia ligar o GitHub volta para o painel com o motivo, e não para o login
+  const voltar = (motivo: string) => NextResponse.redirect(next.startsWith("/dashboard") ? `${origin}/dashboard?github=${motivo}` : `${origin}/login?error=${motivo}`);
+  if (!code) return voltar("missing_code");
 
   const supabase = await createSupabaseServer();
   const { data, error } = await supabase.auth.exchangeCodeForSession(code);
-  if (error) return NextResponse.redirect(`${origin}/login?error=auth`);
+  if (error) return voltar("auth");
 
   // Cadastro fechado: a primeira entrada com Google ou GitHub cria a conta no Supabase. Se acabou de nascer, desfaz.
   const novo = data.user;

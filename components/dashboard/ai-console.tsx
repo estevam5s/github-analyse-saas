@@ -45,7 +45,7 @@ export function AiConsole({ repos, limits }: { repos: string[]; limits: Limits }
         if (kind === "quality") {
           try {
             const q = JSON.parse(d.output);
-            setOutput(`Score: ${q.score}/100  (${q.grade})\n\nResumo:\n${q.summary}\n\nPontos fortes:\n${(q.strengths || []).map((s: string) => "[+] " + s).join("\n")}\n\nRiscos:\n${(q.risks || []).map((s: string) => "[x] " + s).join("\n")}`);
+            setOutput(`Score: ${q.score}/100  (${q.grade})\n\nResumo:\n${q.summary}\n\nPontos fortes:\n${(q.strengths || []).map((s: string) => "+ " + s).join("\n")}\n\nRiscos:\n${(q.risks || []).map((s: string) => "! " + s).join("\n")}`);
           } catch {
             setOutput(d.output);
           }
@@ -62,11 +62,11 @@ export function AiConsole({ repos, limits }: { repos: string[]; limits: Limits }
   }
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[280px_1fr]">
+    <div className="grid gap-3 lg:grid-cols-[280px_1fr]">
       {/* controles */}
       <div className="space-y-3">
         <div className="rounded-sm border border-hairline p-3">
-          <label className="text-[12px] uppercase tracking-wide text-mute">repositório</label>
+          <label className="text-[13px] font-medium text-ink">Repositório</label>
           <select
             value={repo}
             onChange={(e) => setRepo(e.target.value)}
@@ -90,7 +90,6 @@ export function AiConsole({ repos, limits }: { repos: string[]; limits: Limits }
                   locked ? "text-ash" : "text-charcoal hover:bg-surface-card",
                 )}
               >
-                <span className="ascii-marker text-ink">[{locked ? "-" : running ? "~" : "+"}]</span>
                 {a.label}
                 {running && <Loader2 className="ml-auto size-3.5 animate-spin" />}
                 {locked && <span className="ml-auto text-[11px]">plano</span>}
@@ -104,22 +103,16 @@ export function AiConsole({ repos, limits }: { repos: string[]; limits: Limits }
           </p>
         )}
         <Link href="/assinatura" className="block text-[12px] text-ink underline underline-offset-2">
-          Liberar mais recursos →
+          Liberar mais recursos
         </Link>
       </div>
 
-      {/* saída — terminal */}
-      <div className="rounded-sm bg-surface-dark p-4 text-canvas">
-        <div className="mb-3 flex items-center gap-2 text-ash">
-          <span className="size-2.5 rounded-full bg-danger/80" />
-          <span className="size-2.5 rounded-full bg-warning/80" />
-          <span className="size-2.5 rounded-full bg-success/80" />
-          <span className="ml-2 text-[12px]">saída — {repo || "—"}</span>
-        </div>
-        {error && <p className="text-[13px] text-warning">[!] {error}</p>}
-        {!error && !output && !active && <p className="text-[13px] text-ash">Selecione um repositório e uma ação para começar.</p>}
-        {active && <p className="flex items-center gap-2 text-[13px] text-ash"><Loader2 className="size-3.5 animate-spin" /> processando com IA…</p>}
-        {output && <pre className="whitespace-pre-wrap break-words text-[13px] leading-relaxed text-canvas/90">{output}</pre>}
+      <div className="sx-panel min-h-[280px] p-4">
+        <h2 className="sx-tit mb-3">Resultado{repo ? `: ${repo}` : ""}</h2>
+        {error && <p className="text-[13px] text-warning">{error}</p>}
+        {!error && !output && !active && <p className="text-[13.5px] text-mute">Selecione um repositório e uma ação para começar.</p>}
+        {active && <p className="flex items-center gap-2 text-[13.5px] text-mute"><Loader2 className="size-3.5 animate-spin" /> processando com IA…</p>}
+        {output && <pre className="whitespace-pre-wrap break-words text-[13px] leading-relaxed text-ink">{output}</pre>}
       </div>
     </div>
   );
