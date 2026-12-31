@@ -1,3 +1,4 @@
+import { Check } from "lucide-react";
 import { notFound } from "next/navigation";
 
 import { BarRow, Panel, PanelHeader, Stat } from "@/components/dashboard/ui";
@@ -71,7 +72,7 @@ export default async function SharePage({ params }: { params: Promise<{ token: s
           <div className="divide-y divide-hairline">
             {m.byStars.slice(0, 8).map((r) => (
               <div key={r.id} className="flex items-center gap-2 px-4 py-2.5 text-[14px]">
-                <span className="ascii-marker text-ink">[+]</span>
+                <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-success" />
                 <span className="truncate font-medium text-ink">{r.full_name}</span>
                 <span className="ml-auto text-[12px] text-mute">★ {fmtInt(r.stargazers_count)}</span>
               </div>

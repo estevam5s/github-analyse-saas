@@ -1,5 +1,6 @@
 "use client";
 
+import { Check } from "lucide-react";
 import * as React from "react";
 
 import { brl } from "@/lib/utils";
@@ -96,7 +97,7 @@ export function PlanCards({
             <ul className="mt-5 flex-1 space-y-2 text-[14px]">
               {p.features.map((f) => (
                 <li key={f} className="flex gap-2 text-body">
-                  <span className="ascii-marker text-ink">[+]</span>
+                  <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-success" />
                   <span>{f}</span>
                 </li>
               ))}
